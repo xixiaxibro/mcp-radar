@@ -1,0 +1,2784 @@
+{
+  "date": "2026-11-30",
+  "events": [
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3583",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "docs: add Gravitee Access Management to the Enterprise-Managed Authorization implementation table",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3583",
+      "status": "open",
+      "created_at": "2026-11-24T10:33:44Z",
+      "updated_at": "2026-11-27T17:36:00Z",
+      "excerpt": "### What's broken? The documentation is wrong or misleading ### Where in the spec or docs? https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization#implementation-support ### What should happen? The Implementation support table lists Gravitee Access Management. Since 4.13, its public documentation covers both roles: it issues ID-JAGs through OAuth 2.0 token exchange, and it accepts them for it",
+      "body_hash": "409a6901688c288b7834",
+      "number": 3583,
+      "labels": [],
+      "score": 92,
+      "reasons": [
+        "T1 watchlist",
+        "security: oauth, authorization, token",
+        "protocol: protocol",
+        "proposal: extension"
+      ],
+      "fingerprint": "bb058f6880aab82ecb87",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3589",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Elicitation `accept` & app-only tools don't distinguish human from client confirmation",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3589",
+      "status": "open",
+      "created_at": "2026-11-25T18:00:29Z",
+      "updated_at": "2026-11-27T17:35:07Z",
+      "excerpt": "### What's broken? The spec doesn't cover a case it clearly should ### Where in the spec or docs? https://github.com/modelcontextprotocol/modelcontextprotocol/blob/b7a22b5b15a5db59de002a08699091e0808b7784/docs/specification/2026-07-28/client/elicitation.mdx#L17-L47 ### What should happen? At minimum, a security note in each spec should state plainly that an elicitation `accept` or an MCP Apps app-only tool call only ",
+      "body_hash": "75b844d64a62789616b6",
+      "number": 3589,
+      "labels": [
+        "documentation"
+      ],
+      "score": 92,
+      "reasons": [
+        "T1 watchlist",
+        "security: security",
+        "protocol: protocol",
+        "proposal: specification"
+      ],
+      "fingerprint": "b6640738b7d02fac63ad",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3590",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "CIMD lacks the SEP-837 `application_type` rule; loopback clients default to web",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3590",
+      "status": "open",
+      "created_at": "2026-11-25T18:35:58Z",
+      "updated_at": "2026-11-27T17:35:11Z",
+      "excerpt": "### What's broken? The spec doesn't cover a case it clearly should ### Where in the spec or docs? https://github.com/modelcontextprotocol/modelcontextprotocol/blob/2bbace557bbf2cb5d03d6f9b48905415cd7607b0/docs/specification/2026-07-28/basic/authorization/client-registration.mdx#L36-L42 ### What should happen? Extend SEP-837's `application_type` rule to client metadata documents: Client requirement: A client whose met",
+      "body_hash": "575c7015d72514570fe5",
+      "number": 3590,
+      "labels": [
+        "documentation"
+      ],
+      "score": 92,
+      "reasons": [
+        "T1 watchlist",
+        "security: authorization",
+        "protocol: protocol",
+        "proposal: sep-, specification"
+      ],
+      "fingerprint": "02c52dd10b534ae6bcff",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3591",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Authorization spec lacks token revocation (RFC 7009) guidance; grants outlive disconnecting or removing a server",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3591",
+      "status": "open",
+      "created_at": "2026-11-25T19:24:31Z",
+      "updated_at": "2026-11-27T17:35:15Z",
+      "excerpt": "### What's broken? The spec doesn't cover a case it clearly should ### Where in the spec or docs? https://github.com/modelcontextprotocol/modelcontextprotocol/blob/2bbace557bbf2cb5d03d6f9b48905415cd7607b0/docs/specification/2026-07-28/basic/authorization/index.mdx#L319-L334 ### What should happen? 1. **Client revocation on disconnect:** Clients **SHOULD** revoke their refresh token (and access token, if applicable) a",
+      "body_hash": "a0558f41a5b5462c77c7",
+      "number": 3591,
+      "labels": [
+        "documentation"
+      ],
+      "score": 92,
+      "reasons": [
+        "T1 watchlist",
+        "security: authorization, token",
+        "protocol: protocol",
+        "proposal: specification"
+      ],
+      "fingerprint": "9f6e1b3894fe70368c23",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-g7v6-hfx3-8rv6",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "Incomplete fix for GHSA-3rxj-6jhw-qfv7: robots.txt path normalisation in mcp-server-fetch still misses backslash and path-parameter spellings",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-g7v6-hfx3-8rv6",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T10:10:29Z",
+      "excerpt": "## Summary The fix for GHSA-3rxj-6jhw-qfv7 added a resolved-spelling check so robots.txt rules are matched against the path as an origin resolves it, not only as spelled. The normaliser (_resolved_path_url and _remove_dot_segments, src/fetch/src/mcp_server_fetch/server.py) decodes only %2f and %2e escapes, merges repeated slashes, and removes dot segments. It does not normalise backslash spellings (a literal backslas",
+      "body_hash": "476004db5cc7a5f9dea1",
+      "published_at": "2026-11-27T10:10:28Z",
+      "withdrawn_at": null,
+      "severity": "low",
+      "identifiers": [
+        {
+          "value": "GHSA-g7v6-hfx3-8rv6",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 89,
+      "reasons": [
+        "T2 watchlist",
+        "security: ghsa-",
+        "protocol: sse",
+        "advisory"
+      ],
+      "fingerprint": "9f4f920fab18a229e940",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/sparfenyuk/mcp-proxy/releases/tag/v0.15.1",
+      "source": "sparfenyuk/mcp-proxy",
+      "kind": "release",
+      "topic": "gateway",
+      "tier": 2,
+      "title": "v0.15.1",
+      "url": "https://github.com/sparfenyuk/mcp-proxy/releases/tag/v0.15.1",
+      "status": "published",
+      "created_at": "2026-11-29T17:27:49Z",
+      "updated_at": "2026-11-29T17:28:16Z",
+      "excerpt": "## Fixes - Exit quietly with status 130 on Ctrl-C in server mode, after closing stdio backends and session task groups, including on Python 3.10. (#334) - Preserve upstream tool-call protocol errors, including error codes and data needed for URL elicitation. Ordinary tool execution failures remain `isError` results; failed tool calls are not replayed. (#321) - Reject incomplete or explicitly empty OAuth2 client crede",
+      "body_hash": "0a016dd4510c0c42c77d",
+      "version": "v0.15.1",
+      "prerelease": false,
+      "published_at": "2026-11-29T17:28:16Z",
+      "labels": [],
+      "score": 89,
+      "reasons": [
+        "T2 watchlist",
+        "security: oauth",
+        "protocol: protocol, stdio",
+        "release"
+      ],
+      "fingerprint": "34aefe902070de031eb9",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3554",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Output Schema: say how a server can change a tool's `outputSchema` without breaking clients that cached it",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3554",
+      "status": "closed",
+      "created_at": "2026-11-15T22:50:57Z",
+      "updated_at": "2026-11-27T18:15:35Z",
+      "excerpt": "The Output Schema section says servers **MUST** return structured results that conform to the schema, and clients **SHOULD** validate them against it. It doesn't say which schema applies when the two sides hold different versions. Clients cache tool lists, so after a server changes a tool, a client can validate a new result against the old schema. What happened to us: our server removed two fields that a tool's `outp",
+      "body_hash": "9703450384cbe60de0ce",
+      "number": 3554,
+      "labels": [],
+      "score": 78,
+      "reasons": [
+        "T1 watchlist",
+        "breaking: breaking",
+        "protocol: schema"
+      ],
+      "fingerprint": "0f5fd7e0b3cf0f195d40",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3431",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Docs: quickstart MCP configs use unpinned `npx -y`, contradicting the Local Server Security guide",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3431",
+      "status": "closed",
+      "created_at": "2026-10-13T08:01:20Z",
+      "updated_at": "2026-11-29T02:03:52Z",
+      "excerpt": "### What's broken? The documentation is wrong or misleading ### Where in the spec or docs? https://modelcontextprotocol.io/docs/develop/connect-local-servers and https://modelcontextprotocol.io/examples ### What should happen? The beginner examples should follow the [Local Server Security](https://modelcontextprotocol.io/docs/tutorials/security/local-server-security) guide, which says to \"Install a specific version r",
+      "body_hash": "4a2bf24f52a3be317e4f",
+      "number": 3431,
+      "labels": [],
+      "score": 76,
+      "reasons": [
+        "T1 watchlist",
+        "security: security",
+        "protocol: protocol"
+      ],
+      "fingerprint": "32dcda079575b535be99",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3437",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Security best practices: SSRF section does not cover local stdio-to-HTTP bridges acting as OAuth clients",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3437",
+      "status": "closed",
+      "created_at": "2026-10-15T16:52:56Z",
+      "updated_at": "2026-11-27T20:31:20Z",
+      "excerpt": "### What's broken? The spec doesn't cover a case it clearly should ### Where in the spec or docs? https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices#server-side-request-forgery-ssrf Security Best Practices, section \"Server-Side Request Forgery (SSRF)\". Source file: `docs/docs/draft/tutorials/security/security_best_practices.mdx`. The spot is the end of \"DNS Resolution Considera",
+      "body_hash": "38ffef747d376a4d8e01",
+      "number": 3437,
+      "labels": [],
+      "score": 76,
+      "reasons": [
+        "T1 watchlist",
+        "security: security, oauth, ssrf",
+        "protocol: protocol, stdio"
+      ],
+      "fingerprint": "e9eb834b19bac8bf400b",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/1488",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "SEP-1488: securitySchemes in Tool Metadata for Mixed-Auth Servers",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/1488",
+      "status": "closed",
+      "created_at": "2025-09-18T00:38:37Z",
+      "updated_at": "2026-11-27T19:01:17Z",
+      "excerpt": "# SEP: securitySchemes in Tool Metadata for Mixed-Auth Servers Authors: Duke Kim (duke@openai.com), Thiago Hirai (thiago@openai.com) Status: Draft Sponsor: Nick Cooper (nickc@openai.com) Type: Standards Track Created: 2025-09-17 ## Summary We propose adding an optional securitySchemes field to MCP tool descriptors. This makes it possible for a server to mark which tools are open to everyone and which need auth. Clien",
+      "body_hash": "4bbce127e399cb85915c",
+      "number": 1488,
+      "labels": [
+        "SEP",
+        "auth",
+        "draft",
+        "security"
+      ],
+      "score": 72,
+      "reasons": [
+        "T1 watchlist",
+        "security: security",
+        "proposal: sep-, sep:"
+      ],
+      "fingerprint": "a8bc769446569d6bf384",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.7a2",
+      "source": "PrefectHQ/fastmcp",
+      "kind": "release",
+      "topic": "framework",
+      "tier": 1,
+      "title": "v4.2.7a2: We'll Call You",
+      "url": "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.7a2",
+      "status": "prerelease",
+      "created_at": "2026-11-29T23:41:42Z",
+      "updated_at": "2026-11-29T23:43:34Z",
+      "excerpt": "An MCP server can now call you. `fastmcp-events` adds webhook delivery: a client hands the server an `https` URL and a secret, and the server POSTs signed events to it, retried with the same `webhook-id` until they land, so clients that can't hold a connection open still get events. Webhooks are opt-in with `EventsExtension(webhooks=WebhookDelivery(...))`; the receiver must answer a verification challenge first, and ",
+      "body_hash": "0499dec164cf1c22add2",
+      "version": "v4.2.7a2",
+      "prerelease": true,
+      "published_at": "2026-11-29T23:43:34Z",
+      "labels": [],
+      "score": 71,
+      "reasons": [
+        "T1 watchlist",
+        "proposal: extension",
+        "release"
+      ],
+      "fingerprint": "db9e91bde8eab32fbe4e",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f33v-89w7-f9vc",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "mcp-server-git: `repo_path` expands environment variables and the error message discloses their values",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f33v-89w7-f9vc",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T10:11:09Z",
+      "excerpt": "**Package:** `mcp-server-git` (PyPI) 2026.11.18, with GitPython 3.2.1 **Severity (proposed):** Moderate. This is information disclosure of the server process's environment (API keys, tokens). It needs no authentication beyond the ability to influence a tool argument, for example through prompt injection. **CWE:** CWE-526 (Exposure of Sensitive Information Through Environmental Variables), CWE-209 (Error message conta",
+      "body_hash": "8f9092b899b7cb97740d",
+      "published_at": "2026-11-27T10:11:08Z",
+      "withdrawn_at": null,
+      "severity": "medium",
+      "identifiers": [
+        {
+          "value": "GHSA-f33v-89w7-f9vc",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 69,
+      "reasons": [
+        "T2 watchlist",
+        "security: token, injection",
+        "advisory"
+      ],
+      "fingerprint": "cbcedaba23e5a873981f",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wvv2-676g-r57j",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "mcp-server-git: git_remote credential redaction bypass via TAB in remote name or prefixed URL exposes host git credentials",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wvv2-676g-r57j",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T10:10:47Z",
+      "excerpt": "### Summary `mcp-server-git` (` .insteadOf` rewrite in their global `~/.gitconfig`, invoking the read-only `git_remote` tool (`readOnlyHint: true`) returns the **host user's own live Git token verbatim** in the tool output delivered to the model. ### Details Two assumptions in `src/git/src/mcp_server_git/server.py` compose to skip URL credential redaction: 1. **Unvalidated TAB delimiter in `_REMOTE_LINE` (`server.py:",
+      "body_hash": "60d008c6e5ac69667daa",
+      "published_at": "2026-11-27T10:10:46Z",
+      "withdrawn_at": null,
+      "severity": "medium",
+      "identifiers": [
+        {
+          "value": "GHSA-wvv2-676g-r57j",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 69,
+      "reasons": [
+        "T2 watchlist",
+        "security: token",
+        "advisory"
+      ],
+      "fingerprint": "b4c0d80412ba8df8bb41",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/229",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Pagination for tool/call",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/229",
+      "status": "closed",
+      "created_at": "2025-03-26T10:10:25Z",
+      "updated_at": "2026-11-27T18:54:52Z",
+      "excerpt": "Say I made an API call upon receiving the tool/call message, and the response is paginated. How to handle pagination at the server end. Since the specification doesn't talk about it much. https://spec.modelcontextprotocol.io/specification/draft/server/utilities/pagination/#operations-supporting-pagination",
+      "body_hash": "d6662728a8b3fbf691f5",
+      "number": 229,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol, pagination",
+        "proposal: specification"
+      ],
+      "fingerprint": "ef021e1a8558a78980f7",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2748",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "SEP-2352 Clarification",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2748",
+      "status": "closed",
+      "created_at": "2026-05-19T07:31:24Z",
+      "updated_at": "2026-11-29T02:08:28Z",
+      "excerpt": "### What's broken? The spec is ambiguous or self-contradictory ### Where in the spec or docs? https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2352/changes ### What should happen? I am implementing this SEP in the Go SDK and would like to clarify a couple of cases regarding client credential management: 1. The SEP states that clients that persist client credentials obtained via DCR must associate the",
+      "body_hash": "fd9fe45eea743e555b33",
+      "number": 2748,
+      "labels": [
+        "documentation",
+        "sdk/2026-07-feedback"
+      ],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol",
+        "proposal: sep-"
+      ],
+      "fingerprint": "a29f3b63508c9bb2dad3",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2939",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "SEP-2549: clarify whether cacheScope is required or defaults to public",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2939",
+      "status": "closed",
+      "created_at": "2026-06-18T01:24:57Z",
+      "updated_at": "2026-11-27T19:02:39Z",
+      "excerpt": "### What's broken? The spec is ambiguous or self-contradictory ### Where in the spec or docs? https://modelcontextprotocol.io/seps/2549-TTL-for-list-results ### What should happen? The spec should clearly define whether `cacheScope` is required on cacheable results, and what clients should do if it is absent. In particular: 1. Should conforming servers always emit `cacheScope`? 2. If `cacheScope` is missing from an o",
+      "body_hash": "ad46dbf3efef8d6b5b73",
+      "number": 2939,
+      "labels": [
+        "bug"
+      ],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol",
+        "proposal: sep-"
+      ],
+      "fingerprint": "66bb8d548f404850fd7b",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3003",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "[Spec Gap] Tool Execution Errors lack a schema-governed signal for LLM forwarding — structuredContent should be defined for error path",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3003",
+      "status": "closed",
+      "created_at": "2026-07-02T21:25:24Z",
+      "updated_at": "2026-11-27T21:59:31Z",
+      "excerpt": "### What's broken? The spec is ambiguous or self-contradictory ### Where in the spec or docs? https://modelcontextprotocol.io/specification/2025-11-25/server/tools ### What should happen? The use of unstructured content in the example for tool execution error without a textural reference of whether its proposed to be always used or it is up to the implementor choice is unclear. The gap this creates: Since content[].t",
+      "body_hash": "e6dbf14f40f797018121",
+      "number": 3003,
+      "labels": [
+        "bug"
+      ],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol, schema",
+        "proposal: specification"
+      ],
+      "fingerprint": "f73ce750399caf6ed463",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3430",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "[Spec & Ecosystem] Lack of enforced Server-level routing descriptions breaks LLM tool selection under Lazy/Deferred Loading (especially when paired with Agent Skills)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3430",
+      "status": "closed",
+      "created_at": "2026-10-13T07:06:27Z",
+      "updated_at": "2026-11-27T18:51:37Z",
+      "excerpt": "### What's broken? The spec doesn't cover a case it clearly should ### Where in the spec or docs? https://modelcontextprotocol.io/specification/2025-06-18/basic/lifecycle#initialization , https://modelcontextprotocol.io/specification/2025-06-18/server/tools , and schema.ts (InitializeResult / Implementation) ### What should happen? The MCP specification and documentation should explicitly address **Lazy / Deferred To",
+      "body_hash": "e62669df951149153843",
+      "number": 3430,
+      "labels": [
+        "bug"
+      ],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol, schema, lifecycle",
+        "proposal: specification"
+      ],
+      "fingerprint": "ba11c41ed2cc436711eb",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3491",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Nine small docs fixes in 2026-07-28: stale wording, a dead link, incomplete lists",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3491",
+      "status": "closed",
+      "created_at": "2026-10-31T10:49:50Z",
+      "updated_at": "2026-11-25T04:33:19Z",
+      "excerpt": "### What's broken? The documentation is wrong or misleading ### Where in the spec or docs? https://modelcontextprotocol.io/specification/2026-07-28/ (nine pages, each named below) ### What should happen? Each item names the fix inline; all are one-line documentation changes. ### What actually happens? - [ ] a) index, \"Extensions\": extensions are \"negotiated during initialization\". The changelog removes the initialize",
+      "body_hash": "ab1fd5df3a57e286f052",
+      "number": 3491,
+      "labels": [],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol, negotiat",
+        "proposal: specification, extension"
+      ],
+      "fingerprint": "ffa86605f24c8bed031a",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3571",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Clarify form elicitation requests with no input fields",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3571",
+      "status": "open",
+      "created_at": "2026-11-20T15:34:05Z",
+      "updated_at": "2026-11-27T17:36:23Z",
+      "excerpt": "### What's broken? The spec doesn't cover a case it clearly should ### Where in the spec or docs? https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation#form-mode-elicitation-requests ### What should happen? A form elicitation `requestedSchema` with no properties specified can still be a useful mechanism for confirmation/approval interactions where the server needs a user decision without additio",
+      "body_hash": "2188440fed371a69ac75",
+      "number": 3571,
+      "labels": [],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol, schema",
+        "proposal: specification"
+      ],
+      "fingerprint": "27a7e69113c378ed0001",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3576",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "docs: remove PostHog Code from the extension support matrix",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3576",
+      "status": "closed",
+      "created_at": "2026-11-22T00:10:25Z",
+      "updated_at": "2026-11-29T01:51:29Z",
+      "excerpt": "### What's broken? The documentation is wrong or misleading ### Where in the spec or docs? https://modelcontextprotocol.io/extensions/client-matrix ### What should happen? PostHog Code should not appear in the extension support matrix. ### What actually happens? The matrix lists PostHog Code as supporting MCP Apps. PostHog is withdrawing this listing. We're not working on PostHog Code anymore and, therefore, doesn't ",
+      "body_hash": "ed29e8059d7997a9912d",
+      "number": 3576,
+      "labels": [],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol",
+        "proposal: extension"
+      ],
+      "fingerprint": "266734875d9012fa900e",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3594",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Tier advancement: Swift SDK out of Tier 3 (Experimental)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3594",
+      "status": "closed",
+      "created_at": "2026-11-27T03:52:25Z",
+      "updated_at": "2026-11-27T16:21:48Z",
+      "excerpt": "--- labels: tier, swift-sdk, documentation, conformance title: Tier advancement: Swift SDK out of Tier 3 (Experimental) --- The Swift SDK (`modelcontextprotocol/swift-sdk`) is **Tier 3 (Experimental)** on MCP's SDK Tiering System (SEP-1730). This issue requests advancement to **Tier 2 (Commitment to Full Support)**, with the path to **Tier 1 (Fully Supported)** clearly tracked in the repo's new `ROADMAP.md`. ## Evide",
+      "body_hash": "c644c9666b1e4f676c19",
+      "number": 3594,
+      "labels": [],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol, conformance",
+        "proposal: sep-"
+      ],
+      "fingerprint": "a4a63be24c2ebd2c6082",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/610",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Proposal: Schema - list-schemas - new protocol element",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/610",
+      "status": "closed",
+      "created_at": "2025-05-30T20:12:33Z",
+      "updated_at": "2026-11-27T18:58:05Z",
+      "excerpt": "As originally discussed in: #358 but now an official proposal. The MCP protocol is quickly becoming the senses of LLMs. Now that we have both an input and output schema on our tools, we're able to tell the LLM exactly what they can expect from using it. We can now feel with the `tools` that we have and grab `resources` and have structured conversations with `prompts`. Now we need some way to describe the world. Some ",
+      "body_hash": "9648aa5eb579c4937946",
+      "number": 610,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 66,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol, sse, schema",
+        "proposal: proposal"
+      ],
+      "fingerprint": "487dcdcc4519d996da2c",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3whj-m8jj-x97q",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "Configured Git repository root can be retargeted through a .git pointer",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3whj-m8jj-x97q",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T10:09:50Z",
+      "excerpt": "# Configured Git repository root can be retargeted through a .git pointer ## Summary The `mcp-server-git` server accepts a configured repository root whose regular `.git` file points at a different repository, then returns that outside repository's committed content through `git_show` even though the direct outside path is rejected. This bypasses the `--repository` confinement promised by the maintained Git server an",
+      "body_hash": "eeae3efbd634f4958313",
+      "published_at": "2026-11-27T10:09:49Z",
+      "withdrawn_at": null,
+      "severity": "medium",
+      "identifiers": [
+        {
+          "value": "GHSA-3whj-m8jj-x97q",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 63,
+      "reasons": [
+        "T2 watchlist",
+        "protocol: sse",
+        "advisory"
+      ],
+      "fingerprint": "b1f8be3687e17aa99bfa",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-87qg-cmw8-jc5m",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "mcp-server-git: a repository's promisor configuration runs a program during a lazy fetch",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-87qg-cmw8-jc5m",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T21:29:17Z",
+      "excerpt": "### Summary `harden_repo()` pins a fixed set of command-bearing configuration keys, and none of them controls a transport. A repository's own `.git/config` can mark a remote as a promisor and name the program git runs to fetch from it: `remote. .uploadpack`, `core.sshCommand`, `core.alternateRefsCommand`, `core.gitProxy`, or a credential helper. When a tool needs an object the local store does not have, git starts a ",
+      "body_hash": "dfec5ad1a15f01a92c50",
+      "published_at": "2026-11-18T09:22:44Z",
+      "withdrawn_at": null,
+      "severity": "high",
+      "identifiers": [
+        {
+          "value": "GHSA-87qg-cmw8-jc5m",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 63,
+      "reasons": [
+        "T2 watchlist",
+        "protocol: transport",
+        "advisory"
+      ],
+      "fingerprint": "863f616b842713604ecd",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-qf89-h82f-h5r5",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "Git merge overwrites ignored local files despite no-overwrite-ignore",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-qf89-h82f-h5r5",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T10:09:11Z",
+      "excerpt": "# Git merge overwrites ignored local files despite no-overwrite-ignore ## Summary The pinned `mcp-server-git` 2026.11.18 source exposes `git_merge` through its shipped stdio MCP server. A `tools/call` request with `fast_forward_only=false` creates a divergent merge commit and replaces an ignored, operator-maintained `.env` with source-branch bytes, even though the helper passes Git's `--no-overwrite-ignore` option. T",
+      "body_hash": "5d984d1a16987dd28b81",
+      "published_at": "2026-11-27T10:09:10Z",
+      "withdrawn_at": null,
+      "severity": "low",
+      "identifiers": [
+        {
+          "value": "GHSA-qf89-h82f-h5r5",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 63,
+      "reasons": [
+        "T2 watchlist",
+        "protocol: sse, stdio",
+        "advisory"
+      ],
+      "fingerprint": "97bd8ef4d44ea554cb37",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/1f91d4918d3ac1bcba1ecfa06832c2ef1429994c",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "commit",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "docs: pin versions in local server examples (#3601)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/1f91d4918d3ac1bcba1ecfa06832c2ef1429994c",
+      "status": "committed",
+      "created_at": null,
+      "updated_at": "2026-11-29T02:03:10Z",
+      "excerpt": "docs: pin versions in local server examples (#3601) Pins exact versions in the local server examples so they match the Local Server Security guide. Fixes #3431. Thanks to @basitalisandhu for the report. --- _Generated by [Claude Code](https://claude.ai/code)_",
+      "body_hash": "0bff97117797a2496faf",
+      "labels": [],
+      "score": 61,
+      "reasons": [
+        "T1 watchlist",
+        "security: security"
+      ],
+      "fingerprint": "06518f3f65544a4c8295",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/ext-auth/issues/13",
+      "source": "modelcontextprotocol/ext-auth",
+      "kind": "issue_or_proposal",
+      "topic": "authorization",
+      "tier": 1,
+      "title": "Enterprise Managed Authorization - Clarifying Agent vs User Identity",
+      "url": "https://github.com/modelcontextprotocol/ext-auth/issues/13",
+      "status": "open",
+      "created_at": "2026-01-27T15:43:53Z",
+      "updated_at": "2026-11-28T05:40:23Z",
+      "excerpt": "While reviewing the *Enterprise-Managed Authorization* profile for MCP, I had a question from the perspective of an enterprise API provider (i.e., systems behind an MCP Server). In the current flow, access tokens ultimately presented to MCP Resource Servers identify a user (`sub`) and a client (`client_id`). However, **it is not clear** how a downstream API or system can determine whether a request is being executed ",
+      "body_hash": "98a200ee7476597cf223",
+      "number": 13,
+      "labels": [],
+      "score": 56,
+      "reasons": [
+        "T1 watchlist",
+        "security: authorization, token"
+      ],
+      "fingerprint": "c42ed754a87111ac99e6",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/21b4e9797253b2ce6db7839fd4d635690e3dbfc3",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "commit",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "docs: remove PostHog Code from the extension support matrix (#3600)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/21b4e9797253b2ce6db7839fd4d635690e3dbfc3",
+      "status": "committed",
+      "created_at": null,
+      "updated_at": "2026-11-29T01:51:15Z",
+      "excerpt": "docs: remove PostHog Code from the extension support matrix (#3600) Removes PostHog Code from the extension support matrix. PostHog is no longer working on it. Thanks to @rafaeelaudibert for the report. Fixes #3576 --- _Generated by [Claude Code](https://claude.ai/code)_",
+      "body_hash": "ae1dbc27424730e966e0",
+      "labels": [],
+      "score": 51,
+      "reasons": [
+        "T1 watchlist",
+        "proposal: extension"
+      ],
+      "fingerprint": "0ba5c616f377c9ec577a",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/125",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Add `examples` or similar to the standard schema",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/125",
+      "status": "closed",
+      "created_at": "2024-12-22T19:42:56Z",
+      "updated_at": "2026-11-27T21:55:00Z",
+      "excerpt": "### Is your feature request related to a problem? Please describe. I frequently encounter issues where, even with a proper input schema, the model I am using (Sonnet 3.5) tries to use the tool incorrectly. As recommended by the MCP documentation, I have solved this problem by including usage examples in the tool description. However, this is a conflation of purpose. Unstructured prompts containing semantic informatio",
+      "body_hash": "903a44f094b62d61fd87",
+      "number": 125,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 50,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: schema"
+      ],
+      "fingerprint": "1f28e7946df50d761cda",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/136",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Optional type info for Prompt parameters, or better allow JsonSchema for prompts as well",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/136",
+      "status": "closed",
+      "created_at": "2025-01-09T20:26:27Z",
+      "updated_at": "2026-11-27T21:56:27Z",
+      "excerpt": "Conceptually, prompts and tools are very similar, i.e., a prompt is a tool that returns a list of messages. However, the types of Prompts and Tools are unnecessarily different. Why not specify prompt parameters using JsonSchema as well. If that goes to far, I'd like to be able to specify an inputType for a PromptArgument such that the UI for entering them can reflect their types. export interface Prompt { /** * The n",
+      "body_hash": "df730ceee2ed7bd8e9ff",
+      "number": 136,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 50,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: schema"
+      ],
+      "fingerprint": "4240301ba475de6e8477",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/292",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Define a Standard MCP Configuration Schema",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/292",
+      "status": "open",
+      "created_at": "2025-04-08T15:51:13Z",
+      "updated_at": "2026-11-27T19:49:43Z",
+      "excerpt": "**Is your feature request related to a problem? Please describe.** I'm developing an MCP host. Existing MCP hosts read their configuration from a config JSON file, but I couldn’t find a standard configuration schema. Currently, each implementation appears to handle configuration independently in some popular projects/products. There are concerns with this situation from multiple perspectives: From the MCP host implem",
+      "body_hash": "2cb67e7297e2849fe886",
+      "number": 292,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 50,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: schema"
+      ],
+      "fingerprint": "bd8b6459453525b05978",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3581",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "FSIG membership table: update King Yew Choo's GitHub and Discord handles",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3581",
+      "status": "closed",
+      "created_at": "2026-11-23T16:58:47Z",
+      "updated_at": "2026-11-29T01:45:31Z",
+      "excerpt": "### What's broken? The documentation is wrong or misleading ### Where in the spec or docs? https://modelcontextprotocol.io/community/interest-groups/financial-services ### What should happen? The Membership table's row for King Yew Choo should show GitHub [@kingyewchoo](https://github.com/kingyewchoo) and Discord kingyewchoo. ### What actually happens? It shows GitHub @kychooo and Discord kychooo. My GitHub account k",
+      "body_hash": "53bda59872084ee07af1",
+      "number": 3581,
+      "labels": [],
+      "score": 50,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol"
+      ],
+      "fingerprint": "1e5328b133c760d1aa50",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3592",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "docs: Outdated mcp server test guide",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3592",
+      "status": "open",
+      "created_at": "2026-11-26T07:55:58Z",
+      "updated_at": "2026-11-27T18:34:05Z",
+      "excerpt": "### What's broken? The documentation is wrong or misleading ### Where in the spec or docs? https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server#testing-your-server-with-claude-for-desktop ### What should happen? The instructions and screenshot should be updated to: After clicking on the plus icon, hover over the “Plugins” menu. You should see your weather server listed: ### What actually happens? The ",
+      "body_hash": "aff604a5d8b830c15d1e",
+      "number": 3592,
+      "labels": [
+        "documentation"
+      ],
+      "score": 50,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol"
+      ],
+      "fingerprint": "d21943e25850c1da1f2c",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3604",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Draft ElicitResult schema rejects fractional numbers in form responses",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3604",
+      "status": "open",
+      "created_at": "2026-11-29T17:19:08Z",
+      "updated_at": "2026-11-29T17:19:08Z",
+      "excerpt": "### What's broken? The JSON schema disagrees with the spec prose ### Where in the spec or docs? https://github.com/modelcontextprotocol/modelcontextprotocol/blob/1f91d4918d3ac1bcba1ecfa06832c2ef1429994c/schema/draft/schema.json#L918-L950 ### What should happen? When an elicitation form requests a field of type `number`, both 21 and 21.5 are valid values. The `ElicitResult` schema should accept either value when the c",
+      "body_hash": "becef4ad6f7fc4433d0a",
+      "number": 3604,
+      "labels": [
+        "bug"
+      ],
+      "score": 50,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol, schema"
+      ],
+      "fingerprint": "c55d27a73f7d89cb989d",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/394",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "MCP Schema (schema.json) Missing Standard Protocol Version Identifier",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/394",
+      "status": "closed",
+      "created_at": "2025-04-23T01:41:48Z",
+      "updated_at": "2026-11-27T18:58:45Z",
+      "excerpt": "**Description** The official MCP JSON Schema (schema.json) currently lacks an explicit, machine-readable identifier within its content that specifies which version of the Model Context Protocol (e.g., 2024-11-05, 2025-03-26) it represents. While the associated TypeScript definitions (Schema.ts) include a constant like export const LATEST_PROTOCOL_VERSION = \"2025-03-26\";, the schema.json file does not have a standard ",
+      "body_hash": "356a395d103719ac70bd",
+      "number": 394,
+      "labels": [
+        "enhancement",
+        "schema"
+      ],
+      "score": 50,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: protocol, schema"
+      ],
+      "fingerprint": "a492db878d35b575647e",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/91",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Inconsistent Content Type Definitions in MCP Schema",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/91",
+      "status": "closed",
+      "created_at": "2024-11-30T17:40:19Z",
+      "updated_at": "2026-11-27T21:53:57Z",
+      "excerpt": "## Summary There are inconsistent definitions of the `content` field across different interfaces in the MCP schema. Some interfaces define `content` as a single value while others define it as an array, leading to potential confusion and bugs in implementations. ## Details ### Affected Interfaces - `ReadResourceResult`: Content defined as array ```ts contents: (TextResourceContents | BlobResourceContents)[]; ``` - `C",
+      "body_hash": "bbf8e04c75c21f1a4cb5",
+      "number": 91,
+      "labels": [
+        "bug"
+      ],
+      "score": 50,
+      "reasons": [
+        "T1 watchlist",
+        "protocol: schema"
+      ],
+      "fingerprint": "901a3823d6dbabfa1ca9",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3593",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "docs: add Chat with Work to the extension client matrix",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3593",
+      "status": "open",
+      "created_at": "2026-11-26T22:34:31Z",
+      "updated_at": "2026-11-27T17:36:03Z",
+      "excerpt": "### What's broken? A docs page is missing or a link is broken ### Where in the spec or docs? docs/extensions/client-matrix.mdx (the extension support matrix) ### What should happen? Chat with Work (https://chatwithwork.com) is listed in the matrix with MCP Apps and Tasks ticked. It is a hosted app for chats and AI bots at work. It connects to people's own remote MCP servers and to vendors' hosted ones, and declares M",
+      "body_hash": "582d86077831ed9d1f60",
+      "number": 3593,
+      "labels": [],
+      "score": 46,
+      "reasons": [
+        "T1 watchlist",
+        "proposal: extension"
+      ],
+      "fingerprint": "d3fd3f6166b66be050d8",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3603",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "docs: add a13n Harness UI to the extension client matrix",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3603",
+      "status": "open",
+      "created_at": "2026-11-29T02:36:12Z",
+      "updated_at": "2026-11-29T02:36:12Z",
+      "excerpt": "### What's broken? A docs page is missing or a link is broken ### Where in the spec or docs? docs/extensions/client-matrix.mdx (the extension support matrix) ### What should happen? a13n Harness UI is listed in the matrix with MCP Apps ticked. [a13n](https://github.com/converge-ai-labs/agent-foundation) is an open-source (Apache-2.0) agent harness and runtime. The browser interface of its Harness UI package renders M",
+      "body_hash": "e46c86465ad168e9a7a7",
+      "number": 3603,
+      "labels": [],
+      "score": 46,
+      "reasons": [
+        "T1 watchlist",
+        "proposal: extension"
+      ],
+      "fingerprint": "19a98ee43fbcb145687d",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1215",
+      "source": "modelcontextprotocol/kotlin-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 3,
+      "title": "feat(core): add Skills extension types and capability declaration (#1020)",
+      "url": "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1215",
+      "status": "open",
+      "created_at": "2026-11-23T07:28:00Z",
+      "updated_at": "2026-11-30T00:04:02Z",
+      "excerpt": "## Motivation and Context This is the first of several small PRs for #1020, which adds support for the Skills extension ([SEP-2640](https://modelcontextprotocol.io/extensions/skills/overview), `io.modelcontextprotocol/skills`). This PR adds only the wire types and the capability declaration. Directory reads, the client and server APIs, and the conformance scenarios follow in separate PRs (plan in the #1020 comment). ",
+      "body_hash": "30df51f667cf958b99c4",
+      "number": 1215,
+      "draft": false,
+      "head_sha": "26be25b8e7f8acc7e63bc6f0416ba3817d042171",
+      "merged_at": null,
+      "labels": [],
+      "score": 44,
+      "reasons": [
+        "T3 watchlist",
+        "protocol: protocol, capabilit, conformance",
+        "proposal: sep-, extension"
+      ],
+      "fingerprint": "e2d4197a1656e279a73e",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/ruby-sdk/pull/714",
+      "source": "modelcontextprotocol/ruby-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 3,
+      "title": "fix: unseal requestState tokens sealed with a fractional ttl",
+      "url": "https://github.com/modelcontextprotocol/ruby-sdk/pull/714",
+      "status": "merged",
+      "created_at": "2026-11-26T11:35:34Z",
+      "updated_at": "2026-11-28T15:09:17Z",
+      "excerpt": "A `RequestStateSecurity` built with a fractional `ttl:` now unseals its own tokens, and a ttl that is not finite is refused at construction. Fixes #713 ## Motivation and Context `RequestStateSecurity.new` accepts any positive `Numeric` as `ttl:` (`lib/mcp/server/request_state_security.rb:41`), but `seal` writes `exp` as `Time.now.to_i + ttl` (`:54`) and `unseal` only accepts an `Integer` `exp` (`:110`). With a ttl su",
+      "body_hash": "b0c974b986d15031d903",
+      "number": 714,
+      "draft": false,
+      "head_sha": "cded108f129b0bbb0bb4662b0ee030e5af418d3f",
+      "merged_at": "2026-11-28T15:09:17Z",
+      "labels": [],
+      "score": 44,
+      "reasons": [
+        "T3 watchlist",
+        "security: security, token",
+        "merged implementation; verify release separately"
+      ],
+      "fingerprint": "55dcab07316db47e75e2",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/ruby-sdk/pull/725",
+      "source": "modelcontextprotocol/ruby-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 3,
+      "title": "Sign the forged token of the key confusion test without `JWT.encode`",
+      "url": "https://github.com/modelcontextprotocol/ruby-sdk/pull/725",
+      "status": "merged",
+      "created_at": "2026-11-28T15:38:06Z",
+      "updated_at": "2026-11-28T15:47:04Z",
+      "excerpt": "## Motivation and Context `test_rejects_hs256_key_confusion` presents the verifier with a token signed with HS256, using the RSA public key as the HMAC secret, and expects it to be refused. It built that token with `JWT.encode`. jwt 3.3.2 refuses to sign with a public key or a certificate as an HMAC secret, so the test now errors with `JWT::EncodeError` before it reaches the verifier, and CI fails on every Ruby versi",
+      "body_hash": "bb407ef3bdce3acd7b84",
+      "number": 725,
+      "draft": false,
+      "head_sha": "88cdb524662d3a139340b32ec185a0728ba2d227",
+      "merged_at": "2026-11-28T15:46:58Z",
+      "labels": [],
+      "score": 44,
+      "reasons": [
+        "T3 watchlist",
+        "security: token",
+        "merged implementation; verify release separately"
+      ],
+      "fingerprint": "23adccb5741878971f50",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-48j5-hj63-c82c",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "Memory saveGraph temp-path race exposes protected files through symlinked chmod",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-48j5-hj63-c82c",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T10:08:52Z",
+      "excerpt": "# Memory saveGraph temp-path race exposes protected files through symlinked chmod ## Summary On Linux, a local account that can write entries in a shared Memory graph directory can watch for a `create_entities` save and replace its randomized temporary pathname with a symlink to another file. In the confirmed route, `saveGraph` then applies the graph's mode to the symlink target and renames the symlink onto the graph",
+      "body_hash": "f5770cfa89275282504b",
+      "published_at": "2026-11-27T10:08:51Z",
+      "withdrawn_at": null,
+      "severity": "medium",
+      "identifiers": [
+        {
+          "value": "GHSA-48j5-hj63-c82c",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 43,
+      "reasons": [
+        "T2 watchlist",
+        "advisory"
+      ],
+      "fingerprint": "0c7cdaf91524c375e513",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-5pwg-5xfw-x322",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "mcp-server-git: git_show can read outside --repository after a concurrent alternates rewrite",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-5pwg-5xfw-x322",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T10:09:29Z",
+      "excerpt": "# mcp-server-git: git_show can read outside --repository after a concurrent alternates rewrite ## Summary When `mcp-server-git` is configured with `--repository`, a caller who can invoke its `git_show` tool and the Filesystem server's `write_file` tool can race a regular `.git/objects/info/alternates` rewrite after Git's repository check. `git_show` then returns an object stored only in a sibling repository, bypassin",
+      "body_hash": "e8769c9b8f63004b07cb",
+      "published_at": "2026-11-27T10:09:28Z",
+      "withdrawn_at": null,
+      "severity": "medium",
+      "identifiers": [
+        {
+          "value": "GHSA-5pwg-5xfw-x322",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 43,
+      "reasons": [
+        "T2 watchlist",
+        "advisory"
+      ],
+      "fingerprint": "858a0295481ce6603145",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6663-fm5v-gqm5",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "mcp-server-git runs programs named by a repository's own .git/config through the Git LFS filter",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6663-fm5v-gqm5",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T10:10:10Z",
+      "excerpt": "### Summary `mcp-server-git` promises that it never runs a program that a repository's own configuration names. The promise does not hold when Git LFS is installed. A repository's `.git/config` can name a program in a Git LFS key. The server runs that program on the read-only tool `git_status`. The result is code execution as the user who runs the server. Tested at commit `c799c8552b0f27b7a33a7b9233773da144dddcf5`, p",
+      "body_hash": "753623e0c06d9ce1a011",
+      "published_at": "2026-11-27T10:10:10Z",
+      "withdrawn_at": null,
+      "severity": "high",
+      "identifiers": [
+        {
+          "value": "GHSA-6663-fm5v-gqm5",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 43,
+      "reasons": [
+        "T2 watchlist",
+        "advisory"
+      ],
+      "fingerprint": "73495d5a74857ae12118",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594",
+      "source": "modelcontextprotocol/servers",
+      "kind": "advisory",
+      "topic": "reference-server",
+      "tier": 2,
+      "title": "mcp-server-git: a submodule's own configuration still runs programs on `git_diff` (with `diff.submodule=diff`) and on `git_checkout` / `git_add`",
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594",
+      "status": "published",
+      "created_at": null,
+      "updated_at": "2026-11-27T21:30:06Z",
+      "excerpt": "**Affected:** `mcp-server-git` 2026.11.11 (release v2.4.0), the latest release. Tested with git 2.53.0 and GitPython 3.2.1 on macOS. ### Summary The README says the server \"never runs a program\" a repository's configuration names, and that `git_status`, `git_diff_unstaged` and `git_diff` pass `--ignore-submodules=dirty` \"because looking for changes inside a submodule runs Git under the submodule's own configuration\".",
+      "body_hash": "0e62b124586434c044e4",
+      "published_at": "2026-11-18T09:24:57Z",
+      "withdrawn_at": null,
+      "severity": "high",
+      "identifiers": [
+        {
+          "value": "GHSA-8wv7-r664-7594",
+          "type": "GHSA"
+        }
+      ],
+      "labels": [],
+      "score": 43,
+      "reasons": [
+        "T2 watchlist",
+        "advisory"
+      ],
+      "fingerprint": "568778471bf82ee549e7",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/ext-apps/pull/880",
+      "source": "modelcontextprotocol/ext-apps",
+      "kind": "pull_request",
+      "topic": "extension",
+      "tier": 2,
+      "title": "Report auto-resize changes when App portals open",
+      "url": "https://github.com/modelcontextprotocol/ext-apps/pull/880",
+      "status": "open",
+      "created_at": "2026-11-29T17:18:26Z",
+      "updated_at": "2026-11-29T19:36:17Z",
+      "excerpt": "Fixes #686. An absolutely positioned popover can increase scrollable content without resizing either box observed by App's auto-resize logic. Observe body subtree mutations and coalesce them with resize events on the same animation frame. Include body overflow and direct absolute children in the height calculation. Disconnect both observers and cancel any pending frame on cleanup. ## Verification - Headless Chrome 15",
+      "body_hash": "85a0bd909d10a52ba7dd",
+      "number": 880,
+      "draft": false,
+      "head_sha": "0c1b8f1d1503953d23eef50d100b90fccbcdf739",
+      "merged_at": null,
+      "labels": [],
+      "score": 38,
+      "reasons": [
+        "T2 watchlist",
+        "protocol: cancel"
+      ],
+      "fingerprint": "6e15c53f1248404162db",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/go-sdk/pull/1556",
+      "source": "modelcontextprotocol/go-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 2,
+      "title": "mcp: observe negotiated protocol version and cancellations in ioConn",
+      "url": "https://github.com/modelcontextprotocol/go-sdk/pull/1556",
+      "status": "closed",
+      "created_at": "2026-11-28T13:15:43Z",
+      "updated_at": "2026-11-28T13:15:55Z",
+      "excerpt": "Fixes #1516 ## Summary When a user wraps a stdio-style `Connection` (`StdioTransport`, `IOTransport`, `InMemoryTransport`) to observe or decorate JSON-RPC messages (e.g., for metrics, tracing, or auditing), the outer wrapper cannot implement the unexported `serverConnection` or internal `jsonrpc2.ResponseDropper` interfaces. As a result, `ioConn` never learned the negotiated protocol version and never dropped respons",
+      "body_hash": "331ac659b2ecab5d0867",
+      "number": 1556,
+      "draft": false,
+      "head_sha": "69eb30721046dc827e297e64abcf4f4ddeb94272",
+      "merged_at": null,
+      "labels": [
+        "missing-issue-link"
+      ],
+      "score": 38,
+      "reasons": [
+        "T2 watchlist",
+        "protocol: protocol, transport, stdio"
+      ],
+      "fingerprint": "d2d68833699c39270b7b",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/ruby-sdk/pull/718",
+      "source": "modelcontextprotocol/ruby-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 3,
+      "title": "fix: check the ids of SSE messages in the HTTP client",
+      "url": "https://github.com/modelcontextprotocol/ruby-sdk/pull/718",
+      "status": "merged",
+      "created_at": "2026-11-26T11:36:47Z",
+      "updated_at": "2026-11-29T16:20:23Z",
+      "excerpt": "`MCP::Client::HTTP` no longer returns another request's response from a POST's SSE stream, and a server request whose id it cannot write back no longer fails the request being sent. Fixes #717 ## Motivation and Context `MCP::Client::HTTP` reads the SSE stream a POST is answered with through `SSEStream`, which has two gaps that `MCP::Client::Stdio` does not have. It takes the first event carrying `result` or `error` a",
+      "body_hash": "d1b1c15ab956e8508316",
+      "number": 718,
+      "draft": false,
+      "head_sha": "67dab994b7cdc1c434298e83b5bd647e236120ec",
+      "merged_at": "2026-11-29T16:20:23Z",
+      "labels": [],
+      "score": 38,
+      "reasons": [
+        "T3 watchlist",
+        "protocol: sse, stdio",
+        "merged implementation; verify release separately"
+      ],
+      "fingerprint": "964a42345350afe2390d",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/ruby-sdk/pull/723",
+      "source": "modelcontextprotocol/ruby-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 3,
+      "title": "Release 1.12.0",
+      "url": "https://github.com/modelcontextprotocol/ruby-sdk/pull/723",
+      "status": "merged",
+      "created_at": "2026-11-28T00:04:10Z",
+      "updated_at": "2026-11-28T06:02:30Z",
+      "excerpt": "This release adds `tools_list_handler`, a block that returns the tools for a request, so the visible tools can depend on the caller: `tools/list` advertises what it returns, and `tools/call` and the `Mcp-Param-*` header check resolve a tool against the same collection. With `stream_request_notifications: true`, the Streamable HTTP transport delivers the notifications of an MCP 2026-07-28 request as they are emitted. ",
+      "body_hash": "85df0dc51d94210b3d68",
+      "number": 723,
+      "draft": false,
+      "head_sha": "3d68c8489e744c98baff9cf0c6182ad36576d433",
+      "merged_at": "2026-11-28T06:02:25Z",
+      "labels": [],
+      "score": 38,
+      "reasons": [
+        "T3 watchlist",
+        "protocol: transport, streamable",
+        "merged implementation; verify release separately"
+      ],
+      "fingerprint": "174bfcc55fea16bd693c",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/rust-sdk/pull/1206",
+      "source": "modelcontextprotocol/rust-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 2,
+      "title": "fix: reject replies from retired streamable http sessions",
+      "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1206",
+      "status": "closed",
+      "created_at": "2026-08-23T14:59:26Z",
+      "updated_at": "2026-11-29T21:16:26Z",
+      "excerpt": "## Summary Fix the late-handler reply issue from [Dale's review](https://github.com/modelcontextprotocol/rust-sdk/pull/1186#discussion_r3837437415). This PR is based on `main`, independently of the worker refactor in #1205. The late-handler routing issue predates #1186. Whichever follow-up lands second will need a rebase to combine their transport changes. - Record the local transport and session generation when an i",
+      "body_hash": "07b36e0a23445a283143",
+      "number": 1206,
+      "draft": false,
+      "head_sha": "677b3e20a255584a22812367e9e91428212748fe",
+      "merged_at": null,
+      "labels": [
+        "T-core",
+        "T-test",
+        "T-transport"
+      ],
+      "score": 38,
+      "reasons": [
+        "T2 watchlist",
+        "protocol: protocol, transport, streamable"
+      ],
+      "fingerprint": "33ade51b60c0366d15ac",
+      "change_type": "updated",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/rust-sdk/pull/1515",
+      "source": "modelcontextprotocol/rust-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 2,
+      "title": "fix(server): advertise Router capabilities in initialize and discover",
+      "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1515",
+      "status": "open",
+      "created_at": "2026-11-29T06:16:40Z",
+      "updated_at": "2026-11-29T14:12:45Z",
+      "excerpt": "This PR fixes [issue #1514](https://github.com/modelcontextprotocol/rust-sdk/issues/1514). It declares the capabilities of `handler::server::router::Router` in the responses clients actually receive. ## Motivation and Context Fixes #1514. `Router` serves the tool and prompt methods itself, but forwards `initialize` and `server/discover` to the wrapped handler, so its `get_info` override was never sent and a handler w",
+      "body_hash": "b8d1010f307e4748534c",
+      "number": 1515,
+      "draft": false,
+      "head_sha": "c5936eb1fd6b875ec958c195dcd65df43000a804",
+      "merged_at": null,
+      "labels": [
+        "T-core",
+        "T-handler",
+        "T-test"
+      ],
+      "score": 38,
+      "reasons": [
+        "T2 watchlist",
+        "protocol: protocol, capabilit"
+      ],
+      "fingerprint": "916acd4313fd1f54607b",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/rust-sdk/pull/1519",
+      "source": "modelcontextprotocol/rust-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 2,
+      "title": "fix(transport): keep the server SSE retry interval across reconnects",
+      "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1519",
+      "status": "open",
+      "created_at": "2026-11-29T18:15:13Z",
+      "updated_at": "2026-11-29T23:41:05Z",
+      "excerpt": "When a Streamable HTTP SSE stream ends cleanly, `SseAutoReconnectStream` waits for the server's `retry` value before reconnecting, but it reads it with `.take()`. So only the first reconnect uses it. After that the client falls back to its retry policy (1 second with the default `ExponentialBackoff`), even though the server never sent a new value. The transports spec says the client MUST respect the `retry` field, an",
+      "body_hash": "bfe22cdde7e9792baf05",
+      "number": 1519,
+      "draft": false,
+      "head_sha": "3525bf7fce4213e031a9fca069e30b550eeb2fef",
+      "merged_at": null,
+      "labels": [
+        "T-core",
+        "T-transport"
+      ],
+      "score": 38,
+      "reasons": [
+        "T2 watchlist",
+        "protocol: transport, streamable, sse"
+      ],
+      "fingerprint": "ac70a249f7f8cad1695c",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/a00e85bc43e56c91cf4398fcff9f6e28f6907230",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "commit",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "docs(community): update King Yew Choo's handles in the FSIG charter (#3599)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/a00e85bc43e56c91cf4398fcff9f6e28f6907230",
+      "status": "committed",
+      "created_at": null,
+      "updated_at": "2026-11-29T01:45:02Z",
+      "excerpt": "docs(community): update King Yew Choo's handles in the FSIG charter (#3599) Human: @localden _Requested by **Den** · [project thread](https://claude.ai/code/project/chan_01Bzyr6VAkCeeUXG84MjhGvn?thread=cmsg_01Bzyr6VAkCeeUXG84MjhGvnPCtT4tXoVtJ9ZUaqjRTw7s)_ Updates the GitHub and Discord handles for King Yew Choo in the Financial Services IG membership table. The GitHub account was renamed. Thanks to @kingyewchoo for t",
+      "body_hash": "161bcced41223a10ddb5",
+      "labels": [],
+      "score": 35,
+      "reasons": [
+        "T1 watchlist"
+      ],
+      "fingerprint": "349cf8bf211fa8b6756f",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/df96e7bd00c1f41674ae8dc7e35178c05f9fdf9f",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "commit",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "feat(blog): show four authors on share cards before \"and N more\" (#3598)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/df96e7bd00c1f41674ae8dc7e35178c05f9fdf9f",
+      "status": "committed",
+      "created_at": null,
+      "updated_at": "2026-11-28T19:20:25Z",
+      "excerpt": "feat(blog): show four authors on share cards before \"and N more\" (#3598) Share cards cut a long author list to three names plus \"and N more\". This moves the cutoff up by one name: the card now shows four names before \"and N more\". So that the last line never reads \"and 1 more\" in place of a single name, a post with five authors lists all five. Six or more show the first four plus \"and N more\" (N = total − 4). Posts w",
+      "body_hash": "5787362f65bd1efa9819",
+      "labels": [],
+      "score": 35,
+      "reasons": [
+        "T1 watchlist"
+      ],
+      "fingerprint": "2d5b113682f8ead1f428",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/130",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "JSON resources",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/130",
+      "status": "closed",
+      "created_at": "2025-01-02T19:44:39Z",
+      "updated_at": "2026-11-27T21:55:38Z",
+      "excerpt": "**Is your feature request related to a problem? Please describe.** Sometimes I want to give Claude access to a large JSON. It can’t all go into context, though. Even if it can fit, performance can be poor. **Describe the solution you'd like** I would like there to be a JSON resource type (in addition to binary and text). Whenever a JSON resource is provided, Claude is able to access properties such accessing key cont",
+      "body_hash": "ffdf85e39b096b9203f2",
+      "number": 130,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 30,
+      "reasons": [
+        "T1 watchlist"
+      ],
+      "fingerprint": "41418cc21c442c448020",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/155",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "Passing attachments (resources) to MCP servers?",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/155",
+      "status": "closed",
+      "created_at": "2025-02-01T00:28:14Z",
+      "updated_at": "2026-11-27T18:59:53Z",
+      "excerpt": "**Is your feature request related to a problem? Please describe.** As I was reading through the documentation, and experimenting with Claude Desktop and my own MCP server implementation, I couldn't find a way to pass a binary file as an 'attachment' to MCP server. I can return a 'resource', but apparently there's no way to provide resource to the MCP tool call. **Describe the solution you'd like** I would like to sup",
+      "body_hash": "d78b17218c20a1d5b5fd",
+      "number": 155,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 30,
+      "reasons": [
+        "T1 watchlist"
+      ],
+      "fingerprint": "f4eba561a6d72e6a52cb",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/699",
+      "source": "modelcontextprotocol/modelcontextprotocol",
+      "kind": "issue_or_proposal",
+      "topic": "protocol",
+      "tier": 1,
+      "title": "EmbeddedResource returns a single content block, ReadResourceResult returns an array",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/699",
+      "status": "closed",
+      "created_at": "2025-06-10T16:37:31Z",
+      "updated_at": "2026-11-27T21:57:49Z",
+      "excerpt": "**Is your feature request related to a problem? Please describe.** `EmbeddedResource` delivers a content block and a uri, where the uri can be used to re-fetch later via `resources/read`. However, the result of the latter (a `ReadResourceResult`) delivers an array of content blocks. Practical consequence is that `EmbeddedResource`s can't embed the full content of multi-block resources. Less practically, it's an incon",
+      "body_hash": "52a65cc3658e7fe0c72b",
+      "number": 699,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 30,
+      "reasons": [
+        "T1 watchlist"
+      ],
+      "fingerprint": "920848ab5227e4d95c94",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/ext-skills/pull/180",
+      "source": "modelcontextprotocol/ext-skills",
+      "kind": "pull_request",
+      "topic": "extension",
+      "tier": 2,
+      "title": "Add criteria for listing implementations",
+      "url": "https://github.com/modelcontextprotocol/ext-skills/pull/180",
+      "status": "merged",
+      "created_at": "2026-11-29T00:17:50Z",
+      "updated_at": "2026-11-29T16:09:32Z",
+      "excerpt": "Adds a Listing Implementations section to CONTRIBUTING.md and a decision log entry, following discussion with the WG leads on 2026-11-27/28. - Rows need public source or docs, a status from the legend, and a one-line note without marketing copy. - Every table (SDKs, servers, gateways, hosts) requires checkable signs of broad interest: an established organization behind the project, or both outside users and a maintai",
+      "body_hash": "709e172b1faa0701911f",
+      "number": 180,
+      "draft": false,
+      "head_sha": "3827839c6f7dc0e44d40c102e22fb2e0bf94e3c4",
+      "merged_at": "2026-11-29T16:09:29Z",
+      "labels": [],
+      "score": 28,
+      "reasons": [
+        "T2 watchlist",
+        "merged implementation; verify release separately"
+      ],
+      "fingerprint": "51a97d27437b078283bd",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/ext-apps/pull/879",
+      "source": "modelcontextprotocol/ext-apps",
+      "kind": "pull_request",
+      "topic": "extension",
+      "tier": 2,
+      "title": "Add opt-in prompts/get handler to AppBridge",
+      "url": "https://github.com/modelcontextprotocol/ext-apps/pull/879",
+      "status": "open",
+      "created_at": "2026-11-29T16:49:37Z",
+      "updated_at": "2026-11-29T19:36:17Z",
+      "excerpt": "Fixes #876. Adds an opt-in `AppBridge.ongetprompt` handler for view-originated `prompts/get` requests. The callback receives the typed request parameters and request context, and returns a `GetPromptResult`. Hosts can apply their own policy before fetching a prompt. Without a handler, or after it is cleared, the bridge returns Method not found. ## Verification - The in-memory App/AppBridge regression failed on upstre",
+      "body_hash": "c9c6dba609e81d9e8d12",
+      "number": 879,
+      "draft": false,
+      "head_sha": "f7ee9971d63aaff97c9dbf7230a9d47184327559",
+      "merged_at": null,
+      "labels": [],
+      "score": 18,
+      "reasons": [
+        "T2 watchlist"
+      ],
+      "fingerprint": "17eac5084bed27d93bf3",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/rust-sdk/pull/1517",
+      "source": "modelcontextprotocol/rust-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 2,
+      "title": "fix(model): omit params instead of sending null in custom requests and notifications",
+      "url": "https://github.com/modelcontextprotocol/rust-sdk/pull/1517",
+      "status": "open",
+      "created_at": "2026-11-29T12:51:16Z",
+      "updated_at": "2026-11-29T14:55:09Z",
+      "excerpt": "Fixes #1516 `CustomRequest` and `CustomNotification` without params were sent with `\"params\": null`. JSON-RPC 2.0 doesn't allow that, and the TypeScript SDK rejects such messages. `ProxyOptionalParam` now skips `params` when it is `None`, so these messages are sent as `{\"method\": ...}`. This matches how meta-less `RequestNoParam` messages are already sent. `ProxyOptionalParam` is serialized only by the `CustomRequest",
+      "body_hash": "8e99545f86b2a2ab030e",
+      "number": 1517,
+      "draft": false,
+      "head_sha": "7e91a6d0b4c2b2ef98a376846c098fbcefc62b78",
+      "merged_at": null,
+      "labels": [
+        "T-core",
+        "T-model"
+      ],
+      "score": 18,
+      "reasons": [
+        "T2 watchlist"
+      ],
+      "fingerprint": "106205fd70ccd17d7f84",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/ext-skills/pull/179",
+      "source": "modelcontextprotocol/ext-skills",
+      "kind": "pull_request",
+      "topic": "extension",
+      "tier": 2,
+      "title": "TEST: Copilot review of implementation listing criteria (do not merge)",
+      "url": "https://github.com/modelcontextprotocol/ext-skills/pull/179",
+      "status": "closed",
+      "created_at": "2026-11-29T00:03:16Z",
+      "updated_at": "2026-11-29T00:09:29Z",
+      "excerpt": "Draft for testing only. Do not merge. Checks whether Copilot code review follows the link from `.github/instructions/implementations.instructions.md` to the Listing Implementations section of `CONTRIBUTING.md`. The second commit adds a made-up server row (Sunny Deals MCP, linking to example.com) that should fail those criteria. It will be dropped before the real change is proposed. 🤖 Generated with [Claude Code](http",
+      "body_hash": "9b5da3dc71061312f749",
+      "number": 179,
+      "draft": true,
+      "head_sha": "4de150a57dfcf57db835fb24b7eccc01f4218456",
+      "merged_at": null,
+      "labels": [],
+      "score": 8,
+      "reasons": [
+        "T2 watchlist",
+        "draft PR"
+      ],
+      "fingerprint": "785ec84c309e04408622",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    },
+    {
+      "id": "https://github.com/modelcontextprotocol/php-sdk/pull/783",
+      "source": "modelcontextprotocol/php-sdk",
+      "kind": "pull_request",
+      "topic": "sdk",
+      "tier": 3,
+      "title": "[Server] Let `ToolCallException` carry structured content",
+      "url": "https://github.com/modelcontextprotocol/php-sdk/pull/783",
+      "status": "open",
+      "created_at": "2026-11-29T14:05:57Z",
+      "updated_at": "2026-11-29T14:09:00Z",
+      "excerpt": "A tool can report a failure with machine-readable details by returning a `CallToolResult` with `isError: true` and a `structuredContent`, but not by throwing a `ToolCallException`, which only carries a message. This adds a `structuredContent` argument to the exception, and `CallToolHandler` sends it as the `structuredContent` of the error result, with the same warning as for a self-built result when it is not a JSON ",
+      "body_hash": "5a98ef9d010d3270eafb",
+      "number": 783,
+      "draft": false,
+      "head_sha": "17caf0bfda2965051cc99a5ddb0c2f4c3bc64b06",
+      "merged_at": null,
+      "labels": [],
+      "score": 8,
+      "reasons": [
+        "T3 watchlist"
+      ],
+      "fingerprint": "099147ad054be031f4ea",
+      "change_type": "new",
+      "observed_at": "2026-11-30T01:20:44+00:00"
+    }
+  ],
+  "last_run": {
+    "schema_version": 1,
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T01:20:44+00:00",
+    "lookback_days": 14,
+    "baseline": false,
+    "item_count": 500,
+    "changes_this_run": 63,
+    "sources": [
+      {
+        "source": "IBM/mcp-context-forge",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 19,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 32,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "IBM/mcp-context-forge",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "PrefectHQ/fastmcp",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 25,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 155,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "PrefectHQ/fastmcp",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "Tencent/AI-Infra-Guard",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 67,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "Tencent/AI-Infra-Guard",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "awslabs/mcp",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 20,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 238,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "awslabs/mcp",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "cloudflare-mcp",
+        "kind": "feed",
+        "status": "ok",
+        "entries_available": 20,
+        "entries_in_window": 0
+      },
+      {
+        "source": "cloudflare/agents",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 2,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "status": "failed"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "cloudflare/agents",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "cloudflare/workers-oauth-provider",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 2,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 42,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "cloudflare/workers-oauth-provider",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "cloudflare/workers-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 6,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "cloudflare/workers-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "getsentry/toolkit",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 53,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "getsentry/toolkit",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "github/github-mcp-server",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 2,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 89,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "github/github-mcp-server",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "lastmile-ai/mcp-agent",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 9,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "lastmile-ai/mcp-agent",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "mcp-official-blog",
+        "kind": "feed",
+        "status": "ok",
+        "entries_available": 30,
+        "entries_in_window": 1
+      },
+      {
+        "source": "microsoft/playwright-mcp",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 76,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "microsoft/playwright-mcp",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/agents-wg",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "issues": {
+            "status": "failed"
+          },
+          "commits": {
+            "fetched": 1,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/agents-ig",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/conformance",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "status": "failed"
+          },
+          "releases": {
+            "fetched": 17,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/conformance",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/csharp-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 1,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 50,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/csharp-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/ext-apps",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 100,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 41,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "ok",
+        "canonical_name": "modelcontextprotocol/ext-apps",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/ext-auth",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 28,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "issues": {
+            "fetched": 42,
+            "capped": false,
+            "status": "ok"
+          },
+          "commits": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "ok",
+        "canonical_name": "modelcontextprotocol/ext-auth",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/ext-skills",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 100,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 1,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "ok",
+        "canonical_name": "modelcontextprotocol/ext-skills",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/ext-tasks",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 27,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "status": "failed"
+          },
+          "releases": {
+            "fetched": 4,
+            "capped": false,
+            "status": "ok"
+          },
+          "issues": {
+            "fetched": 38,
+            "capped": false,
+            "status": "ok"
+          },
+          "commits": {
+            "status": "failed"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/ext-tasks",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/go-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 100,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 4,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 33,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "ok",
+        "canonical_name": "modelcontextprotocol/go-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/inspector",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 20,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 81,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/inspector",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/java-sdk",
+        "kind": "repository",
+        "endpoints": {},
+        "status": "failed"
+      },
+      {
+        "source": "modelcontextprotocol/kotlin-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 100,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 3,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 31,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "ok",
+        "canonical_name": "modelcontextprotocol/kotlin-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/mcpb",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 20,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/mcpb",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/modelcontextprotocol",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "status": "failed"
+          },
+          "releases": {
+            "fetched": 9,
+            "capped": false,
+            "status": "ok"
+          },
+          "issues": {
+            "fetched": 200,
+            "capped": false,
+            "status": "ok"
+          },
+          "commits": {
+            "fetched": 35,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/modelcontextprotocol",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/php-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 100,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 2,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 14,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "ok",
+        "canonical_name": "modelcontextprotocol/php-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/python-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "status": "failed"
+          },
+          "releases": {
+            "status": "failed"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/python-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/registry",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 14,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 56,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/registry",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/ruby-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 100,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 7,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "status": "failed"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/ruby-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/rust-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 100,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 8,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "status": "failed"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/rust-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/servers",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 100,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 37,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "status": "failed"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/servers",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/swift-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 23,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/swift-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "modelcontextprotocol/transports-wg",
+        "kind": "repository",
+        "endpoints": {},
+        "status": "failed"
+      },
+      {
+        "source": "modelcontextprotocol/typescript-sdk",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "status": "failed"
+          },
+          "releases": {
+            "status": "failed"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "modelcontextprotocol/typescript-sdk",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "snyk/agent-scan",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "fetched": 100,
+            "capped": false,
+            "status": "ok"
+          },
+          "security-advisories": {
+            "fetched": 0,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "status": "failed"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "snyk/agent-scan",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "sparfenyuk/mcp-proxy",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 4,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "fetched": 25,
+            "capped": false,
+            "status": "ok"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "sparfenyuk/mcp-proxy",
+        "archived": false,
+        "default_branch": "main"
+      },
+      {
+        "source": "stacklok/toolhive",
+        "kind": "repository",
+        "endpoints": {
+          "pulls": {
+            "status": "failed"
+          },
+          "security-advisories": {
+            "fetched": 57,
+            "capped": false,
+            "status": "ok"
+          },
+          "releases": {
+            "status": "failed"
+          }
+        },
+        "status": "partial",
+        "canonical_name": "stacklok/toolhive",
+        "archived": false,
+        "default_branch": "main"
+      }
+    ],
+    "errors": [
+      {
+        "source": "IBM/mcp-context-forge",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "PrefectHQ/fastmcp",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "Tencent/AI-Infra-Guard",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "awslabs/mcp",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "cloudflare/agents",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "cloudflare/agents",
+        "endpoint": "releases",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "cloudflare/workers-oauth-provider",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "cloudflare/workers-sdk",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "getsentry/toolkit",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "github/github-mcp-server",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "lastmile-ai/mcp-agent",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "microsoft/playwright-mcp",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "modelcontextprotocol/agents-wg",
+        "endpoint": "issues",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/agents-wg",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/conformance",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/conformance",
+        "endpoint": "security-advisories",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/csharp-sdk",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "modelcontextprotocol/ext-tasks",
+        "endpoint": "commits",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/ext-tasks",
+        "endpoint": "security-advisories",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/inspector",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "modelcontextprotocol/java-sdk",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/mcpb",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/modelcontextprotocol",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/modelcontextprotocol",
+        "endpoint": "security-advisories",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/python-sdk",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/python-sdk",
+        "endpoint": "releases",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "modelcontextprotocol/python-sdk",
+        "endpoint": "security-advisories",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/registry",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "modelcontextprotocol/ruby-sdk",
+        "endpoint": "releases",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/rust-sdk",
+        "endpoint": "releases",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/servers",
+        "endpoint": "releases",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/swift-sdk",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/transports-wg",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/typescript-sdk",
+        "endpoint": "pulls",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "modelcontextprotocol/typescript-sdk",
+        "endpoint": "releases",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "modelcontextprotocol/typescript-sdk",
+        "endpoint": "security-advisories",
+        "error": "The read operation timed out"
+      },
+      {
+        "source": "snyk/agent-scan",
+        "endpoint": "releases",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "sparfenyuk/mcp-proxy",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "stacklok/toolhive",
+        "endpoint": "pulls",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "source": "stacklok/toolhive",
+        "endpoint": "releases",
+        "error": "[Errno 54] Connection reset by peer"
+      }
+    ],
+    "warnings": [
+      {
+        "source": "modelcontextprotocol/agents-wg",
+        "message": "Repository renamed/redirected to modelcontextprotocol/agents-ig"
+      }
+    ]
+  }
+}
