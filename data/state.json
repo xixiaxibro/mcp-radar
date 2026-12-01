@@ -1627,7 +1627,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1433": {
       "fingerprint": "fcfabdd4d135d97e552f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/4185": {
       "fingerprint": "19466c95439c0ac40ced",
@@ -1715,7 +1715,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-w766-5x43-whvw": {
       "fingerprint": "95120103fc44ea4a77f2",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/sparfenyuk/mcp-proxy/releases/tag/v0.14.0": {
       "fingerprint": "085ec7ae403cc0d72de3",
@@ -1763,7 +1763,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1197": {
       "fingerprint": "03bf31930c1ebe8977a6",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1405": {
       "fingerprint": "b445b59a3634d334f3eb",
@@ -2715,7 +2715,7 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1965": {
       "fingerprint": "e567ab1bdb1c9b870ec8",
-      "last_seen": "2026-11-10T01:28:35+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ext-apps/pull/733": {
       "fingerprint": "9856205015e53d9100bc",
@@ -2747,7 +2747,7 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1238": {
       "fingerprint": "4fa7a76cd2ef37886044",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1442": {
       "fingerprint": "fa81a663c4182e27972d",
@@ -2819,7 +2819,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1256": {
       "fingerprint": "8a369359ec41a43b0c35",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1413": {
       "fingerprint": "1c4eb65e52e9f1ec42ad",
@@ -4779,7 +4779,7 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1880": {
       "fingerprint": "813ae658764e0b12d804",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1921": {
       "fingerprint": "b74487e0d5beb4d52b80",
@@ -4815,7 +4815,7 @@
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1208": {
       "fingerprint": "736575dae209b96fbcf8",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1214": {
       "fingerprint": "aae4a23e554e7c006261",
@@ -4827,7 +4827,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1118": {
       "fingerprint": "c41009a1c48ea8024e20",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/964": {
       "fingerprint": "3b455298170d219e162b",
@@ -6035,7 +6035,7 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1129": {
       "fingerprint": "ab6660a2b02b08afb9be",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1153": {
       "fingerprint": "c84b91c7b0c7fe28941b",
@@ -6071,7 +6071,7 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1411": {
       "fingerprint": "50dc2a06dd6f2d8f8d47",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1437": {
       "fingerprint": "c49ab2aa871bc834ec47",
@@ -6251,7 +6251,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1206": {
       "fingerprint": "33ade51b60c0366d15ac",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1246": {
       "fingerprint": "8b819b78affc46abb7fd",
@@ -6543,7 +6543,7 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1723": {
       "fingerprint": "297f701512f48bec5a20",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1883": {
       "fingerprint": "d54290482d5f2e99ca42",
@@ -7882,8 +7882,8 @@
       "last_seen": "2026-11-07T01:26:09+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1929": {
-      "fingerprint": "570d1897ad2f1486cb78",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "fingerprint": "8d0fd3fb76a0b179f4a2",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1932": {
       "fingerprint": "b5a533513bbe86e25f36",
@@ -8050,16 +8050,16 @@
       "last_seen": "2026-11-23T01:17:23+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1119": {
-      "fingerprint": "898cc8f16cc6cc38ef94",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "d1f268ba93e83cff5883",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1134": {
       "fingerprint": "335dc3ad0455318cf740",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1149": {
-      "fingerprint": "1ae4dd177eb150739965",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "0cb9c90676390d8b8114",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/548": {
       "fingerprint": "329f69de1ef0c6fcc685",
@@ -9603,11 +9603,11 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1441": {
       "fingerprint": "f97e2fbea3628dcd9d40",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1443": {
       "fingerprint": "83efec68a14744d1913e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1493": {
       "fingerprint": "4f30c11caedf9aaeeb0d",
@@ -9711,7 +9711,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1375": {
       "fingerprint": "022fb3780a77ca44fd62",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1396": {
       "fingerprint": "65240522252c53247a3f",
@@ -9775,7 +9775,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5480": {
       "fingerprint": "9ce89fe0f0f95a99808f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/118": {
       "fingerprint": "c759511a85356537d7e8",
@@ -10222,8 +10222,8 @@
       "last_seen": "2026-11-06T01:19:59+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1803": {
-      "fingerprint": "4d7be57733c48b67dd84",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "fingerprint": "ac932cf1aca317502121",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1931": {
       "fingerprint": "059ae520911fdf5776ca",
@@ -10303,7 +10303,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/3175": {
       "fingerprint": "0a12d48debd975775164",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5402": {
       "fingerprint": "1c6fcf26197d66777253",
@@ -11539,7 +11539,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1435": {
       "fingerprint": "3966c557c2543ce0328b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2495": {
       "fingerprint": "416ca4325e2f2c5c1a2e",
@@ -11779,7 +11779,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1436": {
       "fingerprint": "4080852335ce9bac7e8f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/323": {
       "fingerprint": "a5d569c22e2fc217a316",
@@ -12538,8 +12538,8 @@
       "last_seen": "2026-11-21T01:17:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1165": {
-      "fingerprint": "c1e111e8135d21acb3c5",
-      "last_seen": "2026-11-21T01:17:06+00:00"
+      "fingerprint": "a192ad7808ce5f57cb6b",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/92e1221b3d915ca3e08b77d36e64a57412363dce": {
       "fingerprint": "9c57f91b434fd4df4dbf",
@@ -12807,7 +12807,7 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2013": {
       "fingerprint": "65eedf14b836a36ab588",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1319": {
       "fingerprint": "7a02a766fe85ddf548ac",
@@ -12898,8 +12898,8 @@
       "last_seen": "2026-11-23T01:17:23+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2014": {
-      "fingerprint": "e688ef4fe1b27beb5075",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "fingerprint": "4d99fb59d730dbee7699",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1024": {
       "fingerprint": "0e213cdc3790c1061fe4",
@@ -12911,7 +12911,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1171": {
       "fingerprint": "82c2051f3c8b491b6c9d",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1173": {
       "fingerprint": "4c0fb2fa2cbbb0f4d2f6",
@@ -12926,8 +12926,8 @@
       "last_seen": "2026-11-23T01:17:23+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/985": {
-      "fingerprint": "d8b05100ce47deeb3a06",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "256eb141c7499f668db3",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ext-apps/releases/tag/v2.1.0": {
       "fingerprint": "b09529c7d4ee1a59ef3b",
@@ -12947,7 +12947,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1444": {
       "fingerprint": "57b82cd7251fd4ebbe85",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/329": {
       "fingerprint": "48e32a4a8d41ac58ad05",
@@ -12991,7 +12991,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3rxj-6jhw-qfv7": {
       "fingerprint": "d0287c655b097dde3d67",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.1.7": {
       "fingerprint": "3a6569d858f0878f6e5c",
@@ -13803,11 +13803,11 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2016": {
       "fingerprint": "0f58165fbf429c1c3cf9",
-      "last_seen": "2026-11-25T01:17:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1257": {
       "fingerprint": "e7cd3bc1e95ac54f8857",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/731": {
       "fingerprint": "5ab2fca104066908aca5",
@@ -14003,7 +14003,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5517": {
       "fingerprint": "e549f7cb7179fab03df8",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7108": {
       "fingerprint": "9a353cbf986c903e2f44",
@@ -15187,7 +15187,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1449": {
       "fingerprint": "906608b8175a3f49bdd0",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6416": {
       "fingerprint": "f9030c4af99ae9397683",
@@ -15211,7 +15211,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5537": {
       "fingerprint": "4d5952621d63cd5ee78c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/2885": {
       "fingerprint": "db74fafe65982c7871c6",
@@ -15255,7 +15255,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1450": {
       "fingerprint": "9d716ff1f6d3e814292c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7131": {
       "fingerprint": "c44a56b25e510035129f",
@@ -15415,7 +15415,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1451": {
       "fingerprint": "51201740ac25d21f2d95",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7133": {
       "fingerprint": "af20e84c8a9d83131d3c",
@@ -15595,7 +15595,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1176": {
       "fingerprint": "3e16d8b8682b5cad52e1",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/742": {
       "fingerprint": "adc39689c354df0afa5e",
@@ -15611,7 +15611,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1175": {
       "fingerprint": "839bdfccad785f68c76c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/github/github-mcp-server/pull/3847": {
       "fingerprint": "e0331acdb424ce4596fb",
@@ -15671,7 +15671,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1453": {
       "fingerprint": "2e912752c57fe875394e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1455": {
       "fingerprint": "4950e5d3d16b1d7e2d99",
@@ -15771,7 +15771,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1457": {
       "fingerprint": "c065767eae77f9afadfa",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6486": {
       "fingerprint": "73edcf338f64743c9731",
@@ -15839,7 +15839,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1177": {
       "fingerprint": "36797ec2a22f385fcf9e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7147": {
       "fingerprint": "b6a34f2ee172d50a6c73",
@@ -15947,7 +15947,7 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1532": {
       "fingerprint": "febde9b3f027bf5055ca",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/331": {
       "fingerprint": "3bf417754c3ed1629345",
@@ -16054,8 +16054,8 @@
       "last_seen": "2026-11-28T01:20:45+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1341": {
-      "fingerprint": "4c05273c85d7db6c3556",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "fingerprint": "0f270ee5cf30c07be6ef",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3557": {
       "fingerprint": "c69e1b038d0ec0bb8c70",
@@ -16067,7 +16067,7 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.0-pre.1": {
       "fingerprint": "0c56e6089335dcd3a61c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/releases/tag/v2.2.0": {
       "fingerprint": "ba7793975688822e112c",
@@ -16075,7 +16075,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1467": {
       "fingerprint": "34531a8d96fa1ff799af",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/awslabs/mcp/security/advisories/GHSA-2f9r-g4f3-wc2j": {
       "fingerprint": "4757f9125e806e9de0ee",
@@ -16083,7 +16083,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.11.0": {
       "fingerprint": "e334005e2f2c0844540d",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6513": {
       "fingerprint": "4995e14990203b4b35b9",
@@ -16099,11 +16099,11 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1464": {
       "fingerprint": "a22cac28d82323e2575c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1466": {
       "fingerprint": "0c5ee7ef1c10631a7801",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.1": {
       "fingerprint": "e64486d2e02001a0291a",
@@ -16135,11 +16135,11 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/d4b317231161ee96d3eefb2448bda4230c76f4c6": {
       "fingerprint": "52d06ee0b3da266b816e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2027": {
       "fingerprint": "5cda3fa0c473cc91d1ec",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/releases/tag/v0.66.0": {
       "fingerprint": "246d0349c6e60d29e189",
@@ -16215,7 +16215,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-macros-v3.11.0": {
       "fingerprint": "58700d5166aacef70108",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/173": {
       "fingerprint": "4889b507d8c5ec89eaf2",
@@ -16231,7 +16231,7 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1533": {
       "fingerprint": "a891f143ca4f41df8fa3",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/github/github-mcp-server/releases/tag/v2.2.0": {
       "fingerprint": "69c30a433548d5554ccc",
@@ -16351,7 +16351,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1462": {
       "fingerprint": "ef98886081bceb606f8d",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7155": {
       "fingerprint": "f28cfa946f8eff70b13d",
@@ -16371,11 +16371,11 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1465": {
       "fingerprint": "80b0dde2b9cd7414981b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1470": {
       "fingerprint": "8b058f9d6f24a8cce9a8",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/snyk/agent-scan/pull/545": {
       "fingerprint": "2f4c834aea53b6768808",
@@ -16423,7 +16423,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1186": {
       "fingerprint": "80305cc30382d0a17dee",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7172": {
       "fingerprint": "0c8df8746e0fb9d9af58",
@@ -16535,11 +16535,11 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1468": {
       "fingerprint": "a0ff0aafd706281e0b78",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1471": {
-      "fingerprint": "07d6e80e27020f5dcc05",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "cc2c8dc8bb65be865e39",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7166": {
       "fingerprint": "2a43ed248143be0046de",
@@ -16683,11 +16683,11 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2025": {
       "fingerprint": "299be8046e0ad5290f5b",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2026": {
       "fingerprint": "a1d7b077252b0b4f302c",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ruby-sdk/pull/690": {
       "fingerprint": "d649f4e766f4cc1ba36b",
@@ -16791,7 +16791,7 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1922": {
       "fingerprint": "8b178c085cdf7e5f158e",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ruby-sdk/pull/689": {
       "fingerprint": "1cc8213b661149c7c53a",
@@ -16835,15 +16835,15 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2024": {
       "fingerprint": "a21b49c540d07194dc2b",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1178": {
       "fingerprint": "4c8b072edc888581078c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1184": {
       "fingerprint": "e38e5f5e176a463af21d",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6507": {
       "fingerprint": "04bc85c1a87dc4340df9",
@@ -16874,20 +16874,20 @@
       "last_seen": "2026-11-26T01:18:32+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2017": {
-      "fingerprint": "b20145851ed5d85ba030",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "fingerprint": "176e0ff70d5f7890e8be",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2018": {
-      "fingerprint": "fb11b9bc99109cb57a60",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "fingerprint": "0860c958e098c2b2d4a6",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2019": {
-      "fingerprint": "ec3efdcd2697fabc4632",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "fingerprint": "5a8f04dc05a18fdc9ca6",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2020": {
-      "fingerprint": "11209d9dad0708388ae2",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "fingerprint": "2f47e306609166a7e368",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2022": {
       "fingerprint": "fb5faeeace9f452fda5c",
@@ -16895,23 +16895,23 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1179": {
       "fingerprint": "c2bd28ce314d77484451",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1180": {
       "fingerprint": "97f7e909275f926e6a1b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1181": {
       "fingerprint": "383cff8888d9ad631aed",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1182": {
       "fingerprint": "1180f7aadf053fdd9881",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1183": {
       "fingerprint": "19b39253eef3ad148847",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/sparfenyuk/mcp-proxy/pull/317": {
       "fingerprint": "32ce36ac8e571223c662",
@@ -16963,15 +16963,15 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1481": {
       "fingerprint": "e1f8f12149cd24ce7262",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0": {
       "fingerprint": "450641cba9e9be0d8f56",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-38j4-j742-j7r3": {
       "fingerprint": "445c5f192a6b51d3d963",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/github/github-mcp-server/pull/3894": {
       "fingerprint": "35dc9d1a1a5d4eaf28ad",
@@ -17019,7 +17019,7 @@
     },
     "https://github.com/modelcontextprotocol/ext-skills/releases/tag/v0.1.0": {
       "fingerprint": "63fc89cc21975f69ea20",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/conformance/pull/592": {
       "fingerprint": "e8272a864788166dae6e",
@@ -17063,7 +17063,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5623": {
       "fingerprint": "cb90a5244fc4524c846e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/typescript-sdk/pull/3210": {
       "fingerprint": "cdfff614faa9fb9a67cf",
@@ -17127,11 +17127,11 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5583": {
       "fingerprint": "687f11336214208b28fd",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5584": {
       "fingerprint": "10efba0ed22ef125cdd9",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7197": {
       "fingerprint": "6b1b139c41238e9b7e31",
@@ -17147,19 +17147,19 @@
     },
     "https://github.com/getsentry/toolkit/releases/tag/cli%400.50.0": {
       "fingerprint": "94738acbca4d673e8f82",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/8a18b4b3292b9f9b3aee73f6325f9f62f19a89f9": {
       "fingerprint": "630aab711ff7952deb96",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/bbc31f8ded5762eae4df115b93942f5e71c8b3a7": {
       "fingerprint": "341bb8a33248d0bd3fe5",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ruby-sdk/releases/tag/v1.11.0": {
       "fingerprint": "3c56dda9eb52a90906b5",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/IBM/mcp-context-forge/pull/7619": {
       "fingerprint": "3287c16b9f919a2e38ff",
@@ -17187,7 +17187,7 @@
     },
     "https://github.com/modelcontextprotocol/ext-tasks/pull/38": {
       "fingerprint": "429293c2dd43941fa6d7",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/inspector/pull/3020": {
       "fingerprint": "d9b27bd5ce4cd9841158",
@@ -17195,11 +17195,11 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1200": {
       "fingerprint": "72df0b9bd393e5ad63c9",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1201": {
       "fingerprint": "880faef637c9bad702da",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3571": {
       "fingerprint": "27a7e69113c378ed0001",
@@ -17227,11 +17227,11 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1537": {
       "fingerprint": "c5aa007be037d7c16824",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1478": {
       "fingerprint": "1ed6a187c82c2506210a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/sparfenyuk/mcp-proxy/pull/321": {
       "fingerprint": "d80bae4e3fc0f3bf85b2",
@@ -17251,15 +17251,15 @@
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-87qg-cmw8-jc5m": {
       "fingerprint": "863f616b842713604ecd",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-pm7p-vphh-2cg7": {
       "fingerprint": "e41fde456a44b0e5662e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-rq2p-q7c4-6g27": {
       "fingerprint": "76ee24aa818a612cfec0",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6552": {
       "fingerprint": "2275516dea47f46295ee",
@@ -17319,7 +17319,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1195": {
       "fingerprint": "5d5f2abcf14c79c61a55",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3569": {
       "fingerprint": "791d4090be1ddc70f49b",
@@ -17331,7 +17331,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5563": {
       "fingerprint": "2f7d960abb60bde4c463",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/typescript-sdk/pull/3209": {
       "fingerprint": "15c50710abb3d5ca3a50",
@@ -17379,7 +17379,7 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1540": {
       "fingerprint": "c2d9b490e7036eb2749e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ruby-sdk/pull/693": {
       "fingerprint": "56fd83ea8dcb41a06ace",
@@ -17391,35 +17391,35 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5581": {
       "fingerprint": "bc25e54f3834e8e0e68a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5582": {
       "fingerprint": "b8e7f8b20a50360b5371",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5585": {
       "fingerprint": "b7affff1688556f54d0b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5586": {
       "fingerprint": "192c12160a736fbbdd75",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5587": {
       "fingerprint": "0f08eefb78da4852378d",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5590": {
       "fingerprint": "89cb3086e41322a2b373",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5591": {
       "fingerprint": "8837b621652eb9fc59b7",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5627": {
       "fingerprint": "0339260b420adf7beebe",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7175": {
       "fingerprint": "fdc8933e951556b66bd2",
@@ -17559,39 +17559,39 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5562": {
       "fingerprint": "456bf487fb6efbcc6ae7",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5564": {
       "fingerprint": "6b30be96613c1a89b21f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5571": {
       "fingerprint": "1739c06d2d115cd20087",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5596": {
       "fingerprint": "e5d20c0d22484a8f6776",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5613": {
       "fingerprint": "1fc75ea26df62a9ee80e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5617": {
       "fingerprint": "5dacf8ca3b69c06a322b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5619": {
       "fingerprint": "6e05e6ec0a47d12095d1",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5629": {
       "fingerprint": "3946b231054c0444f731",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5630": {
       "fingerprint": "3e44453736e38be614c0",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7177": {
       "fingerprint": "d44cff163ac72eac6485",
@@ -17615,7 +17615,7 @@
     },
     "https://github.com/modelcontextprotocol/agents-ig/issues/7": {
       "fingerprint": "47e8f1ed7b940e843fe0",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3567": {
       "fingerprint": "64597199da7b7e547d58",
@@ -17667,11 +17667,11 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1188": {
       "fingerprint": "2644d0c3bf74fdf0c53f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1193": {
       "fingerprint": "4e62198fddeba8b146a4",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7191": {
       "fingerprint": "764b316c5d4bbdac56fb",
@@ -17679,19 +17679,19 @@
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594": {
       "fingerprint": "568778471bf82ee549e7",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-9vjp-x34c-xg6v": {
       "fingerprint": "1ffe45bbefad68b99130",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-h2g3-rwxm-xfm3": {
       "fingerprint": "2adafce8072a66cb364a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-r2q8-f657-4r56": {
       "fingerprint": "5c228db9acdd97120287",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/5384": {
       "fingerprint": "318d7bf1c4a204cd7bf9",
@@ -17955,31 +17955,31 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1535": {
       "fingerprint": "5d16890023ae476fa5a3",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1536": {
       "fingerprint": "150049305c5a3f9e21fe",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1187": {
       "fingerprint": "2ce04687aab0ba2df511",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1190": {
       "fingerprint": "f3dffc34ff3400386fe4",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1191": {
       "fingerprint": "9ae00fe642704030c29d",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1198": {
       "fingerprint": "10afddeebfa5c490985e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1207": {
       "fingerprint": "a82e3b861ef1a2fa8195",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ruby-sdk/pull/692": {
       "fingerprint": "b25b6fe1000f5595e1f9",
@@ -17991,19 +17991,19 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1474": {
       "fingerprint": "7d35cbc7cfae1fa46a71",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1475": {
       "fingerprint": "8384a3e2d36ad9286857",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1477": {
       "fingerprint": "37d4e265cb8cbbfa20bb",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5632": {
       "fingerprint": "51232c3267af13ac3ab8",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7192": {
       "fingerprint": "bc2552d324a348a30611",
@@ -18015,7 +18015,7 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/c5c0da721c2e08390dbe172a6ccffdb53348c2a4": {
       "fingerprint": "6a68e349d25f979d7379",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/lastmile-ai/mcp-agent/pull/808": {
       "fingerprint": "771ced2663a25871d120",
@@ -18023,11 +18023,11 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1194": {
       "fingerprint": "e5402dcbf3053bef8f80",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/f34ae49d339832ae0a87b28891f7f250cda48697": {
       "fingerprint": "cf6eb1f019657a6ac2e8",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6551": {
       "fingerprint": "dee2ab6c9291b149294d",
@@ -18227,35 +18227,35 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1196": {
       "fingerprint": "08ce4bb0c82d6a4f55c9",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1197": {
       "fingerprint": "ecbd39e07a6843f6d5d1",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1199": {
       "fingerprint": "a494cec82f6861c34aec",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1202": {
       "fingerprint": "800f3782b5a46f783ada",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1203": {
       "fingerprint": "b2ed13ee05abdb9519ea",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1205": {
       "fingerprint": "8d5f0bbd895f28297e27",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1208": {
       "fingerprint": "14a1c02fd4ff4f4f0f7f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1210": {
       "fingerprint": "e4fddad21d39aa9aeeb2",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/753": {
       "fingerprint": "e272073a6db6aea24ca6",
@@ -18294,80 +18294,80 @@
       "last_seen": "2026-11-30T01:20:44+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1473": {
-      "fingerprint": "da3c545408b6faf92573",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "e615aeb0ebc264ae3db9",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1479": {
       "fingerprint": "93e1f54c54eba1bddc29",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5567": {
       "fingerprint": "19cf82325c72aad95703",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5568": {
       "fingerprint": "567d2af8441d9dbf85d9",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5592": {
       "fingerprint": "d1c832fe51b3364eb96c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5612": {
       "fingerprint": "40edd9a0929a7a1348bd",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5614": {
       "fingerprint": "80db53c16e9e69f33786",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5615": {
       "fingerprint": "77c6718b4b2f032843ed",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5616": {
       "fingerprint": "381710dc7d173e33f444",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5618": {
       "fingerprint": "3e244238547e8ac44fd2",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5620": {
       "fingerprint": "f0dd66ddecdaa233235b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5621": {
       "fingerprint": "3c79e16fc7a1428ec521",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5622": {
       "fingerprint": "19ef188c12adb5029337",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5625": {
       "fingerprint": "75e8eefdc1bf8aa6e2fa",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5626": {
       "fingerprint": "dc1af225e2bdb186cb8c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5628": {
       "fingerprint": "d6026bf71a5f04e9808f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5631": {
       "fingerprint": "c71110ad5dc71d779a02",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5637": {
       "fingerprint": "cbb3c9d57a47eb82f8c7",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5638": {
       "fingerprint": "b1c17d7b321919ea1cee",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/sparfenyuk/mcp-proxy/pull/319": {
       "fingerprint": "7040848583b6687be269",
@@ -18403,11 +18403,11 @@
     },
     "https://github.com/modelcontextprotocol/agents-ig/commit/deb54f490a4b732638cccff889a3daeb447cdee2": {
       "fingerprint": "83c929291e817deea3bd",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/51735935c3b64787340bfbd23ec3e7292711f7fc": {
       "fingerprint": "9ddf4147b0075a53bd99",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6589": {
       "fingerprint": "b24f914978ad0f80ba0e",
@@ -18543,11 +18543,11 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1206": {
       "fingerprint": "725be07ac8d98a35e363",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5561": {
       "fingerprint": "f4b3c050c6572313bb0e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7183": {
       "fingerprint": "60b1c410b281f9569706",
@@ -18599,23 +18599,23 @@
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1099": {
       "fingerprint": "a481ad534fc6fbbe3a07",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1189": {
       "fingerprint": "1f8e00ac517a453703b7",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1192": {
       "fingerprint": "f8cd5ea1e36979f3198a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1204": {
       "fingerprint": "14f6cfa4e4d33ab5a364",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1209": {
       "fingerprint": "d889196550a840cde65a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/761": {
       "fingerprint": "a918fd44c46fcb21b79d",
@@ -18627,19 +18627,19 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/40bb4f23f6c51ce484f810658c8b53c0b38717de": {
       "fingerprint": "457fb836fde1de217490",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/553d5cc4da7bb074c8e43471361632fb2b098282": {
       "fingerprint": "7a5c307de3ac2cec8866",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/5c9593cb64824474020da83ecfbddbb09aea7fe2": {
       "fingerprint": "55e146d7efa45f75a1fe",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/c511d9a4a56c7a90117eea959da412f2f0425bd6": {
       "fingerprint": "6f7284f97f3b9e4ed116",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/awslabs/mcp/pull/5137": {
       "fingerprint": "06d1c8bdd4b9069aaf73",
@@ -18659,7 +18659,7 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1539": {
       "fingerprint": "10eb33d9563b947d9637",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/registry/pull/1866": {
       "fingerprint": "9c11ec38c09e638e7ae6",
@@ -18675,11 +18675,11 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5597": {
       "fingerprint": "17cee5b91773a5a3893c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5633": {
       "fingerprint": "24baf6b9872c07efc08a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.4": {
       "fingerprint": "664357e1b0d2068e169c",
@@ -18691,7 +18691,7 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/af66e6fd44a2b8f945d90a4c4ff1086cd5fbd2e1": {
       "fingerprint": "6e6eb69870c42f78d0f9",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6660": {
       "fingerprint": "634db1e71443aad2be01",
@@ -18699,7 +18699,7 @@
     },
     "https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-78c8-3jhx-5mg7": {
       "fingerprint": "672504526e3d90d35ddf",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6659": {
       "fingerprint": "51a64d8576dabfd80ae9",
@@ -18739,7 +18739,7 @@
     },
     "https://github.com/stacklok/toolhive/security/advisories/GHSA-3x8v-rx4w-6mf9": {
       "fingerprint": "ef78e72eb385ca614be8",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/registry/pull/1890": {
       "fingerprint": "278907aec5a0e8a8396a",
@@ -18771,7 +18771,7 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/1816": {
       "fingerprint": "01a480b2cfc95cfba6ab",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3574": {
       "fingerprint": "e72ea34f70ca7a593493",
@@ -18787,11 +18787,11 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/2f3a95074916f092cd58dc06ede6a748f681a6ef": {
       "fingerprint": "5ab4f5c5db301a50e987",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/862397cec702e8f828713071da501cf56158e8fc": {
       "fingerprint": "1c4a0d3ee92cff9f0e6e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/pull/6635": {
       "fingerprint": "4f2ba01e7e5baedfb1ca",
@@ -18947,7 +18947,7 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/b7e13978aa0bd092baa98190d58825e7863d6ee1": {
       "fingerprint": "edc59590007ce1ddfc78",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/getsentry/toolkit/pull/2462": {
       "fingerprint": "1c3c86d5c5fc101d183a",
@@ -19291,7 +19291,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1485": {
       "fingerprint": "c76a61b7c0bc9aaef0c0",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7215": {
       "fingerprint": "38aa6fde1741427157ef",
@@ -19531,11 +19531,11 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2032": {
       "fingerprint": "e5584220168a7e5c9ab0",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2034": {
       "fingerprint": "8d1c24cdc429491fd510",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/769": {
       "fingerprint": "4493b2ed7e319c39aed3",
@@ -19583,7 +19583,7 @@
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1045": {
       "fingerprint": "ba1937180dc95f7783bb",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ruby-sdk/pull/711": {
       "fingerprint": "80553d52c256fb84049d",
@@ -19615,7 +19615,7 @@
     },
     "https://github.com/cloudflare/workers-oauth-provider/releases/tag/v1.3.0": {
       "fingerprint": "7f4e2f0b0b1f8ef67055",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/github/github-mcp-server/releases/tag/v2.3.0": {
       "fingerprint": "b1270937abb3335a9c36",
@@ -19623,11 +19623,11 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1348": {
       "fingerprint": "0b76c892a222e437e400",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/2bbace557bbf2cb5d03d6f9b48905415cd7607b0": {
       "fingerprint": "13850720a9e470633d32",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/inspector/pull/3033": {
       "fingerprint": "a58e9f7df59c5dc41754",
@@ -19667,7 +19667,7 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1544": {
       "fingerprint": "15ecefecbb65ce20d3bf",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/6841": {
       "fingerprint": "cb15405adc4eb53fa506",
@@ -19695,23 +19695,23 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/1c5f400671ba9ac6d558de907b815be4d2c37548": {
       "fingerprint": "f4ae6f73fa77cc09963e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/3c8eb0c4e70b0b3af6471fc0cf3419c7098fdf39": {
       "fingerprint": "d80e3ec36e8745e66a6c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1495": {
       "fingerprint": "263ebc41f1c1598004a4",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1496": {
       "fingerprint": "1f99f0d6e6646b1f4f20",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/getsentry/toolkit/releases/tag/cli%400.51.0": {
       "fingerprint": "e159d96c26dd1e813dd4",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/registry/pull/1911": {
       "fingerprint": "9b98cd054ebb7b2a12a9",
@@ -19722,8 +19722,8 @@
       "last_seen": "2026-11-30T01:20:44+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1500": {
-      "fingerprint": "d93e6d2bab21a6b4f04e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "8e69473f20c6de5e72c4",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/sparfenyuk/mcp-proxy/pull/326": {
       "fingerprint": "c5d4e090974fd89dead8",
@@ -19731,7 +19731,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1498": {
       "fingerprint": "1c6b0858c16a8fb92ff9",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7219": {
       "fingerprint": "e9c693f003560d7b3aa2",
@@ -19747,7 +19747,7 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/b878313e34638206d13ddd9df57501567fac58fc": {
       "fingerprint": "4d1c577e7ace748e9c4b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/inspector/pull/3034": {
       "fingerprint": "a02f60064d2ac48a5f63",
@@ -19799,15 +19799,15 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1489": {
       "fingerprint": "edbf9b709dd64411358c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1494": {
       "fingerprint": "9d93fa7c6421da48939a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5652": {
       "fingerprint": "4aa2fa5f7f51d5841fa6",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/6739": {
       "fingerprint": "7a16a60d77f2fc2748fb",
@@ -19855,11 +19855,11 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/b7a22b5b15a5db59de002a08699091e0808b7784": {
       "fingerprint": "06ffa79742de27c859a8",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/": {
       "fingerprint": "bdb511d692983ea38f1e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3581": {
       "fingerprint": "1e5328b133c760d1aa50",
@@ -19903,11 +19903,11 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1487": {
       "fingerprint": "e9e7d4aae8ad2d0a865c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1499": {
       "fingerprint": "dd83313c3a38d6150fa8",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/6660": {
       "fingerprint": "94babebfb9977f6cac9d",
@@ -19951,7 +19951,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1215": {
       "fingerprint": "e2d4197a1656e279a73e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7277": {
       "fingerprint": "dd9725ba7f92bf95f42e",
@@ -20035,19 +20035,19 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2039": {
       "fingerprint": "8ce4912c00f6154881d1",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1490": {
       "fingerprint": "b8acfe3562c030d27cc6",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1491": {
       "fingerprint": "0483439dcaf6a5d37229",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1497": {
       "fingerprint": "4efc5a450fde5e09252a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/333": {
       "fingerprint": "627e7e438f08256356db",
@@ -20059,11 +20059,11 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/50145009cb63c9363962408fcdb0758adcadc87b": {
       "fingerprint": "1c04be288596a1c6be69",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/b0be8f0f2481be8d5ea5294cf3fa57cd03cedc48": {
       "fingerprint": "e10aeff32bf3c6b7dd58",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/python-sdk/pull/3899": {
       "fingerprint": "a39740d48004ac4a3489",
@@ -20123,19 +20123,19 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1102": {
       "fingerprint": "28583b77bcbdf8d5e911",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1103": {
       "fingerprint": "4aabf6232d4a5de14134",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1132": {
       "fingerprint": "2a9c98f401cd1428f475",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1211": {
       "fingerprint": "ab44ac96621881cc83fe",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/771": {
       "fingerprint": "773cc89f857b1e16e310",
@@ -20243,11 +20243,11 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1216": {
       "fingerprint": "a4c4c216e43e048f7439",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1493": {
       "fingerprint": "d5564fb8cac61e48999e",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/sparfenyuk/mcp-proxy/pull/324": {
       "fingerprint": "d89b31184680f24578f3",
@@ -20287,7 +20287,7 @@
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2036": {
       "fingerprint": "d73888f867f3769d8a9d",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ext-skills/pull/174": {
       "fingerprint": "254cd0fc7dd245fa8861",
@@ -20295,7 +20295,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1117": {
       "fingerprint": "588a828d55ddb16ce3c7",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/774": {
       "fingerprint": "dbe2b867d7492e9232e0",
@@ -20311,35 +20311,35 @@
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1350": {
       "fingerprint": "eab77a8c641418d7c8e9",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2037": {
       "fingerprint": "78831b42cf814fdda4f1",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1347": {
       "fingerprint": "f614c31fe712c50a4a3a",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1348": {
       "fingerprint": "1cf59e39ab687bb3a2f2",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1349": {
       "fingerprint": "c566e842ca5f0d41aa0c",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1212": {
-      "fingerprint": "96edab56ef7cfac2b989",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "3bcccb33c4ae8eebde23",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1213": {
       "fingerprint": "d570cb4d02c289511468",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1214": {
-      "fingerprint": "b3f87b78a9aff648a7bf",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "cddb5a0e17113aeebbaa",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3579": {
       "fingerprint": "7019326f923398aa1db5",
@@ -20363,7 +20363,7 @@
     },
     "https://github.com/stacklok/toolhive/security/advisories/GHSA-q656-jppg-j2qr": {
       "fingerprint": "c6df1767231489c27516",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/github/github-mcp-server/pull/3937": {
       "fingerprint": "31ef6bf25b70c17b6588",
@@ -20623,7 +20623,7 @@
     },
     "https://github.com/cloudflare/workers-oauth-provider/releases/tag/v1.4.0": {
       "fingerprint": "7190e747b605dc1f0ce4",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/358": {
       "fingerprint": "5449b982d91813086252",
@@ -20631,15 +20631,15 @@
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/183": {
       "fingerprint": "c5dea0b5ab046ae13762",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/184": {
       "fingerprint": "74db614be6534e88074d",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/024d5255eb4466ba4fab21e044b5ba84d6a79327": {
       "fingerprint": "72bad6978bfa6af2a93a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/356": {
       "fingerprint": "53600e46e433fc260704",
@@ -20663,7 +20663,7 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/bdfe59b8cb25b2182d7617b9426455feb406bc1b": {
       "fingerprint": "ea43e0cfd6012b2c50a2",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/github/github-mcp-server/pull/3954": {
       "fingerprint": "c5b4b391fc622f0b1771",
@@ -20731,7 +20731,7 @@
     },
     "https://github.com/getsentry/toolkit/releases/tag/http%401.0.0": {
       "fingerprint": "fbf617b206a69fcef77b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/github/github-mcp-server/pull/3958": {
       "fingerprint": "c156e69d019aa6205fd9",
@@ -20846,16 +20846,16 @@
       "last_seen": "2026-11-27T01:21:10+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2046": {
-      "fingerprint": "19061d5ccd74509212d0",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "fingerprint": "739636620a93f2fe93e1",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2049": {
       "fingerprint": "543cedc67c0c588d7d8a",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2050": {
       "fingerprint": "61439058970d28bc4d3d",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ruby-sdk/pull/716": {
       "fingerprint": "32aeda2348dc73ef4283",
@@ -20878,12 +20878,12 @@
       "last_seen": "2026-11-30T01:20:44+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2041": {
-      "fingerprint": "caf8925bfe25ea26d308",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "fingerprint": "5d018cf4978e5f42941f",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/csharp-sdk/pull/2048": {
       "fingerprint": "78dbb1cbb5275784b37d",
-      "last_seen": "2026-11-27T01:21:10+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/174": {
       "fingerprint": "df6933b6e36cef8a7680",
@@ -20911,11 +20911,11 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/29336ab3a9a9ae77152c94a8b35a9e61f3ea69da": {
       "fingerprint": "94af487aab8b9b57b946",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/f8c8f485d281ce8eef1f5383628cad5fe4259956": {
       "fingerprint": "e83ab90498596a2b5e91",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/github/github-mcp-server/pull/3967": {
       "fingerprint": "f70453ebe2bb01430f3b",
@@ -20959,7 +20959,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0": {
       "fingerprint": "2b061bf642e206a24a73",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-rxhc-fwc2-57jq": {
       "fingerprint": "ba7782778cf166cd572d",
@@ -21003,35 +21003,35 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5672": {
       "fingerprint": "8641596086a779877ec7",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5673": {
       "fingerprint": "f679cc7b70389cae5fec",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5674": {
       "fingerprint": "b6618e88893ac7428d19",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5675": {
       "fingerprint": "c7b813a6971c90065a8c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5676": {
       "fingerprint": "1128b3133056cdf5a02c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5677": {
       "fingerprint": "4ce77261949b0e28a209",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5678": {
       "fingerprint": "4f699e148740c7aae2c3",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5679": {
       "fingerprint": "23ef322827d4fa5b7e2c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7329": {
       "fingerprint": "a3e732cbce7eeb6f1e9f",
@@ -21063,11 +21063,11 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-macros-v3.12.0": {
       "fingerprint": "483fa8e00c3679182a99",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.12.0": {
       "fingerprint": "8761e5ac527ec3d0c4b1",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.5": {
       "fingerprint": "ca5209ca145adbedad04",
@@ -21075,7 +21075,7 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/c0bdba6e1e168f8e3b3198be03282c4c0065837f": {
       "fingerprint": "61721290169dbb3564a8",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-5wxh-cqfc-g442": {
       "fingerprint": "15585be9693adfa11f8f",
@@ -21115,11 +21115,11 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1502": {
       "fingerprint": "86bdd254e1bff84a77ae",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5682": {
       "fingerprint": "315369c0b51e95d1cbb5",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/7323": {
       "fingerprint": "7a0bfeec6c8ffbb5781b",
@@ -21163,11 +21163,11 @@
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1131": {
       "fingerprint": "11bf40b381ca90f176b9",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/bd5bc16fb0b4eee9e0a1994ffaa1d67f213865ac": {
       "fingerprint": "083867522eeb9ee11100",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/IBM/mcp-context-forge/pull/7704": {
       "fingerprint": "6ddf55feaa2d21d807d6",
@@ -21175,15 +21175,15 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1547": {
       "fingerprint": "37c60f055e13fc0a1cf8",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1501": {
       "fingerprint": "1d2dbbaaf1868feb1d85",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/pull/5684": {
       "fingerprint": "d1308fd0f100671ec1b9",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/stacklok/toolhive/pull/6374": {
       "fingerprint": "f745dfc624d4c94037ea",
@@ -21215,7 +21215,7 @@
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1223": {
       "fingerprint": "77de6b7c5ff1aefa238b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/776": {
       "fingerprint": "688f64920bb7cab57876",
@@ -21259,19 +21259,19 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1553": {
       "fingerprint": "b21e2fddaff613ef64d4",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1554": {
       "fingerprint": "5c72414e062b136f8cf6",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1219": {
       "fingerprint": "7911cc140bd6634f9dd3",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1221": {
       "fingerprint": "9f3905b52698938bdd10",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ruby-sdk/pull/721": {
       "fingerprint": "aad0d604824e7394b8bb",
@@ -21282,16 +21282,16 @@
       "last_seen": "2026-11-30T01:20:44+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1504": {
-      "fingerprint": "90fd3bcce1cfdb725eec",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "4d40bfefa1402fbdd232",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1506": {
       "fingerprint": "39b3880e5cf06b58511f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1508": {
-      "fingerprint": "1b6bfbb867b717e16258",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "321a757cf2e87ba8df82",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/386": {
       "fingerprint": "dad14773074c7aa7f946",
@@ -21307,11 +21307,11 @@
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/fdc75bd0668db05f5b43e4fc76c2e5aa54296a42": {
       "fingerprint": "59d707ef9c716b294314",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1112": {
       "fingerprint": "6e57669b9ba6d947e251",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/snyk/agent-scan/pull/575": {
       "fingerprint": "aefdcfb033dfcd9859b9",
@@ -21323,23 +21323,23 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1549": {
       "fingerprint": "f4d3fd7335068b90d82f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1550": {
       "fingerprint": "be8324b6695e4637f3a2",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1220": {
-      "fingerprint": "a697ff5c4045a8f4a65a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "37f85a55723baaea9091",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1222": {
-      "fingerprint": "9da4480269155a41a418",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "fingerprint": "4599eb594666243c900f",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1224": {
       "fingerprint": "8b38ef23ad394890b008",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/php-sdk/pull/779": {
       "fingerprint": "9c9c4a8969d7fcc838c8",
@@ -21359,7 +21359,7 @@
     },
     "https://github.com/modelcontextprotocol/servers/pull/5685": {
       "fingerprint": "8d2a6e4204605038afa2",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/388": {
       "fingerprint": "b3de0c7f31a2b9a2079d",
@@ -21443,11 +21443,11 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1546": {
       "fingerprint": "6e9ab08977c4cef20e63",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/913": {
       "fingerprint": "c5c11cfc2b26701aca76",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ruby-sdk/pull/720": {
       "fingerprint": "65e2c7c543b7277eb1b2",
@@ -21455,7 +21455,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1503": {
       "fingerprint": "392e316e18d94c22f801",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/387": {
       "fingerprint": "1ce21b9b4e12acab476b",
@@ -21495,11 +21495,11 @@
     },
     "https://github.com/modelcontextprotocol/java-sdk/pull/1123": {
       "fingerprint": "aad6482d79cad9cb6106",
-      "last_seen": "2026-11-28T01:20:45+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1218": {
       "fingerprint": "efefe6d5e718b69b5247",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/swift-sdk/pull/384": {
       "fingerprint": "6e2efc09c326d0c841aa",
@@ -21523,11 +21523,11 @@
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-g7v6-hfx3-8rv6": {
       "fingerprint": "9f4f920fab18a229e940",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/sparfenyuk/mcp-proxy/releases/tag/v0.15.1": {
       "fingerprint": "34aefe902070de031eb9",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.7a2": {
       "fingerprint": "db9e91bde8eab32fbe4e",
@@ -21535,11 +21535,11 @@
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f33v-89w7-f9vc": {
       "fingerprint": "cbcedaba23e5a873981f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wvv2-676g-r57j": {
       "fingerprint": "b4c0d80412ba8df8bb41",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/229": {
       "fingerprint": "ef021e1a8558a78980f7",
@@ -21563,23 +21563,23 @@
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3whj-m8jj-x97q": {
       "fingerprint": "b1f8be3687e17aa99bfa",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-qf89-h82f-h5r5": {
       "fingerprint": "97bd8ef4d44ea554cb37",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/1f91d4918d3ac1bcba1ecfa06832c2ef1429994c": {
       "fingerprint": "06518f3f65544a4c8295",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ext-auth/issues/13": {
       "fingerprint": "c42ed754a87111ac99e6",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/21b4e9797253b2ce6db7839fd4d635690e3dbfc3": {
       "fingerprint": "0ba5c616f377c9ec577a",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/125": {
       "fingerprint": "1f28e7946df50d761cda",
@@ -21623,15 +21623,15 @@
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-48j5-hj63-c82c": {
       "fingerprint": "0c7cdaf91524c375e513",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-5pwg-5xfw-x322": {
       "fingerprint": "858a0295481ce6603145",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6663-fm5v-gqm5": {
       "fingerprint": "73495d5a74857ae12118",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ext-apps/pull/880": {
       "fingerprint": "6e15c53f1248404162db",
@@ -21639,23 +21639,23 @@
     },
     "https://github.com/modelcontextprotocol/go-sdk/pull/1556": {
       "fingerprint": "d2d68833699c39270b7b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1515": {
       "fingerprint": "916acd4313fd1f54607b",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1519": {
       "fingerprint": "ac70a249f7f8cad1695c",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/a00e85bc43e56c91cf4398fcff9f6e28f6907230": {
       "fingerprint": "349cf8bf211fa8b6756f",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/df96e7bd00c1f41674ae8dc7e35178c05f9fdf9f": {
       "fingerprint": "2d5b113682f8ead1f428",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/modelcontextprotocol/issues/130": {
       "fingerprint": "41418cc21c442c448020",
@@ -21679,7 +21679,7 @@
     },
     "https://github.com/modelcontextprotocol/rust-sdk/pull/1517": {
       "fingerprint": "106205fd70ccd17d7f84",
-      "last_seen": "2026-11-30T01:20:44+00:00"
+      "last_seen": "2026-12-01T01:22:06+00:00"
     },
     "https://github.com/modelcontextprotocol/ext-skills/pull/179": {
       "fingerprint": "785ec84c309e04408622",
@@ -21688,6 +21688,282 @@
     "https://github.com/modelcontextprotocol/php-sdk/pull/783": {
       "fingerprint": "099147ad054be031f4ea",
       "last_seen": "2026-11-30T01:20:44+00:00"
+    },
+    "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/ee0965e9addda4975645f98aee5fbadfac3c9d8b": {
+      "fingerprint": "b86a77359c83cee9f051",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/stacklok/toolhive/security/advisories/GHSA-5qvc-p8pv-v4rr": {
+      "fingerprint": "89cb3d45546b3fb6f49d",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/stacklok/toolhive/security/advisories/GHSA-9g36-v347-4qg8": {
+      "fingerprint": "b43028b68cb132c4b8d4",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/stacklok/toolhive/security/advisories/GHSA-w35h-j57v-qf63": {
+      "fingerprint": "f0c825d546d9caa78743",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.0": {
+      "fingerprint": "ec7627c896a61c6f7358",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/d0a2822daf2abd9b22c822a1e28af938b1a93320": {
+      "fingerprint": "a0b490511d6fb6981d20",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/rust-sdk/pull/1529": {
+      "fingerprint": "b1bffc3b9741a9f8efac",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/csharp-sdk/pull/1905": {
+      "fingerprint": "d00ae6bbf1e0042a799f",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/rust-sdk/pull/1113": {
+      "fingerprint": "ac04742e3c65021d2e67",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/rust-sdk/pull/1524": {
+      "fingerprint": "7b35938f6282c109bf64",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/ruby-sdk/releases/tag/v1.12.0": {
+      "fingerprint": "54e8412581e52680a8df",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5702": {
+      "fingerprint": "8b3c8b66880ac625f5cf",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5703": {
+      "fingerprint": "edddf083db4a54f1a302",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5704": {
+      "fingerprint": "c95c7c98340545f33b64",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5705": {
+      "fingerprint": "3d59b185cb9144e9f48b",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5710": {
+      "fingerprint": "bebc0f32a972315158f7",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5712": {
+      "fingerprint": "bdb28a6cd1be2a384103",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5714": {
+      "fingerprint": "72db80b0f3690ba2caff",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5721": {
+      "fingerprint": "88b890b7676f3f02f235",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5725": {
+      "fingerprint": "e8acbd52141502a93580",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/csharp-sdk/pull/2055": {
+      "fingerprint": "55023d49562749a07abb",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/java-sdk/pull/1141": {
+      "fingerprint": "5007bed6e115ebc4f41f",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/stacklok/toolhive/security/advisories/GHSA-89h5-vjr4-wf8p": {
+      "fingerprint": "72408261989b09d4467b",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/stacklok/toolhive/security/advisories/GHSA-p48f-v9pv-x8vm": {
+      "fingerprint": "3e6883ab1b57d8d1e418",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/stacklok/toolhive/security/advisories/GHSA-r2fh-h8qq-x5pf": {
+      "fingerprint": "8c0484c703362c4ad26e",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/go-sdk/pull/1558": {
+      "fingerprint": "e0acea54179ab2bf9125",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/rust-sdk/pull/1522": {
+      "fingerprint": "99d199d5c47da21ba540",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5718": {
+      "fingerprint": "fc26bba5f74c65cdd00d",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1236": {
+      "fingerprint": "0d45bfeb7d7e9f6bb152",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/csharp-sdk/pull/1496": {
+      "fingerprint": "64bc28142b35fdfff8f3",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/csharp-sdk/pull/1713": {
+      "fingerprint": "019c92548178788e937c",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/csharp-sdk/pull/2054": {
+      "fingerprint": "098b0f831c0f5f221698",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/csharp-sdk/pull/2062": {
+      "fingerprint": "df9773fdd11bc9329cf3",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/rust-sdk/pull/1527": {
+      "fingerprint": "0c25512dd26fff032e17",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5701": {
+      "fingerprint": "13e380c39eeb37144a45",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5706": {
+      "fingerprint": "416c38bbe3fcc56dc5b2",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5707": {
+      "fingerprint": "7e0b4d7363f781548b37",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5708": {
+      "fingerprint": "128c3bf45d82cfb855b6",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5709": {
+      "fingerprint": "1879784e7af06d30bb89",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5711": {
+      "fingerprint": "631f338175d8be125359",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5713": {
+      "fingerprint": "06531f3239c6dc5985de",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5715": {
+      "fingerprint": "bd654dbb318add4eb9c1",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5716": {
+      "fingerprint": "0d1b86a389fb0456c63e",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5719": {
+      "fingerprint": "89bd49ca646be5ceb6fe",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5722": {
+      "fingerprint": "4be160fca94f0dac522c",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5724": {
+      "fingerprint": "2f42558e78292df853db",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5726": {
+      "fingerprint": "aac7c68b3595c5a13d38",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5727": {
+      "fingerprint": "e7998d2ec6c07744a734",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/rust-sdk/pull/1521": {
+      "fingerprint": "e5b22b36aa50c51f348c",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5717": {
+      "fingerprint": "e7800ed0961436195c2e",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5729": {
+      "fingerprint": "ae656584a2881bee4d4c",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/csharp-sdk/pull/2057": {
+      "fingerprint": "1b81774875950944e8bd",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/rust-sdk/pull/1526": {
+      "fingerprint": "ddba31df5586523c5231",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5730": {
+      "fingerprint": "6f42b143f89b900bc867",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1235": {
+      "fingerprint": "9f48f7ad62a1ea7944b1",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/acc40cab59cd3ec98926b2e40fbcc18d9986c051": {
+      "fingerprint": "06d7bc8b49111af75e58",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/csharp-sdk/pull/2056": {
+      "fingerprint": "2b5dee337fd3259b7558",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/csharp-sdk/pull/2058": {
+      "fingerprint": "a12e23a75528c509b15e",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/java-sdk/pull/1356": {
+      "fingerprint": "6c58e39e16c458ad03ac",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/java-sdk/pull/1357": {
+      "fingerprint": "3bd8f597accd9a8aead0",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/java-sdk/pull/1358": {
+      "fingerprint": "68c28233222fb9cf6c3d",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1228": {
+      "fingerprint": "7bbe72765e21edbcba94",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1229": {
+      "fingerprint": "2dec89e93f919c889b36",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1230": {
+      "fingerprint": "42abf6278030aba03d31",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1231": {
+      "fingerprint": "4f6d17ca8e9c3d436f96",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1232": {
+      "fingerprint": "9c1956d87e98cfe1b97d",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1233": {
+      "fingerprint": "f00b0c1fbd6dc551149d",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/kotlin-sdk/pull/1234": {
+      "fingerprint": "538abaab039e3a51acf3",
+      "last_seen": "2026-12-01T01:22:06+00:00"
+    },
+    "https://github.com/modelcontextprotocol/servers/pull/5720": {
+      "fingerprint": "4f059d3afb5cfa9368cb",
+      "last_seen": "2026-12-01T01:22:06+00:00"
     }
   }
 }
