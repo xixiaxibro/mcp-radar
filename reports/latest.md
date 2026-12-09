@@ -1,10 +1,10 @@
-# MCP Radar · 2026-12-08 (UTC)
+# MCP Radar · 2026-12-09 (UTC)
 
-采集时间：2026-12-08T01:18:29+00:00 · 回看窗口：14 天。
+采集时间：2026-12-09T01:17:11+00:00 · 回看窗口：14 天。
 
 这是公开来源的更新索引和选题素材，不是已经审读、复现的技术结论。标题和摘录来自上游；优先级由可见规则计算。
 
-本次窗口内 1715 条记录；本日累计 239 个新增/变更版本；失败端点 13 个；覆盖警告 1 个。
+本次窗口内 2763 条记录；本日累计 326 个新增/变更版本；失败端点 1 个；覆盖警告 3 个。
 
 ## 覆盖与限制
 
@@ -12,400 +12,378 @@ PR merged 表示代码进入分支，不代表已发布；release 不自动证�
 
 仅跟踪 watchlist 中公开仓库的 PR、指定仓库 issue/commit、release、公开安全公告和订阅源。未提供 API 的社区讨论、社交媒体和完整标准文档变更不在覆盖保证内。RSS 仅提供源当前保留的条目。
 
-- 采集失败：`cloudflare/agents` / pulls — Unterminated string starting at: line 1 column 1250019 (char 1250018)
-- 采集失败：`cloudflare/workers-sdk` / pulls — Unterminated string starting at: line 1 column 400542 (char 400541)
-- 采集失败：`getsentry/toolkit` / pulls — Unterminated string starting at: line 1 column 660540 (char 660539)
-- 采集失败：`github/github-mcp-server` / pulls — Unterminated string starting at: line 1 column 2051139 (char 2051138)
-- 采集失败：`modelcontextprotocol/kotlin-sdk` / releases — The read operation timed out
-- 采集失败：`modelcontextprotocol/php-sdk` / pulls — The read operation timed out
-- 采集失败：`modelcontextprotocol/registry` / releases — The read operation timed out
-- 采集失败：`modelcontextprotocol/ruby-sdk` / pulls — The read operation timed out
-- 采集失败：`modelcontextprotocol/rust-sdk` / releases — The read operation timed out
-- 采集失败：`modelcontextprotocol/servers` / source — The read operation timed out
-- 采集失败：`modelcontextprotocol/swift-sdk` / pulls — The read operation timed out
-- 采集失败：`modelcontextprotocol/transports-wg` / pulls — The read operation timed out
-- 采集失败：`modelcontextprotocol/typescript-sdk` / releases — The read operation timed out
+- 采集失败：`modelcontextprotocol/ruby-sdk` / pulls — Unterminated string starting at: line 1 column 1875670 (char 1875669)
+- 覆盖提示：`cloudflare/agents` / pulls — Pagination cap reached; coverage may be incomplete. Increase limits or narrow the window.
+- 覆盖提示：`cloudflare/workers-sdk` / pulls — Pagination cap reached; coverage may be incomplete. Increase limits or narrow the window.
 - 覆盖提示：`modelcontextprotocol/agents-wg` / source — Repository renamed/redirected to modelcontextprotocol/agents-ig
 
 ## 重点 PR / 提案
 
-显示 20 / 222 条；全部数据见当日 JSON。
+显示 20 / 303 条；全部数据见当日 JSON。
 
-### [Harmonizing requriements across documents and the conformance suite](https://github.com/modelcontextprotocol/ext-auth/pull/36)
+### [State the v1.x end-of-life date (2027-01-01) in SECURITY.md](https://github.com/modelcontextprotocol/inspector/pull/3158)
 
-`modelcontextprotocol/ext-auth` · **closed** · updated · 分数 104 · 上游时间 2026-12-07T18:58:37Z
+`modelcontextprotocol/inspector` · **merged** · new · 分数 94 · 上游时间 2026-12-08T04:31:29Z
 
-入选依据：T1 watchlist; breaking: breaking; security: security; protocol: conformance。
+入选依据：T1 watchlist; breaking: migration, deprecat; security: security; merged implementation; verify release separately。
 
-> 上游摘录（未审读）：Clarified DPoP proof validation requirements and replay protection mechanisms for MCP servers, emphasizing the rejection of invalid 'iat' claims and the use of nonces for enhanced security. ## Motivation and Context ## How Has This Been Tested? ## Breaking Changes ## Types of changes - \[ \] Bug fix (non-breaking change which fixes an issue) - \[ \] New feature (non-breaking change which adds functionality) - \[ \] Breakin
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [feat(resource-as/ema): Add types, options schema and registry for EMA 2026-07-28 conformance test for Resource AS](https://github.com/modelcontextprotocol/conformance/pull/592)
-
-`modelcontextprotocol/conformance` · **open** · updated · 分数 78 · 上游时间 2026-12-08T01:01:37Z
-
-入选依据：T1 watchlist; breaking: breaking; protocol: sse, schema, conformance。
-
-> 上游摘录（未审读）：closes #591 ## Motivation and Context described in #591 ## How Has This Been Tested? - npm test Test Files 48 passed (48) Tests 641 passed (641) ## Breaking Changes nothing ## Types of changes - \[ \] Bug fix (non-breaking change which fixes an issue) - \[x\] New feature (non-breaking change which adds functionality) - \[ \] Breaking change (fix or feature that would cause existing functionality to change) - \[ \] Documentat
+> 上游摘录（未审读）：Closes #3156 Part of #3128 (step 2 of its plan), v1 side. Adds a \*\*Supported Versions\*\* section to 'v1/main''s 'SECURITY.md', which had none: v1.x is deprecated, gets security fixes only until its \*\*end of life on January 1, 2027\*\*, and gets no fixes of any kind, including security, after that date. It points users to v2 and the migration guide. The matching change to the Supported Versions table on 'v2/main' (the co
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [fix(tools): fill in only ArgTransform defaults in TransformedTool.run](https://github.com/PrefectHQ/fastmcp/pull/6500)
+### [Mark the 1.x line end of life on 2027-01-01 in SECURITY.md](https://github.com/modelcontextprotocol/inspector/pull/3159)
 
-`PrefectHQ/fastmcp` · **open** · updated · 分数 76 · 上游时间 2026-12-07T08:05:43Z
+`modelcontextprotocol/inspector` · **merged** · new · 分数 94 · 上游时间 2026-12-08T04:44:21Z
 
-入选依据：T1 watchlist; security: token; protocol: schema。
+入选依据：T1 watchlist; breaking: migration; security: security; merged implementation; verify release separately。
 
-> 上游摘录（未审读）：## Description A copy made with 'Tool.from\_tool' should behave like the original tool when a caller leaves out an optional argument. Today it doesn't. 'TransformedTool.run' fills in every omitted argument with its default from the JSON schema, and the schema holds the JSON form of each default. A 'SecretStr' default reaches the function as '"\*\*\*\*\*\*\*\*\*\*"'. '''python @tool def connect(token: SecretStr = SecretStr("s3cr
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [feat(authorization-server): check code\_challenge\_methods\_supported in the OIDC discovery document](https://github.com/modelcontextprotocol/conformance/pull/618)
-
-`modelcontextprotocol/conformance` · **open** · updated · 分数 76 · 上游时间 2026-12-07T13:19:38Z
-
-入选依据：T1 watchlist; security: authorization; protocol: sse。
-
-> 上游摘录（未审读）：Fixes #612. ## Problem 'authorization-server-metadata-endpoint' stops at the first well-known URL that returns 200 and validates only that document. A server that publishes both RFC 8414 metadata and an OpenID Connect Discovery document only ever has the first one examined: the discovery document can omit 'code\_challenge\_methods\_supported' and the server still passes, even though MCP (2025-11-25 and 2026-07-28, "Auth
+> 上游摘录（未审读）：Closes #3157 Part of #3128 (step 2 of its plan), v2 side. - The four 1.x rows of the \*\*Supported Versions\*\* table now read "security fixes only until end of life on January 1, 2027". - A new \*\*v1 end of life\*\* section states that from that date v1.x gets no fixes of any kind, including security, that reports against v1 alone are out of scope, and points to the v1 to v2 migration guide. This is the copy GitHub serves
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [DPoP: Add authorization code binding recommendation (dpop\_jkt)](https://github.com/modelcontextprotocol/ext-auth/pull/35)
+### [State the 2027-01-01 end-of-life date in v1's deprecation notices](https://github.com/modelcontextprotocol/inspector/pull/3164)
 
-`modelcontextprotocol/ext-auth` · **closed** · updated · 分数 76 · 上游时间 2026-12-07T18:58:23Z
+`modelcontextprotocol/inspector` · **merged** · new · 分数 94 · 上游时间 2026-12-08T05:48:31Z
 
-入选依据：T1 watchlist; security: authorization, pkce; protocol: protocol, sse, conformance。
+入选依据：T1 watchlist; breaking: deprecat; security: security; merged implementation; verify release separately。
 
-> 上游摘录（未审读）：Adds a SHOULD for MCP clients to bind the authorization code to their DPoP key per RFC 9449 Section 10. RFC 9449 makes this OPTIONAL; this profile recommends it as defense in depth alongside MCP’s mandatory PKCE. Surfaced by the conformance work in modelcontextprotocol/conformance#523; kept separate from #33 so the two can be discussed and merged independently. ## Motivation and Context ## How Has This Been Tested? #
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [fix(tokens): harden API token update behavior to match the issued bearer](https://github.com/IBM/mcp-context-forge/pull/7712)
-
-`IBM/mcp-context-forge` · **merged** · updated · 分数 74 · 上游时间 2026-12-07T14:33:55Z
-
-入选依据：T2 watchlist; security: security, token; protocol: lifecycle; merged implementation; verify release separately。
-
-> 上游摘录（未审读）：# Pull Request ## 🔗 Related Issue Refs internal#1244 --- ## 📝 Summary Security hardening of the API token lifecycle. An issued API token is a signed bearer. It carries its scope and stays valid until its JTI is revoked. The update and create paths did not follow that model, so this PR aligns them with it. '''text PUT /tokens/{id} is\_active=false -> revoke JTI + invalidate auth cache (was: flag only) also requires tok
+> 上游摘录（未审读）：Closes #3161 Part of #3128 (step 1: publish the end date in the next v1 release). v1's built-in notices said "v1 receives security fixes only" with no end date. They now say v1 is deprecated and \*\*reaches end of life on 2027-01-01\*\*: security fixes only until then, no fixes of any kind after. The wording is future tense, matching the npm deprecation messages (#3160), so it stays true after the date. - 'cli/src/cli.ts
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [fix(auth): preserve OAuthState on failed and wrong-state transitions](https://github.com/modelcontextprotocol/rust-sdk/pull/1586)
+### [sep(SEP-3602): require HTTPS for protected MCP server endpoints](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3602)
 
-`modelcontextprotocol/rust-sdk` · **merged** · new · 分数 74 · 上游时间 2026-12-08T00:32:07Z
+`modelcontextprotocol/modelcontextprotocol` · **open** · updated · 分数 92 · 上游时间 2026-12-08T13:18:17Z
 
-入选依据：T2 watchlist; security: oauth, authorization; protocol: transport; merged implementation; verify release separately。
+入选依据：T1 watchlist; security: oauth, authorization, token; protocol: conformance; proposal: sep-。
 
-> 上游摘录（未审读）：Fixes #1573. ## Description 'OAuthState::authenticate\_client\_credentials' and 'OAuthState::set\_credentials' in 'crates/rmcp/src/transport/auth.rs' replaced the real 'AuthorizationManager' in 'self' with a placeholder built from 'DEFAULT\_EXCHANGE\_URL = "http://localhost"' before running fallible operations. Any error returned via '?' left the placeholder installed, so subsequent retries ran discovery against 'http://l
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Allow streaming credential providers in TasksExtension](https://github.com/PrefectHQ/fastmcp/pull/7097)
-
-`PrefectHQ/fastmcp` · **closed** · new · 分数 72 · 上游时间 2026-12-07T08:28:00Z
-
-入选依据：T1 watchlist; security: token; proposal: extension。
-
-> 上游摘录（未审读）：TasksExtension rejected streaming credential providers because a token refresh could hand one Redis connection to two commands at once (redis/redis-py#4433), with the guard to come out once docket shipped the fix. That fix (chrisguidry/docket#579) merged on 3 November 2026 and predates the already-required pydocket>=0.29.1 minimum, so no dependency change is needed — but the guard stayed, and long-lived ElastiCache I
+> 上游摘录（未审读）：Proposes HTTPS for MCP server endpoints that accept access tokens or serve Protected Resource Metadata. OAuth 2.1 Section 1.5 already requires it, but our list only names authorization server endpoints and redirect URIs. No loopback exception. Needs conformance coverage, will create separate PRs for that.
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [Refactor DPoP replay protection section for clarity](https://github.com/modelcontextprotocol/ext-auth/pull/52)
+### [feat(client): add opt-in client timeouts and retry policies](https://github.com/modelcontextprotocol/swift-sdk/pull/427)
 
-`modelcontextprotocol/ext-auth` · **merged** · new · 分数 68 · 上游时间 2026-12-07T19:43:49Z
+`modelcontextprotocol/swift-sdk` · **merged** · new · 分数 92 · 上游时间 2026-12-07T21:43:56Z
+
+入选依据：T3 watchlist; breaking: breaking; security: authorization; protocol: transport, sse, timeout; merged implementation; verify release separately。
+
+> 上游摘录（未审读）：## Summary Addresses #93: adds opt-in client timeout and retry support across 'Client.Configuration', 'RequestHandle', and structured static helpers without breaking '1.0.0' defaults or 'MCPError' enum stability. '''text Sources/MCP/ ├── Base/ │ ├── Transport.swift # 7th defaulted hook: authorizationDuration(of:since:) -> Duration? │ ├── TransportWrapper.swift # forwards authorizationDuration(of:since:) automatically
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Honor CLI auth overrides for configured HTTP transports](https://github.com/PrefectHQ/fastmcp/pull/6970)
+
+`PrefectHQ/fastmcp` · **merged** · updated · 分数 86 · 上游时间 2026-12-08T02:13:53Z
+
+入选依据：T1 watchlist; security: oauth, token; protocol: transport, sse; merged implementation; verify release separately。
+
+> 上游摘录（未审读）：## Description CLI auth overrides are lost when a discovered server already has an HTTP/SSE transport: '--auth none' still sends its configured bearer auth, while omitting '--auth' replaces that bearer with default OAuth. Clear the transport's auth handler for an explicit disable, and preserve configured non-OAuth auth when no override is supplied. Configured OAuth keeps the CLI's encrypted token storage behavior. Fo
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [docs(community): add Content Provenance and Attribution IG charter](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3639)
+
+`modelcontextprotocol/modelcontextprotocol` · **open** · new · 分数 82 · 上游时间 2026-12-09T00:46:51Z
+
+入选依据：T1 watchlist; security: security; protocol: protocol; proposal: proposal; draft PR。
+
+> 上游摘录（未审读）：## Summary Proposes a charter for a Content Provenance and Attribution Interest Group. It follows the \[charter template\](https://modelcontextprotocol.io/community/charter-template) and the problem-first wording in the Security IG and Financial Services IG charters. The group is not sponsored yet. I opened this as a draft so the proposal can be read and commented on. It stays a draft until two Core Maintainers or one
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [feat: prepare 1.0.0 public API and \_meta preservation for SEP-3371](https://github.com/modelcontextprotocol/swift-sdk/pull/428)
+
+`modelcontextprotocol/swift-sdk` · **merged** · new · 分数 82 · 上游时间 2026-12-07T21:51:19Z
+
+入选依据：T3 watchlist; breaking: breaking; protocol: protocol; proposal: sep-, extension; merged implementation; verify release separately。
+
+> 上游摘录（未审读）：## Summary Pre-1.0 public API and '\_meta' preservation changes required so that \[SEP-3371 (Consistent SDK Extension Points)\](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3371) ('#399') can ship additively in '1.1.0' without violating 'VERSIONING.md' or triggering 'swift package diagnose-api-breaking-changes'. '''diff Sources/MCP/ ├── Client/ │ ├── Client.swift -│ │ public nonisolated let capabili
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [docs: add primitive versioning problem statement](https://github.com/modelcontextprotocol/transports-wg/pull/74)
+
+`modelcontextprotocol/transports-wg` · **open** · updated · 分数 78 · 上游时间 2026-12-07T21:53:14Z
+
+入选依据：T1 watchlist; breaking: compatib; protocol: pagination。
+
+> 上游摘录（未审读）：Clients can prepare calls from definitions that change before execution, and refreshing can return another incompatible catalog during a rollout. This problem statement covers tool, prompt, resource-template, and skill-content changes, along with paused calls, gateways, pagination, and requests that omit definition references. It records the required behavior and leaves tag scope, adoption, and enforcement open. The
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Add regression tests for refresh-token reuse revocation and limiter pruning](https://github.com/PrefectHQ/fastmcp/pull/7134)
+
+`PrefectHQ/fastmcp` · **closed** · new · 分数 76 · 上游时间 2026-12-08T11:18:42Z
+
+入选依据：T1 watchlist; security: token; protocol: sse。
+
+> 上游摘录（未审读）：Two behaviours landed without test cover, and each can be broken by a one-line change while the suite stays green: reusing a rotated refresh token after the grace period should also revoke the upstream refresh token (#6706), and a client with two overlapping requests should have its limiter freed once both end (#6247). This adds a test for each — the first asserts '\_revoke\_upstream' is awaited with the stored upstrea
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [mcp: mark legacy 2024-11-05 HTTP+SSE transport as deprecated](https://github.com/modelcontextprotocol/go-sdk/pull/1576)
+
+`modelcontextprotocol/go-sdk` · **merged** · new · 分数 76 · 上游时间 2026-12-08T12:57:35Z
+
+入选依据：T2 watchlist; breaking: deprecat, backward, compatib; protocol: protocol, transport, streamable; merged implementation; verify release separately。
+
+> 上游摘录（未审读）：The 2024-11-05 HTTP+SSE transport was superseded by Streamable HTTP in protocol version 2025-03-26 and removed in 2026-07-28, and is retained only for backwards compatibility with older peers.
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [docs(auth): state HTTPS and TLS requirements for MCP servers](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3636)
+
+`modelcontextprotocol/modelcontextprotocol` · **open** · new · 分数 76 · 上游时间 2026-12-08T18:04:54Z
+
+入选依据：T1 watchlist; security: security, authorization; protocol: transport。
+
+> 上游摘录（未审读）：## Summary Clarifying (\*not\* strengthening... yet) the transport security requirements for MCP. The Security Considerations and Authorization > Standards pages already link out to specs that MCP builds upon, but they do not plainly say up front what those specs transitively require for MCP's TLS compliance. This PR, in both '2026-07-28' and 'draft': - Adds the MCP server, including its Protected Resource Metadata end
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [fix(client): keep the resumption token when a resumed stream ends before any event with an id](https://github.com/modelcontextprotocol/typescript-sdk/pull/3245)
+
+`modelcontextprotocol/typescript-sdk` · **open** · updated · 分数 76 · 上游时间 2026-12-08T18:46:04Z
+
+入选依据：T1 watchlist; security: token; protocol: sse, timeout。
+
+> 上游摘录（未审读）：Fixes #2499. ## Problem '\_handleSseStream()' tracks the newest SSE event id in a local that starts at 'undefined', and both reconnect paths hand it back as 'resumptionToken'. A stream opened with a resumption token that disconnects before any id-bearing event arrives (load-balancer idle timeout, server restart) therefore schedules its reconnect with no 'Last-Event-ID'. The server treats that GET as a brand-new standa
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [fix(handler): keep RequestContext meta on extract](https://github.com/modelcontextprotocol/rust-sdk/pull/1583)
+
+`modelcontextprotocol/rust-sdk` · **merged** · updated · 分数 74 · 上游时间 2026-12-08T18:33:39Z
+
+入选依据：T2 watchlist; security: token; protocol: capabilit; merged implementation; verify release separately。
+
+> 上游摘录（未审读）：Fixes #1580 A tool or prompt handler that takes 'RequestMetaObject' before 'RequestContext' sees empty 'ctx.meta': no progress token, and no client info or capabilities on sessionless requests. ## Motivation and Context The 'RequestMetaObject' extractor 'mem::swap's the meta out of the 'RequestContext', so every extractor that runs after it reads a default meta. The fix clones it, as the other 'RequestContext'-derive
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [fix(transport): make one-role transport features enable their role](https://github.com/modelcontextprotocol/rust-sdk/pull/1600)
+
+`modelcontextprotocol/rust-sdk` · **merged** · new · 分数 74 · 上游时间 2026-12-09T00:54:26Z
+
+入选依据：T2 watchlist; security: oauth; protocol: transport, streamable; merged implementation; verify release separately。
+
+> 上游摘录（未审读）：Closes #1567 ## Motivation and Context The client transports use client-only types, while the HTTP server transport uses server-only types, but none of these features enabled their respective roles. For example, the dependency line in the OAuth guide, 'features = \["auth", "transport-streamable-http-client-reqwest"\]', failed with an unresolved import in 'rmcp' because the default features enable 'server' but not 'clie
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [examples: add think-tool-search, which changes a Think agent's tools per turn without breaking the prompt cache](https://github.com/cloudflare/agents/pull/4011)
+
+`cloudflare/agents` · **merged** · new · 分数 68 · 上游时间 2026-12-07T16:25:06Z
 
 入选依据：T1 watchlist; breaking: breaking; merged implementation; verify release separately。
 
-> 上游摘录（未审读）：Removed redundant sections on replay protection and mitigations, streamlining the explanation of proof validity and nonce usage. ## Motivation and Context ## How Has This Been Tested? - \[ \] Automated unit / integration tests - \[ \] Tested manually - \[ \] Tested in a real application ## Breaking Changes ## Types of changes - \[ \] Bug fix (non-breaking change which fixes an issue) - \[ \] New feature (non-breaking change wh
+> 上游摘录（未审读）：When the tools a user may use change between turns (they connect an app, their role changes), the obvious move is to change the tools sent to the model. But tool definitions come first in the cached prompt prefix, so every such turn pays full price for the whole conversation again (see #4000). This example keeps the model's tool list fixed at 'search\_tools' and 'call\_tool', and lets 'beforeTurn' decide which of 30 ap
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [fix(tools): persist deprecated flag across write paths](https://github.com/IBM/mcp-context-forge/pull/7826)
+### [Document the v1 end-of-life date in the release skill, migration guide and issue forms](https://github.com/modelcontextprotocol/inspector/pull/3165)
 
-`IBM/mcp-context-forge` · **open** · new · 分数 66 · 上游时间 2026-12-07T09:47:45Z
+`modelcontextprotocol/inspector` · **merged** · new · 分数 68 · 上游时间 2026-12-08T05:56:16Z
 
-入选依据：T2 watchlist; breaking: deprecat; protocol: sse。
+入选依据：T1 watchlist; breaking: migration, deprecat; merged implementation; verify release separately。
 
-> 上游摘录（未审读）：Fixes #7816 ### Summary - Persist 'deprecated' on single and bulk tool creation. - Apply explicit 'deprecated' values on ordinary updates and bulk conflict updates. - Preserve the stored value when an update omits the field or sends 'null'. ### Validation - 'pytest tests/unit/mcpgateway/services/test\_tool\_deprecated.py -q' — 18 passed. - 'pytest tests/unit/mcpgateway/services/test\_tool\_service.py -k 'register\_tool or
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [fix(auth): forward client\_registration\_ttl\_seconds to OAuthProxy from providers](https://github.com/PrefectHQ/fastmcp/pull/7070)
-
-`PrefectHQ/fastmcp` · **merged** · updated · 分数 66 · 上游时间 2026-12-07T15:06:49Z
-
-入选依据：T1 watchlist; security: oauth; merged implementation; verify release separately。
-
-> 上游摘录（未审读）：## Description 'OAuthProxy' gained 'client\_registration\_ttl\_seconds' in 4.2.5, but every provider subclass silently drops it. A server configured with 'GoogleProvider', 'Auth0Provider', 'ClerkProvider', 'DiscordProvider', 'GitHubProvider', 'HuggingFaceProvider', 'OCIProvider' or 'WorkOSProvider' has no way to give abandoned dynamic client registrations a lifetime — they accumulate in 'client\_storage' forever, even th
+> 上游摘录（未审读）：Closes #3162 Part of #3128. These are 'v2/main' changes needed now that the v1 end of life (2027-01-01) is set. - \*\*'.claude/skills/release/SKILL.md', step v1-6.\*\* It hardcoded the old npm deprecation message, and every 1.x version stopped carrying that message after #3160. A v1 release following the skill would have put the old text on the newest version. All five copies now carry the current message. The exact-vers
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [DPoP: Update DPoP profile with server requirements from conformance implementation feedback](https://github.com/modelcontextprotocol/ext-auth/pull/33)
+### [fix: proxy answers ping when the backend negotiated 2026-07-28](https://github.com/PrefectHQ/fastmcp/pull/7141)
 
-`modelcontextprotocol/ext-auth` · **closed** · updated · 分数 66 · 上游时间 2026-12-07T18:58:04Z
+`PrefectHQ/fastmcp` · **open** · new · 分数 66 · 上游时间 2026-12-08T17:55:41Z
 
-入选依据：T1 watchlist; protocol: protocol, conformance; proposal: sep-, extension。
+入选依据：T1 watchlist; protocol: negotiat; proposal: sep-。
 
-> 上游摘录（未审读）：Implementing the SEP-1932 conformance suite (modelcontextprotocol/conformance#395, plus community extensions modelcontextprotocol/conformance#527 / modelcontextprotocol/conformance#528 / modelcontextprotocol/conformance#529) surfaced three places where the profile relied on descriptive or absent text. This PR adds the normative sentences: - \*\*Bearer Scheme Downgrade Protection\*\* — an MCP server MUST NOT accept a DPoP
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [sep(SEP-3609): host validation for DNS rebinding protection in Streamable HTTP](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3609)
-
-`modelcontextprotocol/modelcontextprotocol` · **open** · updated · 分数 66 · 上游时间 2026-12-07T12:10:04Z
-
-入选依据：T1 watchlist; protocol: protocol, transport, streamable; proposal: sep-。
-
-> 上游摘录（未审读）：\[Read the rendered SEP\](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/sep/host-validation-dns-rebinding/seps/3609-host-validation-for-dns-rebinding.md) ## Prior discussion - Issue and full threat model: #3370 - Sponsor: @pcarleton ## Summary The Streamable HTTP transport requires servers to validate the 'Origin' header "to prevent DNS rebinding attacks". The header that identifies a rebinding atta
+> 上游摘录（未审读）：Closes #7082 ## Problem 'FastMCPProxy' installs a 'ping' handler that answers the front client by forwarding a 'ping' to the backend. The 2026-07-28 revision removed the 'ping' request (SEP-2575), so once the backend negotiates the modern era the forwarded 'ping' comes back as '-32601 Method not found', and a front client that pings the proxy gets an error even though the backend is perfectly healthy. ## Fix In the p
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [fix(document-loader-mcp-server): reject non-image files in read\_image](https://github.com/awslabs/mcp/pull/5246)
+### [fix(mcp): include firstRelease and lastRelease in get\_issue\_details](https://github.com/getsentry/toolkit/pull/2906)
 
-`awslabs/mcp` · **merged** · updated · 分数 64 · 上游时间 2026-12-07T15:17:15Z
+`getsentry/toolkit` · **open** · updated · 分数 66 · 上游时间 2026-12-07T11:33:46Z
 
-入选依据：T2 watchlist; protocol: sse; proposal: extension; merged implementation; verify release separately。
+入选依据：T2 watchlist; breaking: compatib; protocol: schema。
 
-> 上游摘录（未审读）：Fixes n/a (no issue filed; reproduction below) ## Summary ### Changes 'read\_image' is described as supporting PNG, JPG, JPEG, GIF, BMP, TIFF and WEBP, but it validated its path with the shared 'validate\_file\_path', whose extension allow-list also contains the document types ('.pdf', '.docx', '.doc', '.xlsx', '.xls', '.pptx', '.ppt'). So a document path passed validation and was returned as an image. - Split the image
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [fix(transport): honor retry policy and server retry interval on SSE stream errors](https://github.com/modelcontextprotocol/rust-sdk/pull/1572)
-
-`modelcontextprotocol/rust-sdk` · **merged** · updated · 分数 64 · 上游时间 2026-12-08T00:42:15Z
-
-入选依据：T2 watchlist; protocol: transport, sse; proposal: sep-; merged implementation; verify release separately。
-
-> 上游摘录（未审读）：## Motivation In 'SseAutoReconnectStream::poll\_next', the 'Some(Err(e))' branch bypassed 'SseRetryPolicy::retry(0)' and 'server\_retry\_interval', jumping straight into 'Retrying' via 'connector.retry\_connection(...)'. This caused three inconsistencies with the graceful-close ('None') path and SEP-1699 / WHATWG SSE reconnection rules: 1. \*\*'NeverRetry' and 'max\_times: Some(0)' still reconnected on stream errors\*\*: A no
+> 上游摘录（未审读）：'get\_issue\_details' dropped 'firstRelease' and 'lastRelease' from Sentry's issue details response. That endpoint includes both unless 'collapse=release' is set. A release that no longer exists is only '{ version }'. The tool now returns those as nullable version strings, beside 'firstSeen' and 'lastSeen' in the compatibility JSON. Ids, projects, and other release fields stay off the payload. 'IssueSchema' accepts the
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [fix: use --verify-ssl for the OAuth2 token request](https://github.com/sparfenyuk/mcp-proxy/pull/353)
+### [docs: extension matrix is missing mcp-use's Events support](https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3638)
 
-`sparfenyuk/mcp-proxy` · **open** · new · 分数 64 · 上游时间 2026-12-07T13:12:27Z
+`modelcontextprotocol/modelcontextprotocol` · **open** · new · 分数 66 · 上游时间 2026-12-08T19:06:06Z
 
-入选依据：T2 watchlist; security: oauth, token; protocol: sse。
+入选依据：T1 watchlist; protocol: protocol; proposal: extension。
 
-> 上游摘录（未审读）：With '--client-id', '--client-secret' and '--token-url', the token is fetched by httpx-auth with its own 'httpx.Client', which never sees '--verify-ssl' or '--no-verify-ssl'. A token endpoint behind a private CA or a self-signed certificate therefore fails with a certificate error, even though the flags are set. The help text says they control SSL verification "when acting as a client". This passes 'httpx.Client(veri
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Reject non-HTTP OAuth authorization URLs](https://github.com/stacklok/toolhive/pull/7423)
-
-`stacklok/toolhive` · **open** · updated · 分数 64 · 上游时间 2026-12-07T02:13:21Z
-
-入选依据：T2 watchlist; security: oauth, authorization; protocol: sse。
-
-> 上游摘录（未审读）：## What 'ValidateEndpointURL' only required HTTPS for non-localhost hosts, so a localhost URL with any scheme ('javascript:', 'data:', 'file:', ...) passed validation and could reach 'browser.OpenURL' in the OAuth flow. - Accept only 'https', or 'http' for localhost, in 'validateEndpointURLWithSkip'. - Re-check the scheme immediately before 'browser.OpenURL', even if the earlier endpoint validation was skipped. - Add
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Grant per-binding scopes on WAG redemption](https://github.com/stacklok/toolhive/pull/7533)
-
-`stacklok/toolhive` · **open** · new · 分数 64 · 上游时间 2026-12-07T15:22:20Z
-
-入选依据：T2 watchlist; security: token; protocol: sse。
-
-> 上游摘录（未审读）：## Summary A WAG redemption currently issues a token with no scopes, so per-tool access for platform agents can't be expressed in the server's own vocabulary. The binding only decides which resource an agent may get. This adds a scope limit on each binding and grants those scopes when a WAG is redeemed. - A binding in a policy whose accepted types are exactly '\[wag\]' may list 'scopes', in the runtime config and in th
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Surface unauthenticated workloads in thv list](https://github.com/stacklok/toolhive/pull/7542)
-
-`stacklok/toolhive` · **open** · new · 分数 64 · 上游时间 2026-12-07T19:46:29Z
-
-入选依据：T2 watchlist; security: oauth, token; protocol: sse。
-
-> 上游摘录（未审读）：Fixes #7499 ## Problem When a remote workload transitions to 'unauthenticated' (expired or revoked OAuth refresh token), its proxy process keeps running and stays registered in all configured MCP clients — yet it disappeared from default 'thv list' unless '-a'/'--all' was passed. Clients kept sending tool calls to a live proxy that rejects them, while the CLI gave no indication the workload still existed or needed re
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Fall back to the client timeout when resolving claimed results](https://github.com/PrefectHQ/fastmcp/pull/5190)
-
-`PrefectHQ/fastmcp` · **merged** · new · 分数 60 · 上游时间 2026-12-07T12:37:40Z
-
-入选依据：T1 watchlist; protocol: sse, timeout; merged implementation; verify release separately。
-
-> 上游摘录（未审读）：## Description '\_resolve\_claimed\_result' passed the per-call timeout to 'ClaimContext' unchanged, so an omitted timeout reached resolvers as 'None', which they read as unbounded. 'ClientSession.send\_request' treats 'None' as "use the client timeout"; claim resolution now does the same. Before this, 'Client(timeout=...)' bounded each 'tasks/get' but not the transparent task drive as a whole. Closes #5189 🤖 Code and te
+> 上游摘录（未审读）：### What's broken? The documentation is wrong or misleading ### Where in the spec or docs? https://modelcontextprotocol.io/extensions/client-matrix#frameworks-and-sdks ### What should happen? The mcp-use row in "Frameworks and SDKs" should show Events support for the poll and webhook delivery modes: '\[Poll, webhook\](https://docs.mcp-use.com/typescript/server/events)' The mcp-use TypeScript client implements 'io.model
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
 ## 发布与安全公告
 
-显示 13 / 13 条；全部数据见当日 JSON。
+显示 15 / 22 条；全部数据见当日 JSON。
 
-### [spotlight@5.0.0](https://github.com/getsentry/toolkit/releases/tag/spotlight%405.0.0)
+### [cli@4.0.0](https://github.com/getsentry/toolkit/releases/tag/cli%404.0.0)
 
-`getsentry/toolkit` · **published** · new · 分数 91 · 上游时间 2026-12-06T15:11:51Z
+`getsentry/toolkit` · **published** · updated · 分数 117 · 上游时间 2026-12-08T17:17:23Z
 
-入选依据：T2 watchlist; breaking: deprecat; protocol: stdio; release。
+入选依据：T2 watchlist; breaking: breaking; security: security; protocol: transport; release。
 
-> 上游摘录（未审读）：### New Features ✨ - (local) Record the app's output as logs in local run by @BYK and @MathurAditya724 with @sentry-junior in \[#2916\](https://github.com/getsentry/toolkit/pull/2916) - (mcp) Serve tools per distribution (cli, stdio, cloud) by @dcramer with @sentry-junior in \[#2938\](https://github.com/getsentry/toolkit/pull/2938) - (spotlight) Add deprecated @spotlightjs/spotlight forwarder to sentry local by @BYK and
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [wizard@10.0.0](https://github.com/getsentry/toolkit/releases/tag/wizard%4010.0.0)
-
-`getsentry/toolkit` · **published** · new · 分数 91 · 上游时间 2026-12-06T15:12:09Z
-
-入选依据：T2 watchlist; breaking: deprecat; protocol: stdio; release。
-
-> 上游摘录（未审读）：### New Features ✨ - (local) Record the app's output as logs in local run by @BYK and @MathurAditya724 with @sentry-junior in \[#2916\](https://github.com/getsentry/toolkit/pull/2916) - (mcp) Serve tools per distribution (cli, stdio, cloud) by @dcramer with @sentry-junior in \[#2938\](https://github.com/getsentry/toolkit/pull/2938) - (spotlight) Add deprecated @spotlightjs/spotlight forwarder to sentry local by @BYK and
+> 上游摘录（未审读）：The release tightens CLI security and targeting, changes authentication and upload workflows, expands documentation, and updates transport and upgrade behavior. ### Breaking Changes 🛠 The 'getsentry/sentry-cli' Docker image is now v4, including its 'latest' tag. It is built on distroless instead of Alpine, so it has no shell, and its binary moved from '/bin/sentry-cli' to '/usr/local/bin/sentry'. CI jobs that run a s
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [v0.73.0](https://github.com/stacklok/toolhive/releases/tag/v0.73.0)
+### [v0.78.0](https://github.com/stacklok/toolhive/releases/tag/v0.78.0)
 
-`stacklok/toolhive` · **published** · new · 分数 89 · 上游时间 2026-12-02T16:12:32Z
+`stacklok/toolhive` · **published** · new · 分数 117 · 上游时间 2026-12-08T17:38:05Z
 
-入选依据：T2 watchlist; security: security, ghsa-, authorization; protocol: transport, sse; release。
+入选依据：T2 watchlist; breaking: breaking; security: authorization; protocol: schema; release。
 
-> 上游摘录（未审读）：## Security fixes This release fixes one Medium security advisory. It affects only workloads on the legacy SSE transport that use Cedar authorization. - \[GHSA-frcx-r7g4-25m6\](https://github.com/stacklok/toolhive/security/advisories/GHSA-frcx-r7g4-25m6) (4.3): on the legacy SSE transport, list results on the event stream could reach the client unfiltered, and from v0.70.0 a tool's output could set the tool hints that
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [cli@4.7.0](https://github.com/getsentry/toolkit/releases/tag/cli%404.7.0)
-
-`getsentry/toolkit` · **published** · new · 分数 71 · 上游时间 2026-12-07T22:35:52Z
-
-入选依据：T2 watchlist; breaking: migration, compatib; release。
-
-> 上游摘录（未审读）：CLI and SDK updates broaden packaging and workflows, improve diagnostics and validation, and require targeted compatibility migrations for older syntax, types, and accessors. ### New Features ✨ CLI adds optional WASM packaging, v3 compatibility handling, scoped saved queries, distribution updates, flexible wizard names, account listing, and SDK aliases. #### CLI The CLI moves the WASM SQLite driver to optional packag
+> 上游摘录（未审读）：This release tightens how ToolHive handles network-isolated workloads, remote server authentication, authorization of numeric arguments, and Virtual MCP (vMCP) composite tools, schemas and code mode. Several inputs that were accepted before are now refused, and some setups need a configuration change or a restart. Read the section below before upgrading. ## ⚠️ Breaking and behaviour changes ### Network-isolated workl
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [v0.70.0](https://github.com/stacklok/toolhive/releases/tag/v0.70.0)
+### [@modelcontextprotocol/client@2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/client%402.5.0)
 
-`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-11-27T17:32:40Z
+`modelcontextprotocol/typescript-sdk` · **published** · new · 分数 101 · 上游时间 2026-12-08T15:38:56Z
 
-入选依据：T2 watchlist; security: token; release。
+入选依据：T1 watchlist; security: oauth; protocol: protocol; release。
 
-> 上游摘录（未审读）：## What's Changed \* Make Redis per-provider upstream delete atomic by @jhrozek in https://github.com/stacklok/toolhive/pull/7303 \* Add README for pkg/authserver by @jhrozek in https://github.com/stacklok/toolhive/pull/7301 \* Stop the DCR recheck tests racing their loop by @jhrozek in https://github.com/stacklok/toolhive/pull/7172 \* Enforce call-bound access tokens at the vMCP by @rdimitrov in https://github.com/stack
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [v0.70.1](https://github.com/stacklok/toolhive/releases/tag/v0.70.1)
-
-`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-11-28T11:02:23Z
-
-入选依据：T2 watchlist; security: token; release。
-
-> 上游摘录（未审读）：## What's Changed \* Turn on subject resolution at ID-JAG redemption by @jhrozek in https://github.com/stacklok/toolhive/pull/7356 \* fix(runner): delete the previous refresh-token secret on rotation by @feiiiiii5 in https://github.com/stacklok/toolhive/pull/7052 \* Update go modules by @renovate\[bot\] in https://github.com/stacklok/toolhive/pull/7366 \* Update golang.org/x/exp/jsonrpc2 digest to f63ec7c by @renovate\[bot\]
+> 上游摘录（未审读）：### Minor Changes - \[#2370\](https://github.com/modelcontextprotocol/typescript-sdk/pull/2370) \['2ada652'\](https://github.com/modelcontextprotocol/typescript-sdk/commit/2ada652d0faf540f312faf8d85060c52ff76651d) Thanks \[@mattzcarey\](https://github.com/mattzcarey)! - Add a 'logger' option to 'Client', 'McpServer', 'createMcpHandler' and the built-in OAuth providers such as 'ClientCredentialsProvider', and an optional 's
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [v0.71.0](https://github.com/stacklok/toolhive/releases/tag/v0.71.0)
+### [@modelcontextprotocol/server@2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.5.0)
 
-`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-11-30T15:05:31Z
+`modelcontextprotocol/typescript-sdk` · **published** · new · 分数 101 · 上游时间 2026-12-08T15:38:47Z
 
-入选依据：T2 watchlist; security: security, ghsa-, oauth; release。
+入选依据：T1 watchlist; security: oauth; protocol: protocol; release。
 
-> 上游摘录（未审读）：## Security fixes This release fixes six security advisories. All of them are Medium, and none affects a default configuration: three need vMCP code mode enabled, and three need the embedded OAuth authorization server enabled. \*\*vMCP code mode\*\* ('codeMode.enabled: true', affected since v0.31.0) - \[GHSA-r2fh-h8qq-x5pf\](https://github.com/stacklok/toolhive/security/advisories/GHSA-r2fh-h8qq-x5pf) (6.8): a data race in
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [v0.72.0](https://github.com/stacklok/toolhive/releases/tag/v0.72.0)
-
-`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-12-01T17:06:14Z
-
-入选依据：T2 watchlist; security: security, ghsa-; release。
-
-> 上游摘录（未审读）：## Security fixes This release fixes seven security advisories: five Medium and two Low. Only GHSA-5rmv-vp45-994h and GHSA-g3h2-7q8p-c2jv affect a default configuration ('thv serve' on loopback TCP without authentication); each of the others needs a non-default setting, named below. \*\*'thv serve' API\*\* (cross-site requests and DNS rebinding from a web page in the user's browser) - \[GHSA-5rmv-vp45-994h\](https://github
+> 上游摘录（未审读）：### Minor Changes - \[#2370\](https://github.com/modelcontextprotocol/typescript-sdk/pull/2370) \['2ada652'\](https://github.com/modelcontextprotocol/typescript-sdk/commit/2ada652d0faf540f312faf8d85060c52ff76651d) Thanks \[@mattzcarey\](https://github.com/mattzcarey)! - Add a 'logger' option to 'Client', 'McpServer', 'createMcpHandler' and the built-in OAuth providers such as 'ClientCredentialsProvider', and an optional 's
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [v0.74.0](https://github.com/stacklok/toolhive/releases/tag/v0.74.0)
+### [HTTP client transports and OAuth requests followed cross-origin redirects, forwarding headers and request bodies](https://github.com/modelcontextprotocol/go-sdk/security/advisories/GHSA-gmc3-mcxv-gqgv)
 
-`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-12-03T12:44:55Z
+`modelcontextprotocol/go-sdk` · **published** · new · 分数 89 · 上游时间 2026-12-08T14:42:23Z
 
-入选依据：T2 watchlist; security: security, ghsa-, authorization; release。
+入选依据：T2 watchlist; security: oauth, authorization; protocol: protocol, transport; advisory。
 
-> 上游摘录（未审读）：## Security fixes This release fixes six security advisories: five Medium and one Low. Each needs a non-default setting or a specific deployment, named below. \*\*Authorization\*\* (Cedar policies on MCP traffic) - \[GHSA-rqh4-3r95-x954\](https://github.com/stacklok/toolhive/security/advisories/GHSA-rqh4-3r95-x954) (4.3): 'forbid' rules on tool annotations did not apply to tools the proxy had not listed, or to tools that d
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [v0.75.0](https://github.com/stacklok/toolhive/releases/tag/v0.75.0)
-
-`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-12-04T10:27:14Z
-
-入选依据：T2 watchlist; security: security, authorization; release。
-
-> 上游摘录（未审读）：# 🚀 \*\*Toolhive v0.75.0 is live!\*\* This release tightens how skills and AI plugins resolve OCI references and adds an embedded mode for skill dependencies. It also ships several security hardening fixes to Cedar authorization, tool-annotation hints and vMCP code mode, and fixes OIDC upstreams that set a DCR registration endpoint. ## 🔒 Security fixes This release fixes four security advisories: two Medium and two Low.
+> 上游摘录（未审读）：### Summary In github.com/modelcontextprotocol/go-sdk (v1.8.0 and earlier), the HTTP client transports and OAuth client flows use Go's default net/http redirect policy whenever the caller does not configure a custom CheckRedirect on the http.Client. Because net/http follows redirects to arbitrary origins by default, a server or authorization endpoint that responds with an HTTP redirect causes the client to forward MC
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [v0.76.0](https://github.com/stacklok/toolhive/releases/tag/v0.76.0)
+### [v0.10.6](https://github.com/cloudflare/workers-oauth-provider/releases/tag/v0.10.6)
 
-`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-12-04T12:58:46Z
+`cloudflare/workers-oauth-provider` · **published** · new · 分数 81 · 上游时间 2026-12-08T15:08:13Z
 
-入选依据：T2 watchlist; security: security, ghsa-; release。
+入选依据：T1 watchlist; security: oauth; release。
 
-> 上游摘录（未审读）：## 🔒 Security fixes This release fixes two Medium security advisories in the Kubernetes operator. Both let a user who can create resources in one namespace disrupt the cluster-wide operator. - \[GHSA-rwc4-xxrg-m9cp\](https://github.com/stacklok/toolhive/security/advisories/GHSA-rwc4-xxrg-m9cp) (4.3): CRD duration and integer fields were not validated the way the operator decodes them, so one malformed resource stopped
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [v1.9.1](https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1)
-
-`modelcontextprotocol/go-sdk` · **published** · new · 分数 63 · 上游时间 2026-12-07T17:04:34Z
-
-入选依据：T2 watchlist; protocol: schema; release。
-
-> 上游摘录（未审读）：This patch release fixes a 'v1.9.0' regression where JSON integer tool arguments written in fractional or scientific notation (such as '3.0' or '1e2') failed to unmarshal into Go integer struct fields. ## Bug Fixes In 'v1.9.0', preserving raw JSON numbers during schema validation (#1462) caused exact-integer literals like '3.0' or '1e2' to pass JSON Schema '"type": "integer"' validation and then fail when unmarshaled
+> 上游摘录（未审读）：### Patch Changes - \[#439\](https://github.com/cloudflare/workers-oauth-provider/pull/439) \['7b1fb02'\](https://github.com/cloudflare/workers-oauth-provider/commit/7b1fb0234e761967508b8b9392449f8b96e34d14) Thanks \[@sam-huckaby\](https://github.com/sam-huckaby)! - Harden Client ID Metadata Document handling. Client metadata documents are now fetched without following HTTP redirects, and a client ID URL that redirects is
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [v0.77.0](https://github.com/stacklok/toolhive/releases/tag/v0.77.0)
+### [v1.4.1](https://github.com/cloudflare/workers-oauth-provider/releases/tag/v1.4.1)
 
-`stacklok/toolhive` · **published** · new · 分数 63 · 上游时间 2026-12-05T17:03:38Z
+`cloudflare/workers-oauth-provider` · **published** · new · 分数 81 · 上游时间 2026-12-08T15:17:09Z
 
-入选依据：T2 watchlist; protocol: streamable; release。
+入选依据：T1 watchlist; security: oauth; release。
 
-> 上游摘录（未审读）：## What's Changed \* Validate query session ids in streamable proxy by @rdimitrov in https://github.com/stacklok/toolhive/pull/7490 \* Add Server.ResyncTools for per-identity tools resync by @reyortiz3 in https://github.com/stacklok/toolhive/pull/7072 \* Let the server enable plain-http loopback CIMD ids by @rdimitrov in https://github.com/stacklok/toolhive/pull/7494 \* Expose WAG and claim bindings in the JWT-bearer CRD
+> 上游摘录（未审读）：### Patch Changes - \[#438\](https://github.com/cloudflare/workers-oauth-provider/pull/438) \['64c5e8d'\](https://github.com/cloudflare/workers-oauth-provider/commit/64c5e8dafe811e0dd5f05f712a57c93b9ef6c09f) Thanks \[@sam-huckaby\](https://github.com/sam-huckaby)! - Harden Client ID Metadata Document handling. Client metadata documents and a 'private\_key\_jwt' client's 'jwks\_uri' are now fetched without following HTTP redir
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [@modelcontextprotocol/codemod@2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/codemod%402.5.0)
+
+`modelcontextprotocol/typescript-sdk` · **published** · new · 分数 75 · 上游时间 2026-12-08T15:38:50Z
+
+入选依据：T1 watchlist; protocol: protocol; release。
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [@modelcontextprotocol/core@2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/core%402.5.0)
+
+`modelcontextprotocol/typescript-sdk` · **published** · new · 分数 75 · 上游时间 2026-12-08T15:38:53Z
+
+入选依据：T1 watchlist; protocol: protocol; release。
+
+> 上游摘录（未审读）：### Patch Changes - \[#3254\](https://github.com/modelcontextprotocol/typescript-sdk/pull/3254) \['bb3111f'\](https://github.com/modelcontextprotocol/typescript-sdk/commit/bb3111ff469c167e4ca1c770e9699714ce2dd6c1) Thanks \[@ochafik\](https://github.com/ochafik)! - The package manifests now declare 'sideEffects', so bundlers can leave out the modules an app does not use. The Cloudflare Workers shim is listed as having side
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [@modelcontextprotocol/server-legacy@2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server-legacy%402.5.0)
+
+`modelcontextprotocol/typescript-sdk` · **published** · new · 分数 75 · 上游时间 2026-12-08T15:38:59Z
+
+入选依据：T1 watchlist; protocol: protocol; release。
+
+> 上游摘录（未审读）：### Patch Changes - Updated dependencies \[\['bb3111f'\](https://github.com/modelcontextprotocol/typescript-sdk/commit/bb3111ff469c167e4ca1c770e9699714ce2dd6c1)\]: - @modelcontextprotocol/core@2.5.0
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0)
+
+`modelcontextprotocol/typescript-sdk` · **published** · new · 分数 75 · 上游时间 2026-12-08T15:44:59Z
+
+入选依据：T1 watchlist; protocol: protocol; release。
+
+> 上游摘录（未审读）：\| Package \| Version \| \|---\|---\| \| '@modelcontextprotocol/client' \| 2.5.0 \| \| '@modelcontextprotocol/server' \| 2.5.0 \| \| '@modelcontextprotocol/core' \| 2.5.0 \| \| '@modelcontextprotocol/server-legacy' \| 2.5.0 \| \| '@modelcontextprotocol/codemod' \| 2.5.0 \| \| '@modelcontextprotocol/node', 'express', 'hono', 'fastify' \| unchanged \| ## Upgrade notes - \*\*'@opentelemetry/api' ('~1.9.0') is a new dependency\*\* of the client and
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Authorization view differs from execution view for integers above 2^53 in the HTTP PDP authorizer path](https://github.com/stacklok/toolhive/security/advisories/GHSA-2w8r-47vp-qpqc)
+
+`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-12-08T17:25:34Z
+
+入选依据：T2 watchlist; security: authorization; advisory。
+
+> 上游摘录（未审读）：### Summary ## Summary ToolHive's MCP parsing middleware decodes 'tools/call' parameters with Go's 'encoding/json' into 'interface{}' values without 'UseNumber', so every JSON number becomes a 'float64'. The HTTP authorizer ('httpv1') marshals those float64 arguments to the external policy decision point (PDP). The middleware then restores the original request body, and the backend MCP server re-parses the raw bytes.
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Static OAuth client secret is sent to a token endpoint the remote server chooses](https://github.com/stacklok/toolhive/security/advisories/GHSA-r8r8-2857-6wcq)
+
+`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-12-08T17:25:37Z
+
+入选依据：T2 watchlist; security: oauth, authorization, pkce; advisory。
+
+> 上游摘录（未审读）：### Summary When the operator sets a client ID and secret but no issuer, ToolHive takes the authorization and token endpoints from discovery. The remote MCP server controls discovery through its 'WWW-Authenticate' header and resource metadata. 'buildOAuthFlowConfig' attaches the operator's secret unconditionally, and 'handleCallback' posts the secret, authorization code and PKCE 'code\_verifier' to the discovered toke
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Remote server's DNS records disable the private-IP guard](https://github.com/stacklok/toolhive/security/advisories/GHSA-vp25-q49w-jjfq)
+
+`stacklok/toolhive` · **published** · new · 分数 69 · 上游时间 2026-12-08T17:25:36Z
+
+入选依据：T2 watchlist; security: authorization; advisory。
+
+> 上游摘录（未审读）：### Summary 'TargetIsPrivate' resolves the configured remote host and returns true if any one resolved address is private. The owner of that host controls those DNS answers. Callers use a true result to remove the private-IP dial guard from fetches of 'resource\_metadata', the realm issuer, 'authorization\_servers' and DCR registration. The same server supplies those URLs, and secret renewal uses the same check. ### De
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Backend elicitation schema with a $ref cycle crashes vMCP](https://github.com/stacklok/toolhive/security/advisories/GHSA-27mw-6f83-6mh2)
+
+`stacklok/toolhive` · **published** · new · 分数 63 · 上游时间 2026-12-08T17:25:41Z
+
+入选依据：T2 watchlist; protocol: schema; advisory。
+
+> 上游摘录（未审读）：### Summary A backend MCP server can crash vMCP for every session by sending an 'elicitation/create' request whose 'requestedSchema' contains a '$ref' cycle at the root, for example '{"type":"object","allOf":\[{"$ref":"#"}\]}'. vMCP forwards the schema to the downstream client unchanged. When the client accepts, the go-sdk validates the response against the schema (google/jsonschema-go 'Resolve' then 'Validate'), which
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
 ## 协议 / 工作组提交
 
-显示 4 / 4 条；全部数据见当日 JSON。
+显示 1 / 1 条；全部数据见当日 JSON。
 
-### [docs: mark Tasks support for fast-agent in the client matrix (#3627)](https://github.com/modelcontextprotocol/modelcontextprotocol/commit/1df64b25288f208a4a5f82558f968197053e2cf2)
+### [docs: add seven clients to the extension matrix (#3634)](https://github.com/modelcontextprotocol/modelcontextprotocol/commit/8ac6f19d8ba53dde4860021ab9e7f3e1187f120f)
 
-`modelcontextprotocol/modelcontextprotocol` · **committed** · new · 分数 71 · 上游时间 2026-12-06T19:16:27Z
+`modelcontextprotocol/modelcontextprotocol` · **committed** · new · 分数 51 · 上游时间 2026-12-08T12:43:07Z
 
-入选依据：T1 watchlist; protocol: protocol; proposal: extension。
+入选依据：T1 watchlist; proposal: extension。
 
-> 上游摘录（未审读）：docs: mark Tasks support for fast-agent in the client matrix (#3627) Marks Tasks for \[fast-agent\](https://github.com/evalstate/fast-agent) under Frameworks and SDKs. fast-agent has had a client for the Tasks extension ('io.modelcontextprotocol/tasks') since v0.10.79, published to PyPI on 2026-12-05. Its docs are in \[docs/docs/mcp/tasks.md\](https://github.com/evalstate/fast-agent/blob/v0.10.80/docs/docs/mcp/tasks.md).
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Merge pull request #52 from modelcontextprotocol/PieterKas-patch-1](https://github.com/modelcontextprotocol/ext-auth/commit/7b5b697afaf985f029c25b70147c9689d75e0ab6)
-
-`modelcontextprotocol/ext-auth` · **committed** · new · 分数 55 · 上游时间 2026-12-07T19:43:47Z
-
-入选依据：T1 watchlist; protocol: protocol。
-
-> 上游摘录（未审读）：Merge pull request #52 from modelcontextprotocol/PieterKas-patch-1 Refactor DPoP replay protection section for clarity
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Refactor DPoP replay protection section for clarity](https://github.com/modelcontextprotocol/ext-auth/commit/251526c8ade05e9c33fc0d0d161fbe55039b0804)
-
-`modelcontextprotocol/ext-auth` · **committed** · new · 分数 35 · 上游时间 2026-12-07T19:31:40Z
-
-入选依据：T1 watchlist。
-
-> 上游摘录（未审读）：Refactor DPoP replay protection section for clarity Removed redundant sections on replay protection and mitigations, streamlining the explanation of proof validity and nonce usage.
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [chore: clarify that initial Task status can be any valid value (#39)](https://github.com/modelcontextprotocol/ext-tasks/commit/09781e83a0ff0367b7df591ceb21ad9562d0e229)
-
-`modelcontextprotocol/ext-tasks` · **committed** · new · 分数 35 · 上游时间 2026-12-07T19:51:40Z
-
-入选依据：T1 watchlist。
-
-> 上游摘录（未审读）：chore: clarify that initial Task status can be any valid value (#39)
+> 上游摘录（未审读）：docs: add seven clients to the extension matrix (#3634) Adds Paperclip, Cherry Studio and Docker Agent to host applications, Mastra, FastMCP and Microsoft Agent Framework to frameworks and SDKs, and ToolHive to platforms and gateways, with their Apps, Client Credentials, Skills, Tasks and Events support. Co-authored-by: Claude Opus 5.5
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
