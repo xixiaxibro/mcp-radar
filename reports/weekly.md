@@ -1,20 +1,25 @@
 # MCP Radar · 滚动七日选题
 
-观测日期：2026-12-05 至 2026-12-11（UTC）。仅汇总已经采集的日报，不补造缺失日期。
+观测日期：2026-12-06 至 2026-12-12（UTC）。仅汇总已经采集的日报，不补造缺失日期。
 
-去重条目 1823；日报记录的失败端点 65 个。分数表示阅读优先级，不表示技术正确性。
+去重条目 2061；日报记录的失败端点 89 个。分数表示阅读优先级，不表示技术正确性。
 
 | 优先级 | 来源 | 状态 | 条目 |
 |---:|---|---|---|
 | 129 | modelcontextprotocol/inspector | published | [1.0.8](https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.8) |
+| 129 | modelcontextprotocol/inspector | published | [1.0.9](https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.9) |
 | 117 | getsentry/toolkit | published | [cli@4.0.0](https://github.com/getsentry/toolkit/releases/tag/cli%404.0.0) |
 | 117 | stacklok/toolhive | published | [v0.78.0](https://github.com/stacklok/toolhive/releases/tag/v0.78.0) |
 | 104 | modelcontextprotocol/ext-auth | closed | [Harmonizing requriements across documents and the conformance suite](https://github.com/modelcontextprotocol/ext-auth/pull/36) |
 | 102 | modelcontextprotocol/inspector | merged | [Support DPoP (RFC 9449 / SEP-1932) in the OAuth client](https://github.com/modelcontextprotocol/inspector/pull/3200) |
+| 101 | PrefectHQ/fastmcp | published | [OAuthProxy merged ID-JAG users from different identity providers who share a subject](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-4wv4-fj64-gpmg) |
 | 101 | PrefectHQ/fastmcp | published | [Auth providers drop required\_scopes when a custom token\_verifier is passed](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-cvvj-vqcj-pr6v) |
+| 101 | modelcontextprotocol/inspector | published | [2.19.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.19.0) |
 | 101 | modelcontextprotocol/registry | published | [v1.8.22](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.22) |
 | 101 | modelcontextprotocol/typescript-sdk | published | [@modelcontextprotocol/client@2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/client%402.5.0) |
 | 101 | modelcontextprotocol/typescript-sdk | published | [@modelcontextprotocol/server@2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.5.0) |
+| 97 | stacklok/toolhive | published | [Release v0.79.0](https://github.com/stacklok/toolhive/releases/tag/v0.79.0) |
+| 97 | stacklok/toolhive | published | [v0.79.1](https://github.com/stacklok/toolhive/releases/tag/v0.79.1) |
 | 94 | modelcontextprotocol/inspector | merged | [fix(sandbox): relay host messages only to the proxy's own origin (GHSA-v2hc-926m-x3hr)](https://github.com/modelcontextprotocol/inspector/pull/3119) |
 | 94 | modelcontextprotocol/inspector | merged | [State the v1.x end-of-life date (2027-01-01) in SECURITY.md](https://github.com/modelcontextprotocol/inspector/pull/3158) |
 | 94 | modelcontextprotocol/inspector | merged | [Mark the 1.x line end of life on 2027-01-01 in SECURITY.md](https://github.com/modelcontextprotocol/inspector/pull/3159) |
@@ -36,15 +41,10 @@
 | 89 | stacklok/toolhive | published | [v0.73.0](https://github.com/stacklok/toolhive/releases/tag/v0.73.0) |
 | 89 | stacklok/toolhive | published | [Cedar list filtering skipped for results delivered on the SSE event stream](https://github.com/stacklok/toolhive/security/advisories/GHSA-frcx-r7g4-25m6) |
 | 89 | stacklok/toolhive | published | [Integer arguments from vMCP code mode bypass Cedar decimal forbid rules](https://github.com/stacklok/toolhive/security/advisories/GHSA-ph3p-52h9-v9vc) |
+| 89 | stacklok/toolhive | published | [Unbounded pending device logins in the auth server allow unauthenticated OOM](https://github.com/stacklok/toolhive/security/advisories/GHSA-pmc3-89c8-mxr6) |
 | 89 | stacklok/toolhive | published | [Case-variant argument names in vMCP code mode bypass Cedar forbid rules](https://github.com/stacklok/toolhive/security/advisories/GHSA-rc59-8pgw-8cg5) |
+| 89 | stacklok/toolhive | published | [Pre-auth OOM of vMCP: IsUnsafeJWS accepts x5c and JWS headers of any size](https://github.com/stacklok/toolhive/security/advisories/GHSA-w5cr-42f9-wc6f) |
+| 88 | PrefectHQ/fastmcp | merged | [Serve requests without a handshake on stateless stdio](https://github.com/PrefectHQ/fastmcp/pull/7155) |
 | 88 | cloudflare/agents | merged | [Agent: one migration of a previous release's storage, run once inside one transaction](https://github.com/cloudflare/agents/pull/3867) |
-| 88 | modelcontextprotocol/ext-apps | open | [docs: propose a change process for MCP Apps](https://github.com/modelcontextprotocol/ext-apps/pull/896) |
-| 88 | modelcontextprotocol/registry | merged | [Promote registry v1.8.24 to production](https://github.com/modelcontextprotocol/registry/pull/1969) |
-| 88 | modelcontextprotocol/transports-wg | merged | [docs: record HTTP over STDIO negotiation decision](https://github.com/modelcontextprotocol/transports-wg/pull/61) |
-| 86 | PrefectHQ/fastmcp | merged | [Honor CLI auth overrides for configured HTTP transports](https://github.com/PrefectHQ/fastmcp/pull/6970) |
-| 86 | Tencent/AI-Infra-Guard | merged | [fix(data): widen 16 CVE rules to the releases their GHSA lists as affected](https://github.com/Tencent/AI-Infra-Guard/pull/875) |
-| 86 | Tencent/AI-Infra-Guard | merged | [fix(skill-scan): normalize finding levels before scoring them](https://github.com/Tencent/AI-Infra-Guard/pull/880) |
-| 86 | cloudflare/agents | merged | [docs: what a Think trace shows beside the GenAI spans](https://github.com/cloudflare/agents/pull/3921) |
-| 86 | github/github-mcp-server | merged | [feat(auth): add GitHub App server-to-server authentication for stdio](https://github.com/github/github-mcp-server/pull/2797) |
 
 写作前检查：规范版本 → PR 与测试 → 发布版本 → 最小复现 → 结论边界。
