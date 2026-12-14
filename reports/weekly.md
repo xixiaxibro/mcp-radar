@@ -1,8 +1,8 @@
 # MCP Radar · 滚动七日选题
 
-观测日期：2026-12-07 至 2026-12-13（UTC）。仅汇总已经采集的日报，不补造缺失日期。
+观测日期：2026-12-08 至 2026-12-14（UTC）。仅汇总已经采集的日报，不补造缺失日期。
 
-去重条目 1532；日报记录的失败端点 88 个。分数表示阅读优先级，不表示技术正确性。
+去重条目 1615；日报记录的失败端点 67 个。分数表示阅读优先级，不表示技术正确性。
 
 | 优先级 | 来源 | 状态 | 条目 |
 |---:|---|---|---|
@@ -19,7 +19,6 @@
 | 101 | PrefectHQ/fastmcp | published | [Authenticated proxies forwarded the client's bearer token to the backend server](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-97m6-p7v2-w9h7) |
 | 101 | modelcontextprotocol/inspector | published | [2.19.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.19.0) |
 | 101 | modelcontextprotocol/inspector | published | [OAuth Clear silently skips token revocation when metadata is stored in discoveryState (v2.18.0)](https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-3jj9-6p6m-3m96) |
-| 101 | modelcontextprotocol/registry | published | [v1.8.22](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.22) |
 | 101 | modelcontextprotocol/typescript-sdk | published | [@modelcontextprotocol/client@2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/client%402.5.0) |
 | 101 | modelcontextprotocol/typescript-sdk | published | [@modelcontextprotocol/server@2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.5.0) |
 | 97 | stacklok/toolhive | published | [Release v0.79.0](https://github.com/stacklok/toolhive/releases/tag/v0.79.0) |
@@ -45,6 +44,7 @@
 | 88 | modelcontextprotocol/python-sdk | merged | [docs(ko): apply native-speaker review to the Korean glossary and instructions](https://github.com/modelcontextprotocol/python-sdk/pull/3738) |
 | 88 | modelcontextprotocol/registry | merged | [Promote registry v1.8.24 to production](https://github.com/modelcontextprotocol/registry/pull/1969) |
 | 88 | modelcontextprotocol/registry | merged | [Promote registry v1.8.25 to production](https://github.com/modelcontextprotocol/registry/pull/1973) |
-| 88 | modelcontextprotocol/transports-wg | merged | [docs: record HTTP over STDIO negotiation decision](https://github.com/modelcontextprotocol/transports-wg/pull/61) |
+| 88 | modelcontextprotocol/registry | merged | [Promote registry v1.8.27 to production](https://github.com/modelcontextprotocol/registry/pull/1983) |
+| 88 | modelcontextprotocol/registry | merged | [Promote registry v1.8.29 to production](https://github.com/modelcontextprotocol/registry/pull/1993) |
 
 写作前检查：规范版本 → PR 与测试 → 发布版本 → 最小复现 → 结论边界。
