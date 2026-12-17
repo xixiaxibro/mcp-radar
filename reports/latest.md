@@ -1,10 +1,10 @@
-# MCP Radar · 2026-12-16 (UTC)
+# MCP Radar · 2026-12-17 (UTC)
 
-采集时间：2026-12-16T01:17:10+00:00 · 回看窗口：14 天。
+采集时间：2026-12-17T01:17:11+00:00 · 回看窗口：14 天。
 
 这是公开来源的更新索引和选题素材，不是已经审读、复现的技术结论。标题和摘录来自上游；优先级由可见规则计算。
 
-本次窗口内 2971 条记录；本日累计 272 个新增/变更版本；失败端点 0 个；覆盖警告 1 个。
+本次窗口内 2931 条记录；本日累计 247 个新增/变更版本；失败端点 0 个；覆盖警告 1 个。
 
 ## 覆盖与限制
 
@@ -16,101 +16,71 @@ PR merged 表示代码进入分支，不代表已发布；release 不自动证�
 
 ## 重点 PR / 提案
 
-显示 20 / 248 条；全部数据见当日 JSON。
+显示 20 / 240 条；全部数据见当日 JSON。
 
-### [SEP-2577: Deprecate Roots, Sampling, and Logging](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2577)
+### [feat(server): add SEP-2350 scope challenge scenario](https://github.com/modelcontextprotocol/conformance/pull/481)
 
-`modelcontextprotocol/modelcontextprotocol` · **merged** · new · 分数 104 · 上游时间 2026-12-15T03:25:54Z
+`modelcontextprotocol/conformance` · **open** · updated · 分数 92 · 上游时间 2026-12-16T15:22:51Z
 
-入选依据：T1 watchlist; breaking: deprecat; protocol: protocol; proposal: sep-; merged implementation; verify release separately。
+入选依据：T1 watchlist; security: oauth, token; protocol: sse, conformance; proposal: sep-。
 
-> 上游摘录（未审读）：## Summary - Proposes deprecating three core protocol features: Roots, Sampling, and Logging - Features remain fully functional in all spec versions released within one year of the deprecating version - No wire-level protocol changes — deprecation is advisory only, signaling the ecosystem to plan for eventual removal ## Motivation These features were identified during a core contributor meeting as having low adoption
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Derive the token verifier from the provider in the low-level HTTP app](https://github.com/modelcontextprotocol/python-sdk/pull/4125)
-
-`modelcontextprotocol/python-sdk` · **open** · new · 分数 104 · 上游时间 2026-12-15T21:23:31Z
-
-入选依据：T1 watchlist; breaking: deprecat; security: oauth, token; protocol: streamable。
-
-> 上游摘录（未审读）：'Server.streamable\_http\_app()' now builds its token verifier from 'auth\_server\_provider' when 'token\_verifier' isn't given. Passing 'auth=' with neither still works, and now emits an 'MCPDeprecationWarning'. ## Motivation and Context 'MCPServer' already does this. Low-level callers had to wrap the provider in 'ProviderTokenVerifier' themselves. ## How Has This Been Tested? The OAuth interaction tests now pass only th
+> 上游摘录（未审读）：## Summary - add a language-neutral server conformance scenario for request-time OAuth 'insufficient\_scope' challenges - exercise 'tools/call', static and templated 'resources/read', and 'prompts/get' with a fixed cross-SDK fixture contract - assert HTTP 403, \*\*\*\*\*\* parameters, the complete required scope set in one challenge, and successful upgraded-token retries - restore 'sep-2350-server-single-challenge' traceabi
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [Add optional security-scan receipt \_meta extension (v1) — resolves #1273](https://github.com/modelcontextprotocol/registry/pull/1404)
+### [docs: add Plurnk to the extension support matrix](https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3653)
 
-`modelcontextprotocol/registry` · **open** · updated · 分数 92 · 上游时间 2026-12-15T21:47:34Z
+`modelcontextprotocol/modelcontextprotocol` · **closed** · new · 分数 92 · 上游时间 2026-12-16T05:56:03Z
 
-入选依据：T1 watchlist; security: security; protocol: protocol; proposal: proposal, extension。
+入选依据：T1 watchlist; security: oauth; protocol: protocol; proposal: extension。
 
-> 上游摘录（未审读）：Resolves the converged v1 proposal in #1273. Thanks to @JinNing6 and @HarperZ9 for the design discussion in that thread; the shape here follows what the three of us converged on, scoped to the small v1 cut @HarperZ9 outlined. What this adds An optional io.modelcontextprotocol.registry/security-scan extension under the existing \_meta reverse-DNS namespace, holding an array of evidence-scoped, scanner-neutral security
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Docs: compare FastMCP authorization and Arcade tool permissions (CON-272)](https://github.com/PrefectHQ/fastmcp/pull/7432)
-
-`PrefectHQ/fastmcp` · **merged** · new · 分数 86 · 上游时间 2026-12-15T22:27:58Z
-
-入选依据：T1 watchlist; security: authorization; protocol: sse; merged implementation; verify release separately。
-
-> 上游摘录（未审读）：Compare server-side authorization in FastMCP with delegated access through Arcade. A support ticket example shows how to test which updates a user can share in Slack. Related to \[CON-272\](https://linear.app/prefect/issue/CON-272) ## Verification All 70 docs tests passed. Mintlify found no broken links. The staged prek checks passed.
+> 上游摘录（未审读）：### Where in the spec or docs? 'docs/extensions/client-matrix.mdx' (under \*\*Host applications\*\*) ### What should happen? Add \[Plurnk\](https://github.com/plurnk/plurnk-service) (open-source, Apache-2.0, v13.0.0) under \*\*Host applications\*\* with the following official MCP extensions checked: - \*\*OAuth Client Credentials\*\* ('io.modelcontextprotocol/oauth-client-credentials'): implemented in \['plurnk-mcp/src/oauth.ts'\](h
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [Release fastmcp-ts 1.19.1](https://github.com/PrefectHQ/fastmcp/pull/7441)
+### [sep(SEP-3602): require HTTPS for protected MCP server endpoints](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3602)
 
-`PrefectHQ/fastmcp` · **merged** · new · 分数 86 · 上游时间 2026-12-15T21:12:40Z
+`modelcontextprotocol/modelcontextprotocol` · **open** · updated · 分数 92 · 上游时间 2026-12-16T05:15:57Z
 
-入选依据：T1 watchlist; security: token; protocol: timeout; merged implementation; verify release separately。
+入选依据：T1 watchlist; security: oauth, authorization, token; protocol: conformance; proposal: sep-。
 
-> 上游摘录（未审读）：Merging this publishes '@prefecthq/fastmcp-ts' 1.19.1 to npm. It ships one fix: 'introspectionVerifier''s 'timeoutMs' now also bounds reading the response body, so a server that stalls mid-body can no longer hang token verification (#7439). --- \_Generated by \[Claude Code\](https://claude.ai/code)\_
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Accept alternate OpenAPI JSON success responses](https://github.com/PrefectHQ/fastmcp/pull/6266)
-
-`PrefectHQ/fastmcp` · **closed** · updated · 分数 78 · 上游时间 2026-12-15T16:38:45Z
-
-入选依据：T1 watchlist; breaking: breaking; protocol: schema。
-
-> 上游摘录（未审读）：An OpenAPI POST can return a declared '202' job identifier after executing successfully, but FastMCP advertises only its primary '200' schema. MCP clients then reject the successful result. Include the other declared JSON 2xx responses in an 'anyOf' output schema, keeping error and 'default' responses out. Preserve bodiless-success handling and each response's local references. The primary response keeps its existing
+> 上游摘录（未审读）：Proposes HTTPS for MCP server endpoints that accept access tokens or serve Protected Resource Metadata. OAuth 2.1 Section 1.5 already requires it, but our list only names authorization server endpoints and redirect URIs. No loopback exception. Needs conformance coverage, will create separate PRs for that.
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [Allow JWTVerifier to accept multiple signing algorithms](https://github.com/PrefectHQ/fastmcp/pull/7229)
+### [feat: add SEP-3609 HTTP request security checks and traceability](https://github.com/modelcontextprotocol/conformance/pull/633)
 
-`PrefectHQ/fastmcp` · **open** · updated · 分数 76 · 上游时间 2026-12-15T02:52:45Z
+`modelcontextprotocol/conformance` · **open** · new · 分数 82 · 上游时间 2026-12-16T15:55:40Z
 
-入选依据：T1 watchlist; security: token; protocol: sse。
+入选依据：T1 watchlist; security: security; protocol: protocol; proposal: sep-; draft PR。
 
-> 上游摘录（未审读）：## Description Lets 'JWTVerifier' accept more than one signing algorithm, as discussed in #7195. Closes #7195 \*\*What changed\*\* - Added 'algorithms: Sequence\[str\] \| None = None' to 'JWTVerifier', alongside 'algorithm: str \| None = None'. - 'verify\_token' checks the token header's 'alg' against the allowlist before fetching JWKS. - '\_refresh\_jwks' caches keys grouped by 'kty' for every key type the allowlist implies. '
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [fix(oauth): ignore late elicitation declines after flow completion](https://github.com/github/github-mcp-server/pull/4101)
-
-`github/github-mcp-server` · **open** · updated · 分数 76 · 上游时间 2026-12-15T22:39:09Z
-
-入选依据：T1 watchlist; security: oauth, authorization; protocol: protocol, cancel。
-
-> 上游摘录（未审读）：Fixes #4100 ### Summary Fixes multi-round-trip OAuth handling when a client sends a non-'"accept"' elicitation response (such as '"decline"' or '"cancel"') after the authorization flow has already finished, failed, or timed out. ### Why In protocol '2026-07-28'+, 'Manager.complete' resets 'm.status = statusIdle' while retaining 'm.flowID' for 'outcomeAfterFlow'. Because 'Manager.Cancel' did not check 'm.status == sta
+> 上游摘录（未审读）：\_Requested by \*\*Paul Carleton\*\* · \[Slack thread\](https://ant-mcp-oss.slack.com/archives/C0CGRF2U6GN/p1797435175535249?thread\_ts=1797435175.535249&cid=C0CGRF2U6GN)\_ \*\*Before:\*\* The suite had no checks for \[SEP-3609\](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3609). 'dns-rebinding-protection' forges 'Host' and 'Origin' in one request and accepts any 4xx, so a server that validates only 'Origin' p
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [Update README.md with latest changes](https://github.com/github/github-mcp-server/pull/4110)
+### [backport: Tier-1 conformance and OAuth/SSE/elicitation fixes to release-1.0](https://github.com/modelcontextprotocol/swift-sdk/pull/488)
 
-`github/github-mcp-server` · **closed** · new · 分数 76 · 上游时间 2026-12-15T22:53:18Z
+`modelcontextprotocol/swift-sdk` · **merged** · new · 分数 80 · 上游时间 2026-12-16T15:15:56Z
 
-入选依据：T1 watchlist; security: security, token; protocol: schema。
+入选依据：T3 watchlist; security: oauth; protocol: sse, schema, conformance; proposal: sep-; merged implementation; verify release separately。
 
-> 上游摘录（未审读）：#👌👌👌Behebt > # ## Summary ## Why Fixes # ## What changed - - ## MCP impact - \[x\] No tool or API changes - \[x\] Tool schema or behavior changed - \[x\] New tool added ## Prompts tested (tool changes only) - ## Security / limits - \[ \] No security or limits impact - \[x\] Auth / permissions considered - \[x\] Data exposure, filtering, or token/size limits considered ## Tool renaming - \[ \] I am renaming tools as part of this PR
+> 上游摘录（未审读）：## Summary Backports six Tier-1 conformance, documentation, and SDK fixes from 'main' to 'release-1.0': 1. 'b4043a11' (#484) — 'feat: add Elicitation.RequestedSchema.defaultValues and use it in conformance client' - Adds additive 'Elicitation.RequestedSchema.defaultValues' (SEP-1034) extracting valid elicitation content defaults ('string', 'number', 'boolean', or 'string\[\]') and updates 'elicitation-sep1034-client-de
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [Add CI workflow for building Docker images](https://github.com/github/github-mcp-server/pull/4111)
+### [fix(tools): fill in only ArgTransform defaults in TransformedTool.run](https://github.com/PrefectHQ/fastmcp/pull/6500)
 
-`github/github-mcp-server` · **open** · new · 分数 76 · 上游时间 2026-12-15T22:39:24Z
+`PrefectHQ/fastmcp` · **closed** · updated · 分数 76 · 上游时间 2026-12-16T06:45:56Z
+
+入选依据：T1 watchlist; security: token; protocol: schema。
+
+> 上游摘录（未审读）：## Description A copy made with 'Tool.from\_tool' should behave like the original tool when a caller leaves out an optional argument. Today it doesn't. 'TransformedTool.run' fills in every omitted argument with its default from the JSON schema, and the schema holds the JSON form of each default. A 'SecretStr' default reaches the function as '"\*\*\*\*\*\*\*\*\*\*"'. '''python @tool def connect(token: SecretStr = SecretStr("s3cr
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Ok](https://github.com/github/github-mcp-server/pull/3557)
+
+`github/github-mcp-server` · **closed** · updated · 分数 76 · 上游时间 2026-12-16T06:06:33Z
 
 入选依据：T1 watchlist; security: security, token; protocol: schema。
 
@@ -118,265 +88,213 @@ PR merged 表示代码进入分支，不代表已发布；release 不自动证�
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [Treat 2026-07-28 as a released spec revision; keep draft for what comes after it](https://github.com/modelcontextprotocol/conformance/pull/495)
+### [fix(oauth): ignore late elicitation declines after flow completion](https://github.com/github/github-mcp-server/pull/4101)
 
-`modelcontextprotocol/conformance` · **merged** · updated · 分数 76 · 上游时间 2026-12-15T21:09:48Z
+`github/github-mcp-server` · **open** · updated · 分数 76 · 上游时间 2026-12-16T07:23:25Z
 
-入选依据：T1 watchlist; protocol: protocol; proposal: specification; merged implementation; verify release separately。
+入选依据：T1 watchlist; security: oauth, authorization; protocol: protocol, cancel。
 
-> 上游摘录（未审读）：\_Requested by \*\*Paul Carleton\*\* · \[Slack thread\](https://ant-mcp-oss.slack.com/archives/C0CGRF2U6GN/p1794402624676379)\_ Fixes #426. ## Why The 2026-07-28 specification revision was released on 2026-07-28, but the harness still modelled it as "the draft": 'LATEST\_SPEC\_VERSION' was '2025-11-25', 'DRAFT\_PROTOCOL\_VERSION = '2026-07-28'' served as both the draft's wire string and its identity on the spec timeline, every S
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Verify signed sweep proposals inside the registry in preview mode](https://github.com/modelcontextprotocol/registry/pull/2003)
-
-`modelcontextprotocol/registry` · **merged** · new · 分数 76 · 上游时间 2026-12-15T11:39:17Z
-
-入选依据：T1 watchlist; protocol: timeout; proposal: proposal; merged implementation; verify release separately。
-
-> 上游摘录（未审读）：Run the checks from #1996 on signed delivery. Preserve the initial recommendations and attach a private verification result with exact revisions, cross-version advisory matches, hosted reachability, policy limits and exceptions. No enforcement or new admin credentials. The registry checks external evidence after the import commits. The result is bound to the same snapshot and cannot replace a newer result. Timeout or
+> 上游摘录（未审读）：Fixes #4100 ### Summary Fixes multi-round-trip OAuth handling when a client sends a non-'"accept"' elicitation response (such as '"decline"' or '"cancel"') after the authorization flow has already finished, failed, or timed out. ### Why In protocol '2026-07-28'+, 'Manager.complete' resets 'm.status = statusIdle' while retaining 'm.flowID' for 'outcomeAfterFlow'. Because 'Manager.Cancel' did not check 'm.status == sta
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [fix(server): fill a missing resultType for 2026-07-28 peers](https://github.com/modelcontextprotocol/rust-sdk/pull/1658)
+### [Add CI workflow for building Docker images](https://github.com/github/github-mcp-server/pull/4111)
 
-`modelcontextprotocol/rust-sdk` · **merged** · updated · 分数 76 · 上游时间 2026-12-15T14:25:09Z
+`github/github-mcp-server` · **closed** · updated · 分数 76 · 上游时间 2026-12-16T15:05:36Z
 
-入选依据：T2 watchlist; breaking: breaking; protocol: negotiat; merged implementation; verify release separately。
+入选依据：T1 watchlist; security: security, token; protocol: schema。
 
-> 上游摘录（未审读）：Closes #1605 ## Motivation and Context For sessions negotiated on or after '2026-07-28', the server handler now sets a missing 'resultType' to '"complete"' before responding. It does this the same way it already fills in missing cache hints for those peers. ## How Has This Been Tested? - \[x\] Automated unit / integration tests - \[x\] Tested manually - \[ \] Tested in a real application ## Breaking Changes None. ## Types
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [feat: Events extension (SEP-3415)](https://github.com/modelcontextprotocol/typescript-sdk/pull/3209)
-
-`modelcontextprotocol/typescript-sdk` · **merged** · updated · 分数 76 · 上游时间 2026-12-15T20:59:46Z
-
-入选依据：T1 watchlist; protocol: protocol, schema; proposal: sep-, extension; merged implementation; verify release separately。
-
-> 上游摘录（未审读）：Adds the Events extension (\[SEP-3415\](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3415)) to the server, the client and the core wire schemas. A server declares event types and delivers their events by poll ('events/poll'), push ('events/stream') or webhook ('events/subscribe'); a client lists them and subscribes with one call, and the SDK picks the delivery mode. Everything is experimental and r
+> 上游摘录（未审读）：## Summary ## Why Fixes # ## What changed - - ## MCP impact - \[x\] No tool or API changes - \[x\] Tool schema or behavior changed - \[x\] New tool added ## Prompts tested (tool changes only) - ## Security / limits - \[x\] No security or limits impact - \[x\] Auth / permissions considered - \[x\] Data exposure, filtering, or token/size limits considered ## Tool renaming - \[x\] I am renaming tools as part of this PR (e.g. a part o
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [fix(auth): read well-known metadata before probing the resource](https://github.com/modelcontextprotocol/rust-sdk/pull/1634)
+### [Icon urls in http mode](https://github.com/github/github-mcp-server/pull/4118)
 
-`modelcontextprotocol/rust-sdk` · **merged** · updated · 分数 74 · 上游时间 2026-12-15T14:55:45Z
+`github/github-mcp-server` · **open** · new · 分数 76 · 上游时间 2026-12-16T22:13:10Z
 
-入选依据：T2 watchlist; security: oauth, token; protocol: transport, streamable; merged implementation; verify release separately。
+入选依据：T1 watchlist; security: security; protocol: schema。
 
-> 上游摘录（未审读）：Closes #1486 ## Motivation and Context Discovery sends a bare GET to the MCP endpoint to request a 'WWW-Authenticate' challenge. But a Streamable HTTP server that requires 'Accept: text/event-stream' on GET responds with a 406. When tokens are already stored, the challenge doesn't add anything if the metadata is available at a well-known location. 'initialize\_from\_store' and 'OAuthState::set\_credentials' now check th
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Deprecate roots, sampling, and logging APIs](https://github.com/modelcontextprotocol/java-sdk/pull/1053)
-
-`modelcontextprotocol/java-sdk` · **closed** · new · 分数 72 · 上游时间 2026-12-15T01:21:31Z
-
-入选依据：T3 watchlist; breaking: deprecat; protocol: schema; proposal: sep-, specification。
-
-> 上游摘录（未审读）：Deprecate Roots, Sampling, and Logging APIs for SEP-2577. ## Motivation and Context Roots, Sampling, and Logging are deprecated in the 2026-07-28 MCP specification release. This change marks the corresponding Java SDK schema types, constants, client APIs, server APIs, and feature configuration surfaces as deprecated while keeping behavior unchanged. ## How Has This Been Tested? - 'mvn clean install' was run with JDK
+> 上游摘录（未审读）：## Summary We currently serve icons as base64 in every response. This PR changes it by adding icon URLs that are returned in HTTP mode instead. ## Why Saving traffic on embedded PNGs. ## What changed ## MCP impact - \[ \] No tool or API changes - \[x\] Tool schema or behavior changed - \[ \] New tool added ## Prompts tested (tool changes only) - ## Security / limits - \[ \] No security or limits impact - \[ \] Auth / permissio
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [ci: stop persisting checkout credentials in ci.yml](https://github.com/modelcontextprotocol/rust-sdk/pull/1664)
+### [docs(inspector): bring the Inspector docs and screenshots up to 2.19.0; stop table code wrapping mid-word](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3656)
 
-`modelcontextprotocol/rust-sdk` · **open** · new · 分数 72 · 上游时间 2026-12-15T15:18:34Z
+`modelcontextprotocol/modelcontextprotocol` · **merged** · new · 分数 76 · 上游时间 2026-12-16T20:28:20Z
 
-入选依据：T2 watchlist; breaking: breaking; security: token。
+入选依据：T1 watchlist; protocol: protocol; proposal: extension; merged implementation; verify release separately。
 
-> 上游摘录（未审读）：Closes #1611 ## Motivation and Context Sets 'persist-credentials: false' on every 'actions/checkout' step in 'ci.yml', so later steps and third-party actions can't access the job's 'GITHUB\_TOKEN' through '.git/config'. ## How Has This Been Tested? - \[ \] Automated unit / integration tests - \[ \] Tested manually - \[ \] Tested in a real application ## Breaking Changes None. ## Types of changes - \[ \] Bug fix (non-breaking
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [\[release-1.0\] Backport fixes from main (#455, #457, #458, #466, #469, #470, #472, #481)](https://github.com/modelcontextprotocol/swift-sdk/pull/480)
-
-`modelcontextprotocol/swift-sdk` · **merged** · new · 分数 72 · 上游时间 2026-12-15T11:54:41Z
-
-入选依据：T3 watchlist; breaking: compatib; security: oauth, authorization; merged implementation; verify release separately。
-
-> 上游摘录（未审读）：## Summary Cherry-picks the following pull requests from 'main' onto 'release-1.0' (one 'git cherry-pick -x' commit per PR, in chronological merge order): - #458 ('8a67bd5e') — 'fix: retain authorization endpoint query parameters in OAuth flow' - #457 ('4a443e79') — 'docs: add Swift Package Index compatibility badges to README' - #466 ('c37cf657') — 'fix: Reject undeclared client elicitation modes' - #469 ('fc53ffee'
+> 上游摘录（未审读）：Closes #3655 ## Motivation and Context The Inspector docs were last brought up to date for Inspector 2.13.0, and the Inspector is now at \[2.19.0\](https://github.com/modelcontextprotocol/inspector/releases/tag/2.19.0). This PR brings them up to date in three parts. ### 1. Extension Support Matrix The MCP Inspector row was "Partial" for Apps and Skills and blank for everything else. It now reads: - \*\*MCP Apps\*\* ✓: the
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [Clarify the docs and docstrings added since 2.3.0](https://github.com/modelcontextprotocol/python-sdk/pull/4121)
+### [fix: detect context on callable tool instances](https://github.com/modelcontextprotocol/python-sdk/pull/2623)
 
-`modelcontextprotocol/python-sdk` · **merged** · new · 分数 68 · 上游时间 2026-12-15T19:21:00Z
+`modelcontextprotocol/python-sdk` · **open** · new · 分数 76 · 上游时间 2026-12-16T22:09:09Z
 
-入选依据：T1 watchlist; breaking: breaking; merged implementation; verify release separately。
+入选依据：T1 watchlist; security: injection; protocol: schema。
 
-> 上游摘录（未审读）：Rewrites unclear sentences in the docs, docstrings and comments added since 2.3.0. ## Motivation and Context Some used an analogy or a different word from the spec, such as "discovery document" for Protected Resource Metadata. Others said "it" or "the same" where the reader needed the noun. ## How Has This Been Tested? The existing tests pass, updated where they use a changed name or message. ## Breaking Changes None
+> 上游摘录（未审读）：## Summary - Fix 'find\_context\_parameter()' so callable object instances are inspected through their bound '\_\_call\_\_' method. - Prevent callable tool instance 'Context' parameters from appearing in generated tool input schemas. - Add a regression test that verifies schema omission and runtime context injection for an async callable object tool. Fixes #1974. ## Validation - 'uv run pytest tests/server/mcpserver/test\_t
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [Rename survive\_network\_errors to keep\_open\_on\_network\_error](https://github.com/modelcontextprotocol/python-sdk/pull/4123)
+### [fix(client): keep the resumption token when a resumed stream ends before any event with an id](https://github.com/modelcontextprotocol/typescript-sdk/pull/3245)
 
-`modelcontextprotocol/python-sdk` · **merged** · new · 分数 68 · 上游时间 2026-12-15T19:49:46Z
+`modelcontextprotocol/typescript-sdk` · **open** · updated · 分数 76 · 上游时间 2026-12-16T18:13:30Z
 
-入选依据：T1 watchlist; breaking: breaking; merged implementation; verify release separately。
+入选依据：T1 watchlist; security: token; protocol: sse, timeout。
 
-> 上游摘录（未审读）：Renames the 'survive\_network\_errors' option from #4078 to 'keep\_open\_on\_network\_error'. ## Motivation and Context "Survive" can be read as "retry". The call still fails with 'ConnectionClosedError'. What the option does is keep the client open. ## How Has This Been Tested? The existing tests pass, updated where they use a changed name or message. ## Breaking Changes None. The old name has not been released. ## Types
+> 上游摘录（未审读）：Fixes #2499. ## Problem '\_handleSseStream()' tracks the newest SSE event id in a local that starts at 'undefined', and both reconnect paths hand it back as 'resumptionToken'. A stream opened with a resumption token that disconnects before any id-bearing event arrives (load-balancer idle timeout, server restart) therefore schedules its reconnect with no 'Last-Event-ID'. The server treats that GET as a brand-new standa
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [feat(server): serve the Skills extension through extensions: \[skills\]](https://github.com/modelcontextprotocol/typescript-sdk/pull/3066)
+
+`modelcontextprotocol/typescript-sdk` · **open** · updated · 分数 74 · 上游时间 2026-12-16T23:15:59Z
+
+入选依据：T1 watchlist; breaking: deprecat; proposal: extension。
+
+> 上游摘录（未审读）：'SkillsExtension' is now a '{ id, setup(ctx) }' server extension, so 'new McpServer(info, { extensions: \[skills\] })' serves it. 'SkillsExtension.attach(server)' still works and is deprecated; it will be removed in a later minor release. '''ts const skills = await loadSkills('./skills'); const server = new McpServer(info, { extensions: \[skills\] }); ''' #2820 added 'extensions', which takes only '{ id, setup(ctx) }', a
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Isolate transparent proxy upstream transport](https://github.com/stacklok/toolhive/pull/7667)
+
+`stacklok/toolhive` · **merged** · new · 分数 74 · 上游时间 2026-12-16T20:40:46Z
+
+入选依据：T2 watchlist; security: token; protocol: transport, sse; merged implementation; verify release separately。
+
+> 上游摘录（未审读）：## Summary - 'TransparentProxy' shared the process-global 'http.DefaultTransport' for upstream requests whenever no ingress token was configured. When a parallel test called 'httptest.Server.Close()', Go's 'httptest' invoked 'http.DefaultTransport.CloseIdleConnections()'. For bodyless '202 Accepted' responses (such as legacy SSE 'POST /messages'), Go's 'net/http' 'persistConn.readLoop' returns the connection to the i
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Fall back to subject for audit user field](https://github.com/stacklok/toolhive/pull/7677)
+
+`stacklok/toolhive` · **merged** · new · 分数 74 · 上游时间 2026-12-16T20:37:55Z
+
+入选依据：T2 watchlist; security: token; protocol: sse; merged implementation; verify release separately。
+
+> 上游摘录（未审读）：## Summary Tokens that carry only a 'sub' claim, such as WAGs, ID-JAGs, plain RFC 7523 JWT-bearer assertions and SPIFFE 'client\_credentials' tokens, have no 'name', 'preferred\_username' or 'email'. In identity mode, the audit middleware logged these authenticated calls with 'subjects.user: "anonymous"' next to a populated 'user\_id'. That is misleading in SIEM and OTel pipelines that filter on 'subjects.user'. - 'extr
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [sep(SEP-3602): add TLS version floor and Standards Compliance link](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3654)
+
+`modelcontextprotocol/modelcontextprotocol` · **closed** · new · 分数 72 · 上游时间 2026-12-16T05:19:04Z
+
+入选依据：T1 watchlist; security: security, authorization; proposal: sep-。
+
+> 上游摘录（未审读）：Applies the two suggestions from my review comments on #3602: 1. Adds a Communication Security item: implementations \*\*MUST NOT\*\* use TLS 1.0 or 1.1, and \*\*SHOULD\*\* support and prefer TLS 1.3, in line with BCP 195. 2. Adds a sentence to the Authorization overview's Standards Compliance section linking to the Communication Security requirements, so readers starting there see them. Also adds a sentence to Rationale for
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Authorize and audit MCP Events requests](https://github.com/stacklok/toolhive/pull/7666)
+
+`stacklok/toolhive` · **open** · new · 分数 70 · 上游时间 2026-12-16T14:30:02Z
+
+入选依据：T2 watchlist; security: authorization; protocol: protocol; proposal: sep-, extension; draft PR。
+
+> 上游摘录（未审读）：## Summary With authorization enabled, a server that offers the MCP Events extension ('io.modelcontextprotocol/events', SEP-3415) cannot be used through ToolHive. Every 'events/\*' request falls into the "unknown method, deny by default" branch, so no Cedar policy can permit it, while 'server/discover' still advertises the extension. The parser also ignores 'events/\*', so audit records carry no event name. And vMCP an
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [fix: proxy answers ping when the backend negotiated 2026-07-28](https://github.com/PrefectHQ/fastmcp/pull/7141)
+
+`PrefectHQ/fastmcp` · **closed** · updated · 分数 66 · 上游时间 2026-12-16T16:21:34Z
+
+入选依据：T1 watchlist; protocol: negotiat; proposal: sep-。
+
+> 上游摘录（未审读）：Closes #7082 ## Problem 'FastMCPProxy' installs a 'ping' handler that answers the front client by forwarding a 'ping' to the backend. The 2026-07-28 revision removed the 'ping' request (SEP-2575), so once the backend negotiates the modern era the forwarded 'ping' comes back as '-32601 Method not found', and a front client that pings the proxy gets an error even though the backend is perfectly healthy. ## Fix In the p
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [Fix proxy ping for 2025-11-25 clients against a modern backend (#7082)](https://github.com/PrefectHQ/fastmcp/pull/7454)
+
+`PrefectHQ/fastmcp` · **open** · new · 分数 66 · 上游时间 2026-12-16T11:14:56Z
+
+入选依据：T1 watchlist; protocol: negotiat; proposal: sep-。
+
+> 上游摘录（未审读）：## Description The FastMCP proxy forwards a front-end 'ping' to the backend via 'client.ping()'. When the backend negotiated MCP 2026-07-28, that era no longer defines 'ping' (SEP-2322), so the backend returns -32601 and the proxy relays "Method not found" to the front. For a 2025-11-25 client the proxy is the server, and the spec requires it to answer 'ping' with an empty result. This probes a modern backend with 's
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
 ## 发布与安全公告
 
-显示 15 / 24 条；全部数据见当日 JSON。
+显示 4 / 4 条；全部数据见当日 JSON。
 
-### [fastmcp dev apps: AppBridge persists across iframe navigation, letting external pages call local MCP tools](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-jqv4-p99g-86r2)
+### [v1.8.34](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.34)
 
-`PrefectHQ/fastmcp` · **published** · new · 分数 101 · 上游时间 2026-12-15T18:58:23Z
-
-入选依据：T1 watchlist; security: security; protocol: transport; advisory。
-
-> 上游摘录（未审读）：### Summary In 'fastmcp dev apps' ('fastmcp\_slim/fastmcp/cli/apps\_dev.py:200-290'), the '/launch' host page creates a single 'PostMessageTransport(iframe.contentWindow, iframe.contentWindow)' wired to an authenticated '/mcp' 'AppBridge' and never tears it down or restricts iframe navigation via 'frame-src' CSP ('fastmcp\_slim/fastmcp/cli/apps\_dev\_security.py:121-141'). When a user clicks a plain external ' ' link insi
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [v3.4.16: Sweet Sixteen](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.16)
-
-`PrefectHQ/fastmcp` · **published** · new · 分数 81 · 上游时间 2026-12-15T17:58:48Z
-
-入选依据：T1 watchlist; security: security; release。
-
-> 上游摘录（未审读）：This release ships security fixes. \*\*OpenAPI tools now reject path parameter values that contain slashes\*\*, as they already rejected dot segments; APIs that need slashes in path values, such as GitLab project paths, pass 'allow\_path\_slashes=True' to 'from\_openapi', 'from\_fastapi' or 'OpenAPIProvider'. The 'fastmcp dev apps' host keeps the app frame on the app's page. Thanks to our 3 contributors, including 2 first-ti
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [v4.2.10: Hang Ten](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.10)
-
-`PrefectHQ/fastmcp` · **published** · new · 分数 81 · 上游时间 2026-12-15T17:58:39Z
-
-入选依据：T1 watchlist; security: security; release。
-
-> 上游摘录（未审读）：This release ships security fixes, and two of them change behavior. OpenAPI tools now reject path parameter values that contain slashes, as they already rejected dot segments; APIs that need slashes in path values, such as GitLab project paths, pass 'allow\_path\_slashes=True' to 'from\_openapi', 'from\_fastapi' or 'OpenAPIProvider'. Object arguments sent as separate query parameters or cookies can no longer carry keys t
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [fastmcp-ts: Windows command injection in openBrowser() via unescaped OAuth authorization URL](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-55mv-72ff-88r2)
-
-`PrefectHQ/fastmcp` · **published** · new · 分数 81 · 上游时间 2026-12-15T02:50:34Z
-
-入选依据：T1 watchlist; security: oauth, authorization, injection; advisory。
-
-> 上游摘录（未审读）：## Summary On Windows, the 'OAuth' client provider in '@prefecthq/fastmcp-ts' opened the authorization URL with 'cmd /c start'. The URL comes from metadata that the MCP server controls, and 'cmd.exe' treats characters such as '&' and '%' in it as syntax, so part of the URL could run as a command. ## Impact Connecting to a malicious or compromised MCP server that requires OAuth could run commands as the local user. On
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [fastmcp-ts: generate\_ui sandbox escape runs caller-supplied code in the host Node process](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-7xv9-hpg8-g78x)
-
-`PrefectHQ/fastmcp` · **published** · new · 分数 81 · 上游时间 2026-12-15T02:50:30Z
-
-入选依据：T1 watchlist; security: security; advisory。
-
-> 上游摘录（未审读）：## Summary The 'GenerativeUI' provider in '@prefecthq/fastmcp-ts' registers a 'generate\_ui' tool that evaluates a component expression sent by the caller. It ran that expression with 'node:vm', which is not a security boundary: the component builders in scope were host functions, so an expression could reach the host's 'Function' constructor through them and run arbitrary JavaScript in the server process. ## Impact A
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [fastmcp-ts: staticTokenVerifier accepts inherited Object.prototype names (e.g. toString) as valid bearer tokens](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-9r2p-wqjm-p73w)
-
-`PrefectHQ/fastmcp` · **published** · new · 分数 81 · 上游时间 2026-12-15T02:50:37Z
-
-入选依据：T1 watchlist; security: token; advisory。
-
-> 上游摘录（未审读）：## Summary 'staticTokenVerifier' in '@prefecthq/fastmcp-ts' looked up the bearer token as a property of the configured token map without checking that the map itself defines it. With an ordinary object as the map, names that every object inherits, such as 'toString', 'constructor' and '\_\_proto\_\_', were accepted as valid tokens. ## Impact An unauthenticated client could pass the bearer check of an HTTP server that use
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [fastmcp-ts: unpinned pre-registered clientSecret sent to a server-directed authorization server](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-c5f5-r5g6-7g35)
-
-`PrefectHQ/fastmcp` · **published** · new · 分数 81 · 上游时间 2026-12-15T02:50:32Z
-
-入选依据：T1 watchlist; security: oauth, authorization; advisory。
-
-> 上游摘录（未审读）：## Summary The 'OAuth' and 'BrowserOAuth' client providers in '@prefecthq/fastmcp-ts' accept a pre-registered 'clientId' and 'clientSecret', but had no way to say which authorization server they belong to. The credentials were sent to whichever authorization server the MCP server advertised. ## Impact A malicious or compromised MCP server could advertise an authorization server it controls and receive the client secr
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [@prefecthq/fastmcp-ts@1.19.1](https://github.com/PrefectHQ/fastmcp/releases/tag/%40prefecthq/fastmcp-ts%401.19.1)
-
-`PrefectHQ/fastmcp` · **published** · new · 分数 75 · 上游时间 2026-12-15T21:13:15Z
-
-入选依据：T1 watchlist; protocol: timeout; release。
-
-> 上游摘录（未审读）：### Patch Changes - 8ebf135: 'introspectionVerifier''s 'timeoutMs' now bounds the response body read as well as the request, even when the body stream ignores the abort signal.
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [Snake-case request\_state in wire params bypasses RequestStateBoundary AES-GCM sealing in Context.\_input\_response\_params](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-6755-568w-5m9m)
-
-`PrefectHQ/fastmcp` · **published** · new · 分数 75 · 上游时间 2026-12-15T18:58:20Z
-
-入选依据：T1 watchlist; protocol: sse; advisory。
-
-> 上游摘录（未审读）：### Summary 'Context.\_input\_response\_params()' in 'fastmcp\_slim/fastmcp/server/context.py:388' reparses raw wire 'params' via 'InputResponseRequestParams.model\_validate(dict(params))' without 'by\_name=False'. Because 'RequestStateBoundary' only verifies and unseals the camelCase wire key 'requestState' (and 'mcp''s 'ServerRunner' validates wire requests with 'by\_name=False'), a client sending snake\_case 'request\_stat
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [v1.8.32](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.32)
-
-`modelcontextprotocol/registry` · **published** · new · 分数 75 · 上游时间 2026-12-15T11:43:42Z
+`modelcontextprotocol/registry` · **published** · new · 分数 75 · 上游时间 2026-12-16T16:18:57Z
 
 入选依据：T1 watchlist; protocol: protocol; release。
 
-> 上游摘录（未审读）：## What's Changed \* Promote registry v1.8.31 and share the production AI Catalog snapshot by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2001 \* Track AI Catalog downloads, bandwidth, latency and cache revalidation at the gateway by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2002 \* Rehearse full moderation decisions against the signed preview by @rdimitrov in https://gi
+> 上游摘录（未审读）：## What's Changed \* Promote registry v1.8.33 in moderation preview mode by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2006 \* Run complete production registry sweeps every eight hours by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2007 \* Isolate oversized sweep groups for admin approval and batch package rechecks by @rdimitrov in https://github.com/modelcontextprotocol/
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [v1.8.33](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.33)
+### [2026.12.20261216105624](https://github.com/awslabs/mcp/releases/tag/2026.12.20261216105624)
 
-`modelcontextprotocol/registry` · **published** · new · 分数 75 · 上游时间 2026-12-15T14:03:08Z
+`awslabs/mcp` · **published** · new · 分数 63 · 上游时间 2026-12-16T12:05:44Z
 
-入选依据：T1 watchlist; protocol: protocol; release。
+入选依据：T2 watchlist; protocol: stdio; release。
 
-> 上游摘录（未审读）：## What's Changed \* Promote registry v1.8.32 with verified moderation previews by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2004 \* Add opt-in moderation rules, signed sweep history and guarded recovery by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2005 \*\*Full Changelog\*\*: https://github.com/modelcontextprotocol/registry/compare/v1.8.32...v1.8.33
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [v1.14.0](https://github.com/modelcontextprotocol/ruby-sdk/releases/tag/v1.14.0)
-
-`modelcontextprotocol/ruby-sdk` · **published** · new · 分数 69 · 上游时间 2026-12-15T17:16:00Z
-
-入选依据：T3 watchlist; protocol: sse, cancel; proposal: sep-, extension; release。
-
-> 上游摘录（未审读）：This release adds the Tasks extension (SEP-2663), which is Beta: given a 'task\_augmentation:', a server answers a 'tools/call' with a task that the client polls, answers and cancels, and a 'task\_store:' and a 'subscription\_bus:' let several processes serve it. The Changed entries alter what earlier releases accepted or sent under the exceptions described in \[VERSIONING.md\](VERSIONING.md). ### Added - Support the core
+> 上游摘录（未审读）：# 2026.12.20261216105624 ## What's Changed \* fix(healthomics): Confine stdio local file paths to allowed folders by @jacobmu0614 in https://github.com/awslabs/mcp/pull/5270 \* fix(healthomics): Check ZIP entry names and escape SVG line breaks by @jacobmu0614 in https://github.com/awslabs/mcp/pull/5268 \* fix(healthomics): Load only submitted files during workflow lint by @jacobmu0614 in https://github.com/awslabs/mcp/p
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [rmcp-macros-v3.15.0](https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-macros-v3.15.0)
+### [1.0.0](https://github.com/modelcontextprotocol/swift-sdk/releases/tag/1.0.0)
 
-`modelcontextprotocol/rust-sdk` · **published** · new · 分数 63 · 上游时间 2026-12-15T15:48:08Z
+`modelcontextprotocol/swift-sdk` · **published** · new · 分数 53 · 上游时间 2026-12-16T23:40:33Z
 
-入选依据：T2 watchlist; protocol: protocol; release。
+入选依据：T3 watchlist; protocol: protocol; release。
 
-> 上游摘录（未审读）：### Other - \*(service)\* explain how to bound server startup (\[#1635\](https://github.com/modelcontextprotocol/rust-sdk/pull/1635))
-
-待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
-
-### [rmcp-v3.15.0](https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.15.0)
-
-`modelcontextprotocol/rust-sdk` · **published** · new · 分数 63 · 上游时间 2026-12-15T15:48:38Z
-
-入选依据：T2 watchlist; protocol: protocol; release。
-
-> 上游摘录（未审读）：### Added - \*(deps)\* make sha2 optional behind a default feature (\[#1508\](https://github.com/modelcontextprotocol/rust-sdk/pull/1508)) ### Fixed - \*(auth)\* read well-known metadata before probing the resource (\[#1634\](https://github.com/modelcontextprotocol/rust-sdk/pull/1634)) - \*(server)\* add missing resultType on 2026-07-28 (\[#1658\](https://github.com/modelcontextprotocol/rust-sdk/pull/1658)) - \*(deps)\* pin rmcp-m
+> 上游摘录（未审读）：First stable major release of \*\*MCP Swift SDK\*\* (\*\*1.0.0\*\*). ### Installation '''swift dependencies: \[ .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", .upToNextMajor(from: "1.0.0")) \], targets: \[ .target(name: "MyTarget", dependencies: \[.product(name: "MCP", package: "swift-sdk")\]) \] ''' ### Documentation Explore the \[API documentation and DocC tutorials\](https://swiftpackageindex.com/modelcont
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
-### [OpenAPI object parameters let an MCP client override tenant and other values pinned on the HTTP client](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-39xr-fv37-m88f)
+### [v2.2.0](https://github.com/modelcontextprotocol/ext-apps/releases/tag/v2.2.0)
 
-`PrefectHQ/fastmcp` · **published** · new · 分数 55 · 上游时间 2026-12-15T18:58:21Z
+`modelcontextprotocol/ext-apps` · **published** · new · 分数 43 · 上游时间 2026-12-16T20:08:48Z
 
-入选依据：T1 watchlist; advisory。
+入选依据：T2 watchlist; release。
 
-> 上游摘录（未审读）：### Summary An MCP client can override query parameters and cookies that a server operator configures on FastMCP's OpenAPI HTTP client, such as a tenant id that scopes every upstream request, through any object-typed query or cookie parameter an operation declares. 'RequestDirector' expands the object's keys into top-level query parameters or cookies, and the caller chooses those keys. A key that matches a parameter
+> 上游摘录（未审读）：## What's Changed Minor release: Views can save their state with the Host, tools can declare entrypoints, and UI resources can declare their display modes. ### Features - \*\*View state persistence\*\* — a View can save its state with 'ui/set-view-state' and get it back when the Host shows it again. Adds 'App.setViewState', 'AppBridge.onsetviewstate' and the React hook 'useViewState'. In \[#844\](https://github.com/modelco
 
 待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
 ## 协议 / 工作组提交
 
-显示 0 / 0 条；全部数据见当日 JSON。
+显示 3 / 3 条；全部数据见当日 JSON。
 
-本日暂无记录。
+### [docs(inspector): bring the Inspector docs up to 2.19.0 and stop table code wrapping mid-word (#3656)](https://github.com/modelcontextprotocol/modelcontextprotocol/commit/f6120005eec1d8ed89f09d343434b6073564286b)
+
+`modelcontextprotocol/modelcontextprotocol` · **committed** · new · 分数 71 · 上游时间 2026-12-16T18:50:40Z
+
+入选依据：T1 watchlist; protocol: protocol; proposal: extension。
+
+> 上游摘录（未审读）：docs(inspector): bring the Inspector docs up to 2.19.0 and stop table code wrapping mid-word (#3656) Closes #3655 ## Motivation and Context The Inspector docs were last brought up to date for Inspector 2.13.0, and the Inspector is now at \[2.19.0\](https://github.com/modelcontextprotocol/inspector/releases/tag/2.19.0). This PR brings them up to date in three parts. ### 1. Extension Support Matrix The MCP Inspector row
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [docs: Promote Swift MCP SDK to Tier 1 (#3658)](https://github.com/modelcontextprotocol/modelcontextprotocol/commit/3fac618e402f5cf56abd9f33a2a0efa0ca1c5896)
+
+`modelcontextprotocol/modelcontextprotocol` · **committed** · new · 分数 55 · 上游时间 2026-12-16T23:54:26Z
+
+入选依据：T1 watchlist; protocol: protocol, sse。
+
+> 上游摘录（未审读）：docs: Promote Swift MCP SDK to Tier 1 (#3658) Promote Swift MCP SDK to Tier 1! 🚀 Here is the corresponding issue with the assessment: https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3652 Thanks everyone for your hard work! cc @modelcontextprotocol/swift-sdk @felixweinberger @pcarleton
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
+
+### [docs: update Matt Carey's affiliation (#3659)](https://github.com/modelcontextprotocol/modelcontextprotocol/commit/d1660be320f1427615b820956a82f85c8206d00c)
+
+`modelcontextprotocol/modelcontextprotocol` · **committed** · new · 分数 55 · 上游时间 2026-12-16T23:59:11Z
+
+入选依据：T1 watchlist; protocol: sse。
+
+> 上游摘录（未审读）：docs: update Matt Carey's affiliation (#3659) Changes Matt Carey's organization from Cloudflare to Anthropic in the Tool Annotations Interest Group membership table. Prettier passes on the changed file. 'npm run prep' was not run locally. AI disclosure: this change and description were written with Claude Code. --- \_Generated by \[Claude Code\](https://claude.ai/code)\_
+
+待核实：对应哪一版规范？改变了什么可观察行为？是否有测试、兼容范围和正式发布？
 
 ## 文章与技术解释
 

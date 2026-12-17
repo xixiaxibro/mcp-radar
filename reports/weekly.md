@@ -1,8 +1,8 @@
 # MCP Radar · 滚动七日选题
 
-观测日期：2026-12-10 至 2026-12-16（UTC）。仅汇总已经采集的日报，不补造缺失日期。
+观测日期：2026-12-11 至 2026-12-17（UTC）。仅汇总已经采集的日报，不补造缺失日期。
 
-去重条目 1752；日报记录的失败端点 53 个。分数表示阅读优先级，不表示技术正确性。
+去重条目 1788；日报记录的失败端点 38 个。分数表示阅读优先级，不表示技术正确性。
 
 | 优先级 | 来源 | 状态 | 条目 |
 |---:|---|---|---|
@@ -25,12 +25,12 @@
 | 97 | stacklok/toolhive | published | [Release v0.79.0](https://github.com/stacklok/toolhive/releases/tag/v0.79.0) |
 | 97 | stacklok/toolhive | published | [v0.79.1](https://github.com/stacklok/toolhive/releases/tag/v0.79.1) |
 | 94 | modelcontextprotocol/python-sdk | merged | [Add select\_scopes to the OAuth client and deprecate the all-scopes fallback](https://github.com/modelcontextprotocol/python-sdk/pull/4077) |
+| 92 | modelcontextprotocol/conformance | open | [feat(server): add SEP-2350 scope challenge scenario](https://github.com/modelcontextprotocol/conformance/pull/481) |
+| 92 | modelcontextprotocol/modelcontextprotocol | closed | [docs: add Plurnk to the extension support matrix](https://github.com/modelcontextprotocol/modelcontextprotocol/issues/3653) |
+| 92 | modelcontextprotocol/modelcontextprotocol | open | [sep(SEP-3602): require HTTPS for protected MCP server endpoints](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3602) |
 | 92 | modelcontextprotocol/python-sdk | closed | [Implement SEP-990 Enterprise Managed OAuth](https://github.com/modelcontextprotocol/python-sdk/pull/1721) |
 | 92 | modelcontextprotocol/python-sdk | closed | [feat(cmid-server): Implement Server-Side Support for Client ID Metadata Documents (CIMD)](https://github.com/modelcontextprotocol/python-sdk/pull/1810) |
 | 92 | modelcontextprotocol/registry | open | [Add optional security-scan receipt \_meta extension (v1) — resolves #1273](https://github.com/modelcontextprotocol/registry/pull/1404) |
-| 92 | modelcontextprotocol/swift-sdk | merged | [fix: eliminate hangs, deadlocks, CPU spins, and head-of-line blocking across Client, Server, OAuth, and Transports](https://github.com/modelcontextprotocol/swift-sdk/pull/441) |
-| 91 | getsentry/toolkit | published | [cli@4.8.0](https://github.com/getsentry/toolkit/releases/tag/cli%404.8.0) |
-| 89 | IBM/mcp-context-forge | published | [v1.1.3 - A2A Agent Card Refresh, RBAC Hardening, and Gateway Ownership Controls](https://github.com/IBM/mcp-context-forge/releases/tag/v1.1.3) |
 | 89 | modelcontextprotocol/rust-sdk | published | [rmcp-v3.14.0](https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.14.0) |
 | 89 | stacklok/toolhive | published | [Proxy with OIDC relays the backend's WWW-Authenticate challenge to its clients](https://github.com/stacklok/toolhive/security/advisories/GHSA-6mhr-q7v5-2vvh) |
 | 89 | stacklok/toolhive | published | [Unbounded pending device logins in the auth server allow unauthenticated OOM](https://github.com/stacklok/toolhive/security/advisories/GHSA-pmc3-89c8-mxr6) |
