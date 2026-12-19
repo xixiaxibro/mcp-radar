@@ -1,12 +1,11 @@
 # MCP Radar · 滚动七日选题
 
-观测日期：2026-12-12 至 2026-12-18（UTC）。仅汇总已经采集的日报，不补造缺失日期。
+观测日期：2026-12-13 至 2026-12-19（UTC）。仅汇总已经采集的日报，不补造缺失日期。
 
-去重条目 1789；日报记录的失败端点 26 个。分数表示阅读优先级，不表示技术正确性。
+去重条目 1582；日报记录的失败端点 36 个。分数表示阅读优先级，不表示技术正确性。
 
 | 优先级 | 来源 | 状态 | 条目 |
 |---:|---|---|---|
-| 129 | modelcontextprotocol/inspector | published | [1.0.9](https://github.com/modelcontextprotocol/inspector/releases/tag/1.0.9) |
 | 120 | modelcontextprotocol/modelcontextprotocol | open | [sep(SEP-2598): Pluggable Transports](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2598) |
 | 119 | modelcontextprotocol/typescript-sdk | published | [2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0) |
 | 117 | modelcontextprotocol/inspector | published | [Cross-Origin Redirect Credential Forwarding, Plaintext HTTP Acceptance, and Unpinned Resource AS Discovery in Enterprise Managed Authorization (EMA / SEP-990)](https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-29xf-gpc8-j9v3) |
@@ -16,18 +15,16 @@
 | 104 | modelcontextprotocol/python-sdk | open | [Derive the token verifier from the provider in the low-level HTTP app](https://github.com/modelcontextprotocol/python-sdk/pull/4125) |
 | 102 | modelcontextprotocol/python-sdk | merged | [Add separate Host and Origin switches and scheme wildcards for allowed origins](https://github.com/modelcontextprotocol/python-sdk/pull/4088) |
 | 101 | PrefectHQ/fastmcp | published | [v3.4.15: Token Resistance](https://github.com/PrefectHQ/fastmcp/releases/tag/v3.4.15) |
-| 101 | PrefectHQ/fastmcp | published | [OAuthProxy merged ID-JAG users from different identity providers who share a subject](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-4wv4-fj64-gpmg) |
 | 101 | PrefectHQ/fastmcp | published | [Authenticated proxies forwarded the client's bearer token to the backend server](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-97m6-p7v2-w9h7) |
 | 101 | PrefectHQ/fastmcp | published | [fastmcp dev apps: AppBridge persists across iframe navigation, letting external pages call local MCP tools](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-jqv4-p99g-86r2) |
-| 101 | modelcontextprotocol/inspector | published | [2.19.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.19.0) |
+| 101 | modelcontextprotocol/inspector | published | [2.20.0](https://github.com/modelcontextprotocol/inspector/releases/tag/2.20.0) |
 | 101 | modelcontextprotocol/inspector | published | [OAuth Clear silently skips token revocation when metadata is stored in discoveryState (v2.18.0)](https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-3jj9-6p6m-3m96) |
 | 101 | modelcontextprotocol/registry | published | [v1.8.27](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.27) |
 | 101 | modelcontextprotocol/typescript-sdk | published | [@modelcontextprotocol/express@2.0.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/express%402.0.3) |
 | 101 | modelcontextprotocol/typescript-sdk | published | [@modelcontextprotocol/server-legacy@2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server-legacy%402.6.0) |
 | 101 | modelcontextprotocol/typescript-sdk | published | [1.32.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3) |
 | 99 | modelcontextprotocol/conformance | published | [v0.2.0](https://github.com/modelcontextprotocol/conformance/releases/tag/v0.2.0) |
-| 97 | stacklok/toolhive | published | [Release v0.79.0](https://github.com/stacklok/toolhive/releases/tag/v0.79.0) |
-| 97 | stacklok/toolhive | published | [v0.79.1](https://github.com/stacklok/toolhive/releases/tag/v0.79.1) |
+| 97 | modelcontextprotocol/python-sdk | published | [v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) |
 | 94 | modelcontextprotocol/python-sdk | merged | [Add select\_scopes to the OAuth client and deprecate the all-scopes fallback](https://github.com/modelcontextprotocol/python-sdk/pull/4077) |
 | 94 | modelcontextprotocol/typescript-sdk | merged | [fix(client): refetch cached results when the token changes](https://github.com/modelcontextprotocol/typescript-sdk/pull/3357) |
 | 92 | PrefectHQ/fastmcp | open | [Accept workload authorization grants on the OAuth proxy](https://github.com/PrefectHQ/fastmcp/pull/7517) |
@@ -43,8 +40,11 @@
 | 89 | modelcontextprotocol/rust-sdk | published | [rmcp-v3.14.0](https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.14.0) |
 | 89 | modelcontextprotocol/rust-sdk | published | [rmcp-v3.16.0](https://github.com/modelcontextprotocol/rust-sdk/releases/tag/rmcp-v3.16.0) |
 | 89 | stacklok/toolhive | published | [Proxy with OIDC relays the backend's WWW-Authenticate challenge to its clients](https://github.com/stacklok/toolhive/security/advisories/GHSA-6mhr-q7v5-2vvh) |
-| 89 | stacklok/toolhive | published | [Unbounded pending device logins in the auth server allow unauthenticated OOM](https://github.com/stacklok/toolhive/security/advisories/GHSA-pmc3-89c8-mxr6) |
-| 89 | stacklok/toolhive | published | [Pre-auth OOM of vMCP: IsUnsafeJWS accepts x5c and JWS headers of any size](https://github.com/stacklok/toolhive/security/advisories/GHSA-w5cr-42f9-wc6f) |
-| 88 | PrefectHQ/fastmcp | merged | [Serve requests without a handshake on stateless stdio](https://github.com/PrefectHQ/fastmcp/pull/7155) |
+| 88 | modelcontextprotocol/python-sdk | merged | [docs(ko): apply native-speaker review to the Korean glossary and instructions](https://github.com/modelcontextprotocol/python-sdk/pull/3738) |
+| 88 | modelcontextprotocol/python-sdk | merged | [Warn about handler parameters that cannot be passed by name](https://github.com/modelcontextprotocol/python-sdk/pull/4099) |
+| 88 | modelcontextprotocol/registry | merged | [Promote registry v1.8.25 to production](https://github.com/modelcontextprotocol/registry/pull/1973) |
+| 88 | modelcontextprotocol/registry | merged | [Promote registry v1.8.27 to production](https://github.com/modelcontextprotocol/registry/pull/1983) |
+| 88 | modelcontextprotocol/registry | merged | [Promote registry v1.8.29 to production](https://github.com/modelcontextprotocol/registry/pull/1993) |
+| 88 | modelcontextprotocol/registry | merged | [Fix PostgreSQL test template races across parallel packages](https://github.com/modelcontextprotocol/registry/pull/1999) |
 
 写作前检查：规范版本 → PR 与测试 → 发布版本 → 最小复现 → 结论边界。
